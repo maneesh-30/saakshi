@@ -27,3 +27,4 @@ def ask(image, prompt, limit, tries=4):
         except (urllib.error.HTTPError, OSError) as e:
             if n == tries - 1: raise
             time.sleep(3 * (n + 1))
+            while not ready(): time.sleep(3)   # the connection dropped: wait for it
