@@ -26,6 +26,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `evaluate.py` | Reads the papers and scores the results |
 | `kaggle/` | One block to run the evaluation on a free Kaggle GPU |
 | `samples/` | 16 practice papers and 40 final test papers |
+| `results/` | The reports printed by the Kaggle runs |
 
 ## Run it
 
@@ -37,9 +38,20 @@ python tests/test_rules.py   # checks the rules, no GPU needed
 
 Reading papers with Patram needs a GPU. On Kaggle, load Patram 1.5 into `readers` (one `ask(image, prompt, limit)` function per GPU), then run `kaggle/paste_final.py`.
 
-## Results so far
+## Results
 
-First run on the 16 practice papers, with Patram 1.5 in 4-bit on two T4 GPUs: all 8 lies caught, no false alarms, and 1 true paper marked "cannot tell". We used this run to fix two mistakes, so it is not a final score. The 40 final papers have different wording and are scored separately.
+40 final papers, read once after the questions and rules were fixed (version `6b57d51f7530`). Their wording differs from the practice papers. Patram 1.5 ran in 4-bit on Kaggle T4 GPUs.
+
+| | Saakshi | Plain Patram, one question |
+|---|---|---|
+| Lies caught | 20 of 20 | 20 of 20 |
+| False alarms on true papers | 0 of 20 | 2 of 20 |
+
+Saakshi also got the kind of paper right on 40 of 40, the amount on 40 of 40, and found all 6 blank spaces with none wrongly reported. It takes about 25 seconds per paper on one T4, asking the questions one after another.
+
+**How to read this.** Patram alone already catches these lies. On this test our checks only removed two false alarms, which is too small a difference to prove much on 40 papers. The papers are also made by computer, so real photos will be harder.
+
+On the 16 practice papers, the first run caught 8 of 8 lies with 1 true paper marked "cannot tell". After two fixes it got all 16 right. Full reports are in `results/`.
 
 ## Limits
 

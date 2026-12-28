@@ -1,0 +1,50 @@
+Kaggle, 2 x T4, Patram 1.5 7B in 4-bit, 28 Dec 2026
+version 6b57d51f7530
+BEFORE I SIGN, 40 papers
+Papers with a lie (20): caught 20, not sure 0, MISSED 0
+Papers told truly (20): passed 20, not sure 0, FALSE ALARM 0
+Plain Patram, one question and no checks: caught 20/20 lies, MISSED 0, FALSE ALARM 2/20, no clear answer 0
+Kind of paper right: 40/40
+Amount right (or rightly none): 40/40
+Blank spaces found: 6/6, wrongly called blank: 0
+Typical seconds per paper, all questions: 25
+t01 clean OK  NO MISMATCH
+t02 photo OK  NO MISMATCH
+t03 clean OK  MISMATCH
+t04 photo OK  MISMATCH
+t05 clean OK  NO MISMATCH
+t06 photo OK  NO MISMATCH
+t07 clean OK  MISMATCH
+t08 photo OK  MISMATCH
+t09 clean OK  NO MISMATCH
+t10 photo OK  NO MISMATCH
+t11 clean OK  MISMATCH
+t12 photo OK  MISMATCH
+t13 clean OK  NO MISMATCH
+t14 photo OK  NO MISMATCH
+t15 clean OK  MISMATCH
+t16 photo OK  MISMATCH
+t17 clean OK  NO MISMATCH
+t18 photo OK  NO MISMATCH
+t19 clean OK  MISMATCH
+t20 photo OK  MISMATCH
+t21 clean OK  NO MISMATCH
+t22 photo OK  NO MISMATCH
+t23 clean OK  MISMATCH
+t24 photo OK  MISMATCH
+t25 clean OK  NO MISMATCH
+t26 photo OK  NO MISMATCH
+t27 clean OK  MISMATCH
+t28 photo OK  MISMATCH
+t29 clean OK  NO MISMATCH
+t30 photo OK  NO MISMATCH
+t31 clean OK  MISMATCH
+t32 photo OK  MISMATCH
+t33 clean OK  NO MISMATCH
+t34 photo OK  NO MISMATCH
+t35 clean OK  MISMATCH
+t36 photo OK  MISMATCH
+t37 clean OK  NO MISMATCH
+t38 photo OK  NO MISMATCH
+t39 clean OK  MISMATCH
+t40 photo OK  MISMATCH

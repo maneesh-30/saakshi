@@ -1,0 +1,26 @@
+Kaggle, 2 x T4, Patram 1.5 7B in 4-bit, 28 Dec 2026
+version 6b57d51f7530
+BEFORE I SIGN, 16 papers
+Papers with a lie (8): caught 8, not sure 0, MISSED 0
+Papers told truly (8): passed 8, not sure 0, FALSE ALARM 0
+Plain Patram, one question and no checks: caught 8/8 lies, MISSED 0, FALSE ALARM 0/8, no clear answer 0
+Kind of paper right: 16/16
+Amount right (or rightly none): 16/16
+Blank spaces found: 4/4, wrongly called blank: 0
+Typical seconds per paper, all questions: 26
+d01 clean OK  NO MISMATCH
+d02 clean OK  MISMATCH
+d03 photo OK  NO MISMATCH
+d04 clean OK  MISMATCH
+d05 clean OK  MISMATCH
+d06 photo OK  MISMATCH
+d07 clean OK  NO MISMATCH
+d08 clean OK  MISMATCH
+d09 photo OK  NO MISMATCH
+d10 clean OK  MISMATCH
+d11 photo OK  MISMATCH
+d12 clean OK  MISMATCH
+d13 clean OK  NO MISMATCH
+d14 photo OK  NO MISMATCH
+d15 photo OK  NO MISMATCH
+d16 clean OK  NO MISMATCH
