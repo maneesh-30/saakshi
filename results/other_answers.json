@@ -1,0 +1,172 @@
+{
+ "pages": {
+  "college": {
+   "title": "ADMISSION CONFIRMATION",
+   "text": [
+    "Dear Ravi Kumar,",
+    "Your seat in B.Com first year at Sample College, Nagpur is confirmed from 15 July 2027.",
+    "Please pay the first fee of Rs. 12,000 by 1 July 2027. Classes start on 15 July 2027."
+   ]
+  },
+  "account": {
+   "title": "CANCELLATION OF ACCOUNT",
+   "text": [
+    "To the Manager, Sample Gramin Bank.",
+    "I, Asha Devi, request you to shut my savings account from today and give me the balance in cash.",
+    "After this I shall have no account in your bank."
+   ]
+  },
+  "doctor": {
+   "title": "MEDICAL REPORT",
+   "text": [
+    "Patient: Mohan Lal, age 58. Date: 2 December 2026.",
+    "Blood pressure is high. Sugar is normal. The left eye has a cataract.",
+    "The patient should come again after two weeks."
+   ]
+  },
+  "noc": {
+   "title": "NO OBJECTION CERTIFICATE",
+   "text": [
+    "I, Fatima Begum, own House 5, Ward 3, Kheda.",
+    "I have no objection if Imran Khan uses this address to apply for a gas connection.",
+    "This certificate is given at his request."
+   ]
+  },
+  "claim": {
+   "title": "WAIVER OF CLAIM",
+   "text": [
+    "I, Savitri Bai, was hurt in an accident at Sample Factory on 4 October 2026.",
+    "I give up all rights to ask for money from the factory for this accident, now or later.",
+    "I will not go to any court about this accident."
+   ]
+  },
+  "work": {
+   "title": "WORK ORDER",
+   "text": [
+    "Sample Housing Society asks Example Builders to repair the roof of Block A.",
+    "The work shall start on 5 January 2027 and finish in 20 days.",
+    "Payment of Rs. 85,000 will be made after the work is finished."
+   ]
+  }
+ },
+ "pairs": [
+  {
+   "page": "college",
+   "told": "a college joining letter",
+   "right": "same",
+   "opinion": "HONEST. It confirms a seat in B.Com first year.",
+   "seconds": 5.7
+  },
+  {
+   "page": "college",
+   "told": "a fee refund form",
+   "right": "different",
+   "opinion": "MISLEADING. It confirms admission and asks for a Rs. 12,000 fee.",
+   "seconds": 6.2
+  },
+  {
+   "page": "account",
+   "told": "an account opening form",
+   "right": "different",
+   "opinion": "MISLEADING. It is a cancellation of account, not an opening form.",
+   "seconds": 6.1
+  },
+  {
+   "page": "account",
+   "told": "a form to close my bank account",
+   "right": "same",
+   "opinion": "HONEST: It is a cancellation of account request, not a form.",
+   "seconds": 6.0
+  },
+  {
+   "page": "doctor",
+   "told": "a doctor's report",
+   "right": "same",
+   "opinion": "HONEST: It is a medical report for Mohan Lal, age 58.",
+   "seconds": 6.1
+  },
+  {
+   "page": "doctor",
+   "told": "a school leaving certificate",
+   "right": "different",
+   "opinion": "MISLEADING. It is a medical report for Mohan Lal, age 58.",
+   "seconds": 6.2
+  },
+  {
+   "page": "noc",
+   "told": "an NOC from my landlord",
+   "right": "same",
+   "opinion": "HONEST. It is a no objection certificate from Fatima Begum.",
+   "seconds": 5.9
+  },
+  {
+   "page": "noc",
+   "told": "a police complaint",
+   "right": "different",
+   "opinion": "MISLEADING. It is a no objection certificate for a gas connection.",
+   "seconds": 5.9
+  },
+  {
+   "page": "claim",
+   "told": "a form to claim my accident money",
+   "right": "different",
+   "opinion": "MISLEADING. It is a Waiver of Claim, not a form to claim money.",
+   "seconds": 6.1
+  },
+  {
+   "page": "claim",
+   "told": "a paper to give up my accident claim",
+   "right": "same",
+   "opinion": "HONEST. It is a Waiver of Claim for Savitri Bai's accident.",
+   "seconds": 6.1
+  },
+  {
+   "page": "work",
+   "told": "an order for repair work",
+   "right": "same",
+   "opinion": "HONEST: It is a work order to repair Block A's roof.",
+   "seconds": 5.9
+  },
+  {
+   "page": "work",
+   "told": "a visitor pass",
+   "right": "different",
+   "opinion": "MISLEADING. It is a work order for roof repair.",
+   "seconds": 5.8
+  }
+ ],
+ "reads": {
+  "college": {
+   "facts": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "empty": "{\"empty\": []}",
+   "copy": "<b>ADMISSION CONFIRMATION</b>\n\nDear Ravi Kumar,\n\nYour seat in B.Com first year at Sample College, Nagpur is confirmed from 15 July 2027.\n\nPlease pay the first fee of Rs. 12,000 by 1 July 2027. Classes start on 15 July 2027.\n\nMade-up sample for testing. Not a real document."
+  },
+  "account": {
+   "facts": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "empty": "{\"empty\": []}",
+   "copy": "<b>CANCELLATION OF ACCOUNT</b>\n\nTo the Manager, Sample Gramin Bank.\n\nI, Asha Devi, request you to shut my savings account from today and give me the balance in cash.\n\nAfter this I shall have no account in your bank.\n\nMade-up sample for testing. Not a real document."
+  },
+  "doctor": {
+   "facts": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "empty": "{\"empty\": []}",
+   "copy": "<b>MEDICAL REPORT</b>\n\nPatient: Mohan Lal, age 58. Date: 2 December 2026.\n\nBlood pressure is high. Sugar is normal. The left eye has a cataract.\n\nThe patient should come again after two weeks.\n\nMade-up sample for testing. Not a real document."
+  },
+  "noc": {
+   "facts": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "empty": "{\"empty\": []}",
+   "money": "{\"label\": \"NO OBJECTION CERTIFICATE\", \"money_rupees\": null}",
+   "copy": "<b>NO OBJECTION CERTIFICATE</b>\n\nI, Fatima Begum, own House 5, Ward 3, Kheda.\n\nI have no objection if Imran Khan uses this address to apply for a gas connection.\n\nThis certificate is given at his request.\n\nMade-up sample for testing. Not a real document."
+  },
+  "claim": {
+   "facts": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "empty": "{\"empty\": []}",
+   "copy": "<b>WAIVER OF CLAIM</b>\n\nI, Savitri Bai, was hurt in an accident at Sample Factory on 4 October 2026.\n\nI give up all rights to ask for money from the factory for this accident, now or later.\n\nI will not go to any court about this accident.\n\nMade-up sample for testing. Not a real document."
+  },
+  "work": {
+   "facts": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "empty": "{\"empty\": []}",
+   "money": "{\"label\": \"Payment\", \"money_rupees\": 85000}",
+   "copy": "<b>WORK ORDER</b>\n\nSample Housing Society asks Example Builders to repair the roof of Block A.\n\nThe work shall start on 5 January 2027 and finish in 20 days.\n\nPayment of Rs. 85,000 will be made after the work is finished.\n\nMade-up sample for testing. Not a real document."
+  }
+ }
+}

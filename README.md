@@ -25,7 +25,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `reader.py` | The questions we ask Patram |
 | `rules.py` | Compares the answers and decides |
 | `app.py`, `told.py` | The website's server, and how it understands what a person says they were told |
-| `other.py` | Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter: checks the title and text, and says how little it can be sure of |
+| `other.py` | Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter: combines Patram's opinion with rules about the title and wording |
 | `live.py` | Runs next to Patram: collects photos from the website and sends back the answers |
 | `answers.py` | Checks Patram's answers to spoken questions before they are said aloud |
 | `web/` | The phone screens. `app.js` moves between them, `voice.js` speaks and listens, `camera.js` guides the camera, `find.js` finds the paper in the picture |
@@ -80,6 +80,6 @@ On the 16 practice papers, the first run caught 8 of 8 lies with 1 true paper ma
 
 - We wrote both the papers and the rules, so papers made by other people may be harder.
 - Tested only on made-up papers in English, drawn by computer. Some are made to look like phone photos.
-- Papers outside the ten kinds in `rules.py` get a lighter check: whether the title fits what the person was told, whether it reads like one of the ten kinds, and what it says it is for. This part has been tried on only three made-up papers with Patram.
+- Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter, get a lighter check. Patram says if the description is honest, the rules compare the words, and both must agree before Saakshi says "Stop" or "no mismatch found". On 12 made-up descriptions of 6 pages, read once after this was fixed (commit `59fcfec`): 9 right, 3 "not sure", 0 wrong. That is a very small trial, on clean pages we wrote ourselves. Run `python score_other.py` to recompute it.
 - Not yet tested with blind users.
 - Every name, number and place in the samples is invented.
