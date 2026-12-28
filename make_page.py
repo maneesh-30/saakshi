@@ -14,7 +14,7 @@ from run_all import contracts_table, load, parts_rows, timing, T4_DOLLARS, verdi
 HERE = pathlib.Path(__file__).parent; DOCS = HERE / "docs"; (DOCS / "papers").mkdir(parents=True, exist_ok=True)
 HARD_NOTE = "Saakshi also uses the second row's answer as one of its inputs, so the rows are not independent. On all 40 papers Saakshi is right on 34, that question alone on 33, and plain Patram on 28. A gap that small could be luck. Saakshi's gain is on lies hidden in small print, where plain Patram caught 2 of 10."
 CONTRACT_NOTE = "An idea we tried and did not keep: answer only when three questions agree. It stayed silent on more than half the pages and missed most of the false statements, so on this benchmark one plain question was better. The app does not use it. Each case uses one page we chose, not the whole contract, so the scores can't be compared with published ones."
-BAD_NOTE = 'The first number uses the rules as they were. The second uses the rules now. We changed them after seeing these same papers unspoiled, so the second number is not a fair test.'
+BAD_NOTE = 'The first number uses the rules as they were. The second uses the rules now. We changed them after seeing these same papers unspoiled, so the second number is not a fair test. When the bottom was cut off, the lie was often out of sight and Saakshi missed 3. Afterwards we made the app say it is not sure when it sees no place to sign. On these saved answers that changes all 6 cut-off papers it had passed, and none of 66 whole ones.'
 PLAIN, CAREFUL = "Plain Patram, one question", "Careful Patram, told what to look for"
 def part(k, n): return f"{k} of {n}"
 def counts(rows, name):

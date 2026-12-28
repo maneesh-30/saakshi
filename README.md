@@ -102,12 +102,14 @@ Saakshi also uses the second row's answer as one of its inputs, so the rows are 
 
 An idea we tried and did not keep: answer only when three questions agree. It stayed silent on more than half the pages and missed most of the false statements, so on this benchmark one plain question was better. The app does not use it. Each case uses one page we chose, not the whole contract, so the scores can't be compared with published ones.
 
-**Bad photos** of 14 of the harder papers. The first number uses the rules as they were. The second uses the rules now. We changed them after seeing these same papers unspoiled, so the second number is not a fair test.
+**Bad photos** of 14 of the harder papers. The first number uses the rules as they were. The second uses the rules now. We changed them after seeing these same papers unspoiled, so the second number is not a fair test. When the bottom was cut off, the lie was often out of sight and Saakshi missed 3. Afterwards we made the app say it is not sure when it sees no place to sign. On these saved answers that changes all 6 cut-off papers it had passed, and none of 66 whole ones.
 
 | Photo | Lies caught | False alarms | Not sure |
 | --- | --- | --- | --- |
 | Tilted | 5 of 7 / 6 of 7 | 4 of 7 / 0 of 7 | 4 / 2 |
 | Dim | 7 of 7 / 7 of 7 | 2 of 7 / 0 of 7 | 2 / 1 |
+| Blurry | 5 of 7 / 6 of 7 | 2 of 7 / 0 of 7 | 4 / 1 |
+| Bottom cut off | 3 of 7 / 3 of 7 | 2 of 7 / 1 of 7 | 4 / 4 |
 
 **Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and longer for a simple form, which gets one extra question. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
