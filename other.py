@@ -79,6 +79,7 @@ def judge_other(told, answers, text, honest=None, summary=""):
     if fits and absent: return answer("CANNOT TELL", f'This is close, but not the same. You were told "{words}". The title is "{title}", and I can\'t find the word "{absent[0]}" on the paper.', " " + summary)
     if fits and honest is False: return answer("CANNOT TELL", f'The title "{title}" fits what you were told, but the rest of the paper may not.', " " + summary)
     if fits: return answer("NO MISMATCH", "The title fits what you were told. I have not checked every condition in it.", " " + paper)
-    if honest and title: return answer("NO MISMATCH", f'The title, "{title}", uses different words, but it seems to mean the same as what you were told. I have not checked every condition in it.', " " + summary)
+    # the title shares no word with what they were told, so Patram's opinion needs support: the title names a real kind of paper, and either the page has a word they were told or Patram's other reading names the same paper
+    if honest and title and re.search(KINDS, title, re.I) and (any(shows(n, text) for n in look) or (names(title) and all(shows(n, summary) for n in names(title)))): return answer("NO MISMATCH", f'The title, "{title}", uses different words, but it seems to mean the same as what you were told. I have not checked every condition in it.', " " + summary)
     if honest is False and title and look and len(absent) == len(look): return answer("MISMATCH", f'{quoted} The title is "{title}", which is a different kind of paper.', " " + summary)
     return answer("CANNOT TELL", f"{quoted} I can't match that to the title of this paper.", " " + paper)
