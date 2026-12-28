@@ -46,7 +46,7 @@ function look() {
   lostSince = a === "lost" ? lostSince || t : 0;
   if (lostSince && t - lostSince > 16000 && !hinted) { hinted = true; spokenAt = t; spokenWhat = a; return say("I still can't see the paper. If the table is white, put something dark under the paper."); }
   if ((lostSince && t - lostSince > 35000) || t - startedAt > 90000) { say("I will take the photo anyway."); return shoot("time ran out"); }
-  const busy = window.speechSynthesis && speechSynthesis.speaking;
+  const busy = saying > 0;   // with either voice
   if (a !== spokenWhat ? t - spokenAt > (a === "good" ? 0 : 1500) && (a === "good" || !busy) : t - spokenAt > 4500 && !busy) { spokenWhat = a; spokenAt = t; say(resting ? "Lift the phone up slowly." : SAY[a][0]); }
   if (a !== "good") { goodSince = 0; lastCorners = null; return; }
   const moved = lastCorners ? Math.max(...f.paper.corners.map((c, i) => Math.hypot(c[0] - lastCorners[i][0], c[1] - lastCorners[i][1]))) : 1; lastCorners = f.paper.corners;

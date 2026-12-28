@@ -1,5 +1,5 @@
 // Speaking, listening, beeps and buzzes. Uses what Chrome already has, so there is nothing to download.
-const $ = id => document.getElementById(id); let ear = null, sound = null, kept = [], skip = () => {}, speech = 0;
+const $ = id => document.getElementById(id); let ear = null, sound = null, kept = [], skip = () => {}, speech = 0, saying = 0;
 const SYNTH = window.speechSynthesis, EAR = window.SpeechRecognition || window.webkitSpeechRecognition;
 
 function amountInWords(n) {   // 350000 -> "3 lakh 50 thousand", so the phone's voice does not read out digits
@@ -16,7 +16,7 @@ const play = url => new Promise(end => { stopped = () => { player.pause(); end(f
 function hush() { speech++; stopped(); if (SYNTH) SYNTH.cancel(); if (ear) { ear.abort(); ear = null; } }
 function say(text, cut = true) {   // finishes when the speaking ends. Says one sentence at a time, because Chrome cuts off long ones.
   return new Promise(end => {
-    let over = false; const done = () => { if (over) return; over = true; clearTimeout(late); end(); }, late = setTimeout(done, (nice ? 16000 : 4000) + spoken(text).length * 130);   // some phones forget to say they finished
+    let over = false; saying++; const done = () => { if (over) return; over = true; saying--; clearTimeout(late); end(); }, late = setTimeout(done, (nice ? 16000 : 4000) + spoken(text).length * 130);   // some phones forget to say they finished
     skip = () => { stopped(); if (SYNTH) SYNTH.cancel(); done(); };
     if (cut) { stopped(); if (SYNTH) SYNTH.cancel(); kept = []; }
     const parts = spoken(text).split(/(?<=[.!?])\s+|\n+/).filter(s => /\w/.test(s)); if (!parts.length) return done();
