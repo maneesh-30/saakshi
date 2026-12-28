@@ -81,6 +81,15 @@ Reading papers with Patram needs a GPU. On Kaggle, run `kaggle/load_patram.py`, 
 | Saakshi | 20 of 20 | 0 of 20 | 0 |
 | Plain Patram, one question | 20 of 20 | 2 of 20 | 0 |
 
+**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. Saakshi speaks only when three questions agree
+
+|  | Gave an answer | Wrong when it did | Said the opposite | Right, of all pages |
+| --- | --- | --- | --- | --- |
+| Plain Patram, one question | 120 of 120 | 41 of 120 (34%) | 19 | 79 of 120 |
+| Saakshi, three questions must agree | 51 of 120 | 11 of 51 (22%) | 3 | 40 of 120 |
+
+Staying silent has a price. Saakshi is wrong less often when it speaks, but it speaks on fewer than half the pages, so it is right on fewer pages overall.
+
 **Bad photos** of 14 of the harder papers. First number: the rules as they were. Second: the rules now, changed before we saw these results
 
 | Photo | Lies caught | False alarms | Not sure |

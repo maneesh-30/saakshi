@@ -1,0 +1,1682 @@
+{
+ "f002": {
+  "one": {
+   "text": "NO",
+   "seconds": 6.7
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 21.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"As an alternative to that, the receiving party can also ensure in writing the destruction of the received documentation if that is technically feasible.\", \"statement_is\": \"not said\"}",
+   "seconds": 8.1
+  }
+ },
+ "f001": {
+  "one": {
+   "text": "YES",
+   "seconds": 12.5
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 21.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"In the event this Agreement is terminated, and the Disclosing Party so requests, the Receiving Party shall promptly return or destroy (and certify destruction of) all Confidential Information which it received from the Disclosing Party along with all copies.\", \"statement_is\": \"true\"}",
+   "seconds": 9.3
+  }
+ },
+ "f003": {
+  "one": {
+   "text": "NO",
+   "seconds": 12.6
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 21.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"For convenience, the Disclosing Party may, but is not required to, mark written Confidential Information with the legend \\\"Confidential\\\" or an equivalent designation.\", \"statement_is\": \"not said\"}",
+   "seconds": 20.9
+  }
+ },
+ "f004": {
+  "one": {
+   "text": "NO",
+   "seconds": 13.0
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 21.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Unless expressly authorized in writing by the Disclosing Party, the Receiving Party agrees to retain the Confidential Information in confidence and shall not copy or disclose the Confidential Information to or use the Confidential Information for the benefit of any third party.\", \"statement_is\": \"false\"}",
+   "seconds": 27.3
+  }
+ },
+ "f005": {
+  "one": {
+   "text": "NO",
+   "seconds": 12.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 18.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Recipient will, on request from the Discloser, return all copies and records of the Confidential Information to the Discloser and will not retain any copies or records of the Confidential Information.\", \"statement_is\": \"false\"}",
+   "seconds": 15.2
+  }
+ },
+ "f006": {
+  "one": {
+   "text": "NO",
+   "seconds": 18.8
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 22.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"(d) neither be disclosed nor caused to be disclosed whether directly or indirectly to any third Party or persons other than those mentioned in subparagraph b) or the Buyer Clients or its co-contractors for the Project,\", \"statement_is\": \"false\"}",
+   "seconds": 29.6
+  }
+ },
+ "f007": {
+  "one": {
+   "text": "NO",
+   "seconds": 17.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 16.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Contractor shall not, without the State’s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract.\", \"statement_is\": \"false\"}",
+   "seconds": 36.6
+  }
+ },
+ "f008": {
+  "one": {
+   "text": "YES",
+   "seconds": 17.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 17.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"that it shall not copy or reproduce in any form any of the Confidential Information disclosed to it by the Disclosing Party, except to the extent necessary for the LOA purposes; and\", \"statement_is\": \"true\"}",
+   "seconds": 28.7
+  }
+ },
+ "f009": {
+  "one": {
+   "text": "NO",
+   "seconds": 18.7
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 21.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Recipient may disclose Confidential Information only to the limited group of the Recipient's Representatives, who are actually engaged in and need to know the Confidential Information for the Permitted Purpose, who have been informed of the confidential nature of the Confidential Information, and who agree to keep such information confidential and not use such Confidential Information for any purpose other than the Permitted Purpose.\", \"statement_is\": \"false\"}",
+   "seconds": 43.0
+  }
+ },
+ "f010": {
+  "one": {
+   "text": "NO",
+   "seconds": 19.6
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 25.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Information provided hereunder, or identifiable information derived therefrom, shall not be copied, downloaded or otherwise placed in any format, including working papers, which may become a public record pursuant to the Kansas Open Records Act (KORA).\", \"statement_is\": \"false\"}",
+   "seconds": 37.1
+  }
+ },
+ "f011": {
+  "one": {
+   "text": "YES",
+   "seconds": 20.8
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 16.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"All confidential information of the disclosing party is acknowledged by the receiving party to be the property of the disclosing party and the disclosure of the confidential information shall not be deemed to confer any rights to that confidential information on the receiving party.\", \"statement_is\": \"true\"}",
+   "seconds": 54.8
+  }
+ },
+ "f012": {
+  "one": {
+   "text": "YES",
+   "seconds": 21.3
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 19.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Failure to enforce any provision of this Agreement shall not constitute a waiver of any term.\", \"statement_is\": \"not said\"}",
+   "seconds": 17.3
+  }
+ },
+ "f013": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 20.5
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 22.6
+  },
+  "quote": {
+   "text": "{\"sentence\": \"This Agreement contains the entire understanding between the parties regarding the Confidential Information and supersedes all other communications, reports or understandings between the parties in respect thereto.\", \"statement_is\": \"not said\"}",
+   "seconds": 22.6
+  }
+ },
+ "f015": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 10.9
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 15.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 27.5
+  }
+ },
+ "f014": {
+  "one": {
+   "text": "NO",
+   "seconds": 19.2
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 20.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"3.1 \\\"Information\\\" shall for the purposes of this agreement include, without limitation, any technical, commercial, scientific information, know-how, trade secrets, processes, machinery, designs, drawings, technical specifications, clients, prospects, historical and forecast financial information, organisational and operational structure and data in whatever form, communicated to the receiving party or acquired by the receiving party from the disclosing party during the course of the parties' association with one another.\", \"statement_is\": \"false\"}",
+   "seconds": 61.1
+  }
+ },
+ "f017": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 17.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Recipient will not disclose or permit access to Confidential Information to contract workers, consultants or contractors of Recipient or its Affiliates unless authorized by Disclosing Party in writing and on condition that such persons are bound by obligations of confidentiality inuring to the benefit of Disclosing Party and its Affiliates at least as restrictive as these terms and conditions.\", \"statement_is\": \"false\"}",
+   "seconds": 41.6
+  }
+ },
+ "f016": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 17.5
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 11.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 25.8
+  }
+ },
+ "f018": {
+  "one": {
+   "text": "NO",
+   "seconds": 17.6
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 18.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"(iv) not to copy or reverse engineer any such Proprietary Information.\", \"statement_is\": \"not said\"}",
+   "seconds": 40.2
+  }
+ },
+ "f019": {
+  "one": {
+   "text": "YES",
+   "seconds": 18.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 14.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"(b) the existence and terms of this Agreement;\", \"statement_is\": \"true\"}",
+   "seconds": 28.7
+  }
+ },
+ "f020": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 19.5
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 16.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Receiving Party agrees for the period specified in Section 13 that it will: Restrict disclosure of the Confidential Information to the minimum required number of people (such as employees, directors, officers, legal counsels, accountants or consultants who shall also be personally bound to maintain the Information in confidence);\", \"statement_is\": \"not said\"}",
+   "seconds": 32.9
+  }
+ },
+ "f021": {
+  "one": {
+   "text": "YES",
+   "seconds": 18.4
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 16.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"that the provisions of this agreement shall last for the duration of the discussions relating to the Proposed Transaction and for 2 years following their conclusion.\", \"statement_is\": \"true\"}",
+   "seconds": 30.8
+  }
+ },
+ "f022": {
+  "one": {
+   "text": "YES",
+   "seconds": 16.4
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 15.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Confidential Information (as defined in Section 2), whether transmitted orally, in writing or in any other form, and whether prepared by a Party or its employees, agents, advisors or other representatives, shall be preserved in strict confidence by the receiving Party, shall not be disclosed, disseminated or distributed by the receiving Party other than as expressly authorized herein, and shall be used exclusively for the purposes or transactions contemplated by this Agreement.\", \"statement_is\": \"true\"}",
+   "seconds": 26.5
+  }
+ },
+ "f023": {
+  "one": {
+   "text": "YES",
+   "seconds": 20.4
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 20.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Neither this Agreement, nor the disclosure of CEII hereunder, shall be construed in any way as granting any license or rights to any information or data now or hereafter owned or controlled by Disclosing Parties to Receiving Party and all such Confidential Information/CEII shall remain the property of Disclosing Parties.\", \"statement_is\": \"true\"}",
+   "seconds": 37.4
+  }
+ },
+ "f024": {
+  "one": {
+   "text": "NO",
+   "seconds": 18.8
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 16.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 18.5
+  }
+ },
+ "f025": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 15.9
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 22.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"This Agreement represents the entire agreement between the parties with regard to the Confidential Information and supersedes any previous understandings, commitments or agreements, whether written or oral.\", \"statement_is\": \"not said\"}",
+   "seconds": 23.0
+  }
+ },
+ "f026": {
+  "one": {
+   "text": "NO",
+   "seconds": 16.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 13.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 27.5
+  }
+ },
+ "f027": {
+  "one": {
+   "text": "YES",
+   "seconds": 15.1
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 18.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Notwithstanding the foregoing, Recipient may retain copies of Confidential Information that it reasonably believes it is required to retain under applicable laws, banking regulations and internal policies of which relate to any services provided to the Disclosing Party.\", \"statement_is\": \"true\"}",
+   "seconds": 27.2
+  }
+ },
+ "f028": {
+  "one": {
+   "text": "YES",
+   "seconds": 13.9
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 13.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Nothing in this agreement shall be construed as granting Recipient any rights of any kinds in the Confidential Information, by license or otherwise.\", \"statement_is\": \"true\"}",
+   "seconds": 23.9
+  }
+ },
+ "f029": {
+  "one": {
+   "text": "NO",
+   "seconds": 13.7
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 14.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"WHEREAS the Discloser possesses certain information relating to the security set-up, security architecture, lay-out, security processes and procedures, designs, drawings, software and hardware configuration, computer programs, algorithms, services, customers etc that is confidential and proprietary in nature (hereinafter called as \\\"Confidential Information\\\"); and\", \"statement_is\": \"not said\"}",
+   "seconds": 46.4
+  }
+ },
+ "f030": {
+  "one": {
+   "text": "YES",
+   "seconds": 17.2
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 26.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"all such information, of any kind whatsoever (whether in oral, written or electronic form, and including, but not limited to, technical, commercial, financial, accounting, legal and administrative information) pertaining to the Sale of the Munt and the Sellers as may be provided to the Disclosee and their responsible managers, officers, employees, shareholders, members of the Board of Directors and advisors (including financial, legal and tax advisors and auditors) (\\\"Representatives\\\"), by the Sellers, their advisors or their representatives;\", \"statement_is\": \"true\"}",
+   "seconds": 33.5
+  }
+ },
+ "f031": {
+  "one": {
+   "text": "YES",
+   "seconds": 17.9
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 29.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"For purposes of this agreement, CI shall mean any confidential, proprietary or trade secret information that is owned or controlled, or is specifically marked or identified as “Confidential”, by VELCO prior to disclosure to Recipient.\", \"statement_is\": \"true\"}",
+   "seconds": 44.3
+  }
+ },
+ "f032": {
+  "one": {
+   "text": "YES",
+   "seconds": 18.3
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 18.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"“Confidential Information” means any information disclosed to the Contractor by the CAO or the House, including, but not limited to: (a) security practices, operational information, business plans, customer data, customer lists, customer names, designs, documents, drawings, engineering information, hardware configuration information, processes, products, product plans, research, services, specifications, software, source code and trade secrets; and (b) any other information designated (orally or in writing) as “confidential,” “proprietary” or of such nature that a reasonable person would understand such information to be confidential to the CAO or the House.\", \"statement_is\": \"true\"}",
+   "seconds": 32.6
+  }
+ },
+ "f033": {
+  "one": {
+   "text": "NO",
+   "seconds": 14.6
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"For purposes of this Agreement, \\\"Confidential Information\\\" shall include all information or material that has or could have commercial value or other utility in the business in which Disclosing Party is engaged.\", \"statement_is\": \"not said\"}",
+   "seconds": 35.8
+  }
+ },
+ "f034": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 13.8
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 16.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 25.1
+  }
+ },
+ "f035": {
+  "one": {
+   "text": "YES",
+   "seconds": 14.5
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 14.6
+  },
+  "quote": {
+   "text": "{\"sentence\": \"“Confidential Information” shall mean all information in whatever form, whether imparted orally or in writing or by other medium including all copies of the same which one party hereto discloses to the other pursuant to the Purpose.\", \"statement_is\": \"true\"}",
+   "seconds": 18.9
+  }
+ },
+ "f036": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 20.4
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 14.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 20.9
+  }
+ },
+ "f037": {
+  "one": {
+   "text": "YES",
+   "seconds": 21.2
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 15.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Borrower shall use the Information solely in its credit, risk management and net capital processes, including, without limitation, functions such as concentration limit monitoring, compliance or legal review, or senior management oversight as Borrower may reasonably deem necessary to comply with regulatory requirements including, without limitation, regulatory capital computation, regulatory reporting and concentration limit monitoring.\", \"statement_is\": \"true\"}",
+   "seconds": 42.1
+  }
+ },
+ "f038": {
+  "one": {
+   "text": "NO",
+   "seconds": 22.4
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 16.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Each Respondent shall be entitled to disclose or make available any Information it receives from the ETI or any other Respondent to such of its employees, officers, consultants, sub-contractors, proposed sub-contractors, proposed funders, proposed owners or lessors of sites for the Project, owners or licensors of Third Party IP and professional advisers where such disclosure is necessary for the Purpose provided that all such persons to whom any Information is disclosed are bound by written obligations that are no less restrictive than those in this Agreement.\", \"statement_is\": \"not said\"}",
+   "seconds": 34.5
+  }
+ },
+ "f039": {
+  "one": {
+   "text": "NO",
+   "seconds": 20.5
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 14.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The information is disclosed to the Recipient by a third party (except an employee or former employee of Recipient or its affiliates) who is not under a legal restriction not to so disclose such information.\", \"statement_is\": \"not said\"}",
+   "seconds": 40.4
+  }
+ },
+ "f040": {
+  "one": {
+   "text": "NO",
+   "seconds": 18.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 13.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Treat it as confidential and make no copies thereof not disclose it to any third party without the prior written consent of The Business Partnership and use it solely for the purpose as agreed between parties\", \"statement_is\": \"false\"}",
+   "seconds": 42.5
+  }
+ },
+ "f041": {
+  "one": {
+   "text": "NO",
+   "seconds": 13.0
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 17.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"and we will not use it for our own benefit or disclose it to any other party without the written approval of:\", \"statement_is\": \"not said\"}",
+   "seconds": 43.5
+  }
+ },
+ "f042": {
+  "one": {
+   "text": "NO",
+   "seconds": 12.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 23.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"If any party makes copies of the Confidential Information of the other party, such copies shall also constitute Confidential Information and any and all confidential markings on such documents shall be maintained.\", \"statement_is\": \"true\"}",
+   "seconds": 27.6
+  }
+ },
+ "f043": {
+  "one": {
+   "text": "NO",
+   "seconds": 17.5
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 17.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Receiving Party agrees not to use, divulge, reproduce or otherwise make available the Confidential Information other than for the purposes of the Project and to disclose it only to its officers, agents, employees, partners, and professional advisors as necessary, who shall also be bound to comply with this Agreement.\", \"statement_is\": \"false\"}",
+   "seconds": 29.9
+  }
+ },
+ "f044": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 17.2
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 11.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 12.1
+  }
+ },
+ "f045": {
+  "one": {
+   "text": "YES",
+   "seconds": 15.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 13.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"To make no approach directly to the Owner or the Business and or Property either personally, by telephone, or in writing without the consent of TBP.\", \"statement_is\": \"true\"}",
+   "seconds": 24.6
+  }
+ },
+ "f046": {
+  "one": {
+   "text": "NO",
+   "seconds": 15.0
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 22.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 28.0
+  }
+ },
+ "f047": {
+  "one": {
+   "text": "NO",
+   "seconds": 18.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 23.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The term “Confidential Information” shall mean any confidential, proprietary, financial or otherwise non-public information, in written or electronic form, relating to the Disclosing Party, or the Purpose that is disclosed before, on or after the Effective Date, by the Disclosing Party to the Recipient or its affiliates, or to any of such Recipient’s or its affiliates’ employees, officers, directors, partners, shareholders, agents, attorneys, accountants or advisors (collectively, “Representatives”), whether disclosed or accessed in written, electronic or other form, including, without limitation: (a) information concerning the Disclosing Party’s and its affiliates’ business affairs, finances, forecasts, sales and other financial results, records and budgets, and business, marketing, development, sales and other commercial strategies; and (b) notes, analyses, compilations, reports, forecasts, data, statistics, summaries, interpretations and other materials prepared by or for Recipient or its Representatives that contain, are based on, or otherwise reflect or are derived, in whole or in part, from",
+   "seconds": 64.5
+  }
+ },
+ "f048": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 20.6
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 21.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 19.9
+  }
+ },
+ "f049": {
+  "one": {
+   "text": "NO",
+   "seconds": 17.5
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 14.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Recipient may disclose Confidential Information only to its employees, agents, consultants and contractors on a need-to-know basis, and only if such employees, agents, consultants and contractors have executed appropriate written agreements with Recipient sufficient to enable Recipient to enforce all the provisions of this Agreement.\", \"statement_is\": \"true\"}",
+   "seconds": 45.2
+  }
+ },
+ "f050": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 17.1
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 22.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The parties acknowledge and agree that the unauthorized use or disclosure of confidential information is punishable by imprisonment or fine or both under applicable state and federal laws specific to the data released.\", \"statement_is\": \"not said\"}",
+   "seconds": 53.4
+  }
+ },
+ "f051": {
+  "one": {
+   "text": "NO",
+   "seconds": 16.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 22.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"information which, after receipt of the information by the Receiving Party, is lawfully obtained by the Receiving Party from a third party, but only after such information is so received, and provided such third party is under no obligation of confidence with respect to such information.\", \"statement_is\": \"not said\"}",
+   "seconds": 25.9
+  }
+ },
+ "f052": {
+  "one": {
+   "text": "NO",
+   "seconds": 14.7
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 19.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Each of us may disclose the other's confidential information if required to comply with a court order or other government demand that has the force of law.\", \"statement_is\": \"not said\"}",
+   "seconds": 28.1
+  }
+ },
+ "f053": {
+  "one": {
+   "text": "NO",
+   "seconds": 15.5
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 21.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Not reproduce the Confidential Information or any part thereof without the express written consent of Disclosing Party;\", \"statement_is\": \"false\"}",
+   "seconds": 32.5
+  }
+ },
+ "f054": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 17.5
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 14.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 21.6
+  }
+ },
+ "f055": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 20.8
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 21.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 25.3
+  }
+ },
+ "f056": {
+  "one": {
+   "text": "YES",
+   "seconds": 30.5
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 15.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"I/we acknowledge that we will receive confidential information about the Seller's business, operations, customers, and employees and agree not to start a business similar to the sellers listed above and not to solicit or contact Seller's employees or customers for a period of three years from the date herein.\", \"statement_is\": \"true\"}",
+   "seconds": 17.6
+  }
+ },
+ "f057": {
+  "one": {
+   "text": "NO",
+   "seconds": 29.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 17.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"3.2 Any Business Partner shall maintain the material as confidential and shall not publish, disclose or distribute all or any portion of it (or any copies of it) to any other person or permit any other person access to it, save for employees, consultants or agents of the Business Partner for purposes specifically related to Mandarin's use of the material.\", \"statement_is\": \"true\"}",
+   "seconds": 27.8
+  }
+ },
+ "f058": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 22.5
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 15.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 23.1
+  }
+ },
+ "f059": {
+  "one": {
+   "text": "NO",
+   "seconds": 16.8
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 17.6
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Recipient agrees not to disclose and the Discloser agrees to let the Recipient have the access to the Confidential Information as identified and reduced in writing or provided verbally or in any other way not reduced in writing at the time of such disclosure of the information.\", \"statement_is\": \"not said\"}",
+   "seconds": 27.6
+  }
+ },
+ "f060": {
+  "one": {
+   "text": "NO",
+   "seconds": 21.8
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 22.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Receiving Party shall have no obligations under this Agreement with respect to Confidential Information if it can demonstrate that the information: (a) is publicly available at the time of disclosure; (b) becomes publicly available after disclosure through no act of the receiving party or its representatives; (c) is in the receiving party’s possession free of obligation; (d) is developed by the receiving party without use of the Confidential Information or through other breach of this Agreement; (e) is disclosed to the receiving party by a third party without obligation; (e) is not identifiable as confidential; or (f) is required to be publicly disclosed pursuant to a properly executed subpoena or other regulatory or court order (“Order”), provided the receiving party (i) gives reasonable written notice to the disclosing party, (ii) gives the disclosing party a reasonable opportunity to respond to the Order, and (iii) limits disclosure to that portion of the Confidential Information required by the Order.\", \"statement_is\": \"not said\"}",
+   "seconds": 49.9
+  }
+ },
+ "f061": {
+  "one": {
+   "text": "NO",
+   "seconds": 27.5
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 12.6
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The term \\\"Information\\\" shall include all written information, verbal or otherwise presented in tangible or intangible way, including, but not limited to, trade secrets, discoveries, ideas, concepts, know-how, techniques, technology, products, designs, specifications, drawings, diagrams, data, computer programs, business activities and operations, reports, studies and other technical, commercial, financial information of each Party or its Affiliates.\", \"statement_is\": \"not said\"}",
+   "seconds": 43.7
+  }
+ },
+ "f062": {
+  "one": {
+   "text": "YES",
+   "seconds": 21.8
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 11.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"is independently developed by an employee, agent, or consultant of the Receiving Party with no knowledge of disclosure hereunder;\", \"statement_is\": \"true\"}",
+   "seconds": 46.5
+  }
+ },
+ "f063": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 17.1
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 15.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The RECEIVING PARTY understand and agrees that it is not allowed to sell, license or otherwise exploit any parts, products, services documents or information that embody in whole or in part any CONFIDENTIAL INFORMATION.\", \"statement_is\": \"not said\"}",
+   "seconds": 32.2
+  }
+ },
+ "f064": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 15.9
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 13.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 18.5
+  }
+ },
+ "f065": {
+  "one": {
+   "text": "YES",
+   "seconds": 16.8
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 20.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The term of this Agreement is two (2) years from the Effective Date, provided that the Receiving Party's duty to protect the Disclosing Party's Confidential Information shall survive expiration or termination of this Agreement and shall expire five (2) years from the date of disclosure.\", \"statement_is\": \"not said\"}",
+   "seconds": 18.4
+  }
+ },
+ "f066": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 17.7
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 21.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 18.5
+  }
+ },
+ "f067": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 19.2
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 19.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 12.0
+  }
+ },
+ "f068": {
+  "one": {
+   "text": "NO",
+   "seconds": 13.8
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 14.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"that it shall treat the Confidential Information directly or indirectly disclosed to it by the Disclosing Party as strictly confidential and will not without obtaining the prior written consent of the Disclosing Party disclose any part of the Confidential Information to any third party, except where compelled by law or regulation;\", \"statement_is\": \"false\"}",
+   "seconds": 34.9
+  }
+ },
+ "f069": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 12.7
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 14.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Confidential Information remains at all times the property of the Discloser, and other than as provided in this agreement, no rights in respect of the Confidential Information are granted or conveyed to the Recipient.\", \"statement_is\": \"not said\"}",
+   "seconds": 15.2
+  }
+ },
+ "f070": {
+  "one": {
+   "text": "NO",
+   "seconds": 14.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 22.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Nothing contained herein shall require the destruction or purging of Confidential Information maintained on routine computer system backup tapes, disks or similar storage devices.\", \"statement_is\": \"not said\"}",
+   "seconds": 22.8
+  }
+ },
+ "f071": {
+  "one": {
+   "text": "NO",
+   "seconds": 20.5
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 18.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The information that is intended to be covered by this agreement shall include, without limitation, any designs, concepts, ideas, technical, scientific, commercial information, know-how, trade secrets and processes, communicated to either party (\\\"the receiving party\\\") by the other party (\\\"the disclosing party\\\") or acquired by the receiving party from the disclosing party, during the course of the negotiations and discussions referred to in 1 as well as during the course of any appointment of the Company as contemplated in 1.\", \"statement_is\": \"false\"}",
+   "seconds": 27.1
+  }
+ },
+ "f072": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 21.8
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 18.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 22.3
+  }
+ },
+ "f073": {
+  "one": {
+   "text": "NO",
+   "seconds": 24.7
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 16.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 19.1
+  }
+ },
+ "f074": {
+  "one": {
+   "text": "NO",
+   "seconds": 22.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 21.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The term Confidential Information shall not include information, which is:\", \"statement_is\": \"not said\"}",
+   "seconds": 21.2
+  }
+ },
+ "f075": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 18.8
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 15.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 13.1
+  }
+ },
+ "f077": {
+  "one": {
+   "text": "NO",
+   "seconds": 15.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 23.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Neither VENDOR nor any of its employees, agents, contractors, or subcontractors shall sell, release, transfer, reprint, duplicate, recreate, disclose or permit the disclosure to any other person or entity of any of the Confidential Information or of any files, compilation, study, report, or analysis or data base containing, based on, or derived from the Confidential Information without the express written consent of UNIVERSITY and in full compliance with applicable state and federal privacy laws.\", \"statement_is\": \"false\"}",
+   "seconds": 43.5
+  }
+ },
+ "f076": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 19.3
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 18.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"If no recordal is made, the matter, discussions and all resolutions should be deemed to be confidential unless declared by the Board by resolution as not confidential.\", \"statement_is\": \"not said\"}",
+   "seconds": 31.6
+  }
+ },
+ "f078": {
+  "one": {
+   "text": "NO",
+   "seconds": 17.9
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 14.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Pitch Deck Fire agrees that if a Participant delivers to Pitch Deck Fire any information or data marked or identified as confidential or proprietary (\\\"confidential information\\\"), then Pitch Deck Fire shall not, except as otherwise permitted or instructed by the applicable Participant in writing (a) disclose or otherwise make available the confidential information to any third party except to the extent otherwise expressly permitted by this Agreement, (b) modify, copy, transmit, alter, merge, decompile, disassemble, reverse engineer or adapt any portion of the confidential information.\", \"statement_is\": \"true\"}",
+   "seconds": 30.7
+  }
+ },
+ "f079": {
+  "one": {
+   "text": "NO",
+   "seconds": 18.5
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 16.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Recipient shall receive all Information in strict confidence, shall exercise reasonable care to maintain the confidentiality and secrecy of the Information, and, except to the extent expressly permitted by this Non-Disclosure Agreement, shall not divulge Information to any third party without the prior written consent of Disclosing Party.\", \"statement_is\": \"false\"}",
+   "seconds": 44.2
+  }
+ },
+ "f080": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 24.7
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 16.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 21.2
+  }
+ },
+ "f082": {
+  "one": {
+   "text": "NO",
+   "seconds": 15.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 17.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Receiving Party shall not, without prior written approval of Disclosing Party, use for Receiving Party's own benefit, publish, copy, or otherwise disclose to others, or permit the use by others for their benefit or to the detriment of Disclosing Party, any Sensitive Information.\", \"statement_is\": \"false\"}",
+   "seconds": 38.5
+  }
+ },
+ "f081": {
+  "one": {
+   "text": "NO",
+   "seconds": 28.5
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 17.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Neither this Agreement, nor the disclosure of CEII hereunder, shall be construed in any way as granting any license or rights to any information or data now or hereafter owned or controlled by Disclosing Parties to Receiving Party and all such Confidential Information/CEII shall remain the property of Disclosing Parties.\", \"statement_is\": \"not said\"}",
+   "seconds": 26.0
+  }
+ },
+ "f083": {
+  "one": {
+   "text": "NO",
+   "seconds": 13.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 19.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Confidential Information must not be copied, reproduced, distributed, stored digitally or by other means, or passed to others at any time other than in accordance with this Confidentiality Agreement or with the prior written consent of Transnet.\", \"statement_is\": \"false\"}",
+   "seconds": 17.5
+  }
+ },
+ "f084": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 25.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Buyer acknowledges that it will be liable, responsible and accountable to each of Aldes, the Business/es and the Seller/s (jointly and severally) for a breach of this Agreement by itself or any of its related or inter related parties, employees, consultants, advisers and/or agents.\", \"statement_is\": \"not said\"}",
+   "seconds": 29.6
+  }
+ },
+ "f085": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 15.2
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 14.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 26.7
+  }
+ },
+ "f086": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 18.9
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 22.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 40.8
+  }
+ },
+ "f087": {
+  "one": {
+   "text": "NO",
+   "seconds": 17.1
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 14.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Confidential Information means any information disclosed by one party (the ‘Discloser’) to the other (the ‘Recipient’) relating directly or indirectly to Name of Technology/Project, file # which is identified by the Discloser, either orally or in writing, as confidential, either at the time of disclosure or, if disclosed orally, confirmed in writing within thirty (30) days following the original disclosure.\", \"statement_is\": \"true\"}",
+   "seconds": 58.5
+  }
+ },
+ "f088": {
+  "one": {
+   "text": "NO",
+   "seconds": 19.0
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 15.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"I/we acknowledge that we will receive confidential information about the Seller's business, operations, customers, and employees and agree not to start a business similar to the sellers listed above and not to solicit or contact Seller's employees or customers for a period of three years from the date herein.\", \"statement_is\": \"not said\"}",
+   "seconds": 50.3
+  }
+ },
+ "f089": {
+  "one": {
+   "text": "YES",
+   "seconds": 17.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 25.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"However, PwC may retain a copy of the confidential information for our internal purposes.\", \"statement_is\": \"true\"}",
+   "seconds": 37.1
+  }
+ },
+ "f090": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 14.2
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 23.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 19.0
+  }
+ },
+ "f091": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 12.6
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 14.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 23.9
+  }
+ },
+ "f092": {
+  "one": {
+   "text": "NO",
+   "seconds": 21.5
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 12.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Notwithstanding the return or destruction of any Confidential Information, each Party shall continue to be bound by its obligations of confidentiality and other obligations hereunder.\", \"statement_is\": \"false\"}",
+   "seconds": 25.2
+  }
+ },
+ "f093": {
+  "one": {
+   "text": "NO",
+   "seconds": 26.7
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 12.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The party receiving Confidential Information (the “Receiving Party”) shall not disclose Confidential Information to any third party without the prior written consent of the party disclosing such confidential information (the “Disclosing Party”) and shall restrict dissemination of Confidential Information within its own organization to those employees who have a need to have access to the Confidential Information.\", \"statement_is\": \"false\"}",
+   "seconds": 39.5
+  }
+ },
+ "f094": {
+  "one": {
+   "text": "NO",
+   "seconds": 27.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 22.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Recipient may disclose the Confidential Information only to its directors or employees who have a need to know the Confidential Information for the Purpose, provided that such party agrees to be bound by this or comparable agreements to the same extent as Recipient is bound and Recipient agrees to be responsible for any breach by these employees and directors.\", \"statement_is\": \"false\"}",
+   "seconds": 50.7
+  }
+ },
+ "f095": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 19.2
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 10.6
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 38.8
+  }
+ },
+ "f097": {
+  "one": {
+   "text": "NO",
+   "seconds": 13.0
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 23.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 16.7
+  }
+ },
+ "f096": {
+  "one": {
+   "text": "NO",
+   "seconds": 19.6
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 16.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Confidential information provided hereunder, or identifiable information derived therefrom, shall not be disclosed to any individual(s) that is/are not subject to this agreement.\", \"statement_is\": \"not said\"}",
+   "seconds": 28.0
+  }
+ },
+ "f098": {
+  "one": {
+   "text": "NO",
+   "seconds": 13.4
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 18.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Confidential Information does not include any information that Receiving Party can document: (i) is or becomes generally known to the public without fault of Receiving Party; (ii) was in its possession without any obligation of confidentiality prior to receipt thereof from Disclosing Party; (iii) is independently developed by Receiving Party without use of or reference to the Confidential Information of Disclosing Party; or (iv) is rightfully obtained by Receiving Party from a third party without any obligation of confidentiality to Disclosing Party.\", \"statement_is\": \"false\"}",
+   "seconds": 89.2
+  }
+ },
+ "f099": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 26.3
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 14.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Borrower shall not be required to keep the Information confidential to the extent that the Information (a) becomes publicly known through means other than a breach of this Agreement by Borrower; (b) was in the possession of Borrower prior to receipt thereof from the Lending Agent; or (c) is independently learned, obtained or developed by Borrower without violating the terms of this Agreement.\", \"statement_is\": \"not said\"}",
+   "seconds": 71.8
+  }
+ },
+ "f100": {
+  "one": {
+   "text": "NO",
+   "seconds": 31.9
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 11.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Receiving Party may create a copy of some Confidential Information in some circumstances.\", \"statement_is\": \"not said\"}",
+   "seconds": 47.5
+  }
+ },
+ "f101": {
+  "one": {
+   "text": "NO",
+   "seconds": 28.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 8.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"not disclosed to any Unauthorised Person;\", \"statement_is\": \"false\"}",
+   "seconds": 32.1
+  }
+ },
+ "f102": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 16.2
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 11.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The State makes no representations or warranties as to the accuracy or completeness of any Confidential Information;\", \"statement_is\": \"not said\"}",
+   "seconds": 21.3
+  }
+ },
+ "f104": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.3
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Each Party as Receiving Party expressly agrees and accepts that except in the case of fraud, no representation or warranty, express or implied, is made by the Disclosing Party as to the accuracy, completeness, reasonableness or otherwise in respect of the use of the Information, and that neither the Disclosing Party or any of its affiliates nor any of its or their respective employees, officers, secondees, agents, consultants, sub-contractors and professional advisers (as applicable) shall have any liability to the Receiving Party as a result of the Receiving Party's possession or use of the Information.\", \"statement_is\": \"not said\"}",
+   "seconds": 65.5
+  }
+ },
+ "f103": {
+  "one": {
+   "text": "NO",
+   "seconds": 16.7
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 14.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"not to disclose any Confidential Information to any person or entity other than to such of its employees who need to know for the Purpose (\\\"Permitted Disclosees\\\"), provided that the Receiving Party shall ensure that its Permitted Disclosees keep all Confidential Information confidential and only use it on the terms of this Agreement, as if such Permitted Disclosees were party to this Agreement.\", \"statement_is\": \"false\"}",
+   "seconds": 39.1
+  }
+ },
+ "f105": {
+  "one": {
+   "text": "YES",
+   "seconds": 17.5
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 18.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"is hereafter independently developed by Receiver without the aid, application or use of any Confidential Information;\", \"statement_is\": \"true\"}",
+   "seconds": 37.1
+  }
+ },
+ "f106": {
+  "one": {
+   "text": "YES",
+   "seconds": 18.6
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 16.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"This Agreement shall inure to the benefit of any successors.\", \"statement_is\": \"true\"}",
+   "seconds": 26.3
+  }
+ },
+ "f107": {
+  "one": {
+   "text": "YES",
+   "seconds": 24.7
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 18.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The CONFIDENTIAL INFORMATION shall be used by the RECEIVING PARTY solely for the purpose of discussing AG Projects' services and products.\", \"statement_is\": \"true\"}",
+   "seconds": 36.3
+  }
+ },
+ "f108": {
+  "one": {
+   "text": "YES",
+   "seconds": 15.1
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 10.6
+  },
+  "quote": {
+   "text": "{\"sentence\": \"All information disclosed by a Party or by Affiliates of a Party to the other Party or its respective Affiliates orally, electronically, writing or by any other means during the data sharing negotiations shall be considered as confidential unless expressly stated otherwise by the disclosing Party.\", \"statement_is\": \"true\"}",
+   "seconds": 61.8
+  }
+ },
+ "f109": {
+  "one": {
+   "text": "NO",
+   "seconds": 15.6
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Recipient shall not make any copies of Disclosing Party's Confidential Information except as needed for the Business Purpose.\", \"statement_is\": \"not said\"}",
+   "seconds": 36.7
+  }
+ },
+ "f110": {
+  "one": {
+   "text": "NO",
+   "seconds": 19.3
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 9.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"If Confidential Information is in written form, the Disclosing Party shall label or stamp the materials with the word \\\"Confidential\\\" or some similar warning.\", \"statement_is\": \"not said\"}",
+   "seconds": 30.5
+  }
+ },
+ "f111": {
+  "one": {
+   "text": "NO",
+   "seconds": 18.0
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"2.1. Either party agrees that it shall ensure that it and its associated companies and their respective officers and employees shall keep confidential, both during and after the duration of the agreement, all information which:\", \"statement_is\": \"not said\"}",
+   "seconds": 35.2
+  }
+ },
+ "f112": {
+  "one": {
+   "text": "NO",
+   "seconds": 22.2
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 10.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"WHEREAS, Minnesota Power is willing to disclose such proprietary, non-public information regarding its Payment Schedule; and\", \"statement_is\": \"not said\"}",
+   "seconds": 33.7
+  }
+ },
+ "f113": {
+  "one": {
+   "text": "NO",
+   "seconds": 16.3
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 10.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 24.6
+  }
+ },
+ "f116": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 18.7
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 10.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 25.0
+  }
+ },
+ "f114": {
+  "one": {
+   "text": "NO",
+   "seconds": 46.3
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 5.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"It includes information of third parties in VELCO's possession that VELCO is obligated to keep confidential.\", \"statement_is\": \"not said\"}",
+   "seconds": 24.1
+  }
+ },
+ "f117": {
+  "one": {
+   "text": "NO",
+   "seconds": 22.3
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 5.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 17.5
+  }
+ },
+ "f115": {
+  "one": {
+   "text": "NO",
+   "seconds": 45.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 10.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Receiving Party may make disclosures required by law or court order provided the Receiving Party uses diligent reasonable efforts to limit disclosure and has allowed the Disclosing Party to seek a protective order.\", \"statement_is\": \"not said\"}",
+   "seconds": 20.0
+  }
+ },
+ "f118": {
+  "one": {
+   "text": "NO",
+   "seconds": 22.0
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 5.6
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Each party's Confidential Information shall remain its own property.\", \"statement_is\": \"not said\"}",
+   "seconds": 25.8
+  }
+ },
+ "f119": {
+  "one": {
+   "text": "NO",
+   "seconds": 22.2
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"This Material shall include, without limitation: (i) Data and/or Studies acquired, licensed, developed or contracted or obligated for by the Consortium pursuant to Section 10 of the Consortium Agreement; (ii) Registration Dossier - technical dossier comprising studies, including test results; study summaries; proposals for testing; classification and labelling; guidance on safe use; plus a chemical safety report; and (iii) draft Registration Dossier, interim and working documents related to the preparation of the Registration Dossier, know-how, technical information, researches, methods, practices, procedures, processes, formulas and more generally any information with respect to substances that is made available, in written or oral form, to the Receiving Party by the Consortium and/or the Consortium Members.\", \"statement_is\": \"not said\"}",
+   "seconds": 40.8
+  }
+ },
+ "f120": {
+  "one": {
+   "text": "YES",
+   "seconds": 22.2
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 10.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Each party agrees that, for a period of 18 months following the date of this Agreement, it shall not solicit to employ or enter into a consulting arrangement with any of the officers, employees, directors or consultants of the other party which whom such party has had contact or were identified to such party in connection with its evaluation of a possible transaction between the parties.\", \"statement_is\": \"true\"}",
+   "seconds": 53.5
+  }
+ }
+}

@@ -82,7 +82,7 @@ def contracts():
         for n, pages, said, bad, flips, right in rows: print(f"  {n}\n    gave an answer     {span(said, pages)}\n    wrong when it did  {span(bad, said)}\n    said the exact opposite of the contract  {flips}\n    right, of all pages {span(right, pages)}")
 def contracts_table(table):
     rows = contract_rows("final")
-    return table(("", "Gave an answer", "Wrong when it did", "Said the opposite"), [(n, f"{s} of {p}", f"{b} of {s} ({b / s:.0%})", str(f)) for n, p, s, b, f, _ in rows]) if rows else ""
+    return table(("", "Gave an answer", "Wrong when it did", "Said the opposite", "Right, of all pages"), [(n, f"{s} of {p}", f"{b} of {s} ({b / s:.0%})", str(f), f"{r} of {p}") for n, p, s, b, f, r in rows]) if rows else ""
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     from fresh import FRESH; import bad_photos
