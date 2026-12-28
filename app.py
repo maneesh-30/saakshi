@@ -6,7 +6,7 @@ Sample papers use answers saved from a real Patram run (results/practice_answers
 import base64, datetime, html, json, os, pathlib, queue, re, secrets, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from answers import NO_ADVICE, NOT_FOUND, checked, wants_advice
-from other import judge_other, said
+from other import judge_other, opinion, opinion_ask, said
 from rules import MONEY, TYPES, check, inr_words, needs_money, story
 from told import understand
 HERE = pathlib.Path(__file__).parent; PORT = int(os.environ.get("PORT", 8000)); MAX = 12_000_000
@@ -55,8 +55,8 @@ class Desk:
     def done(self, i, out):
         self.seen = time.time(); j = self.jobs.get(i)
         if not j: return
-        if j["kind"] == "read" and j["told"]["kind"] == "other" and isinstance(out.get("answers"), dict):   # a paper outside the ten kinds: also ask what it is
-            j.update(kind="about", question=ABOUT, answers=out["answers"], taken=0, first=out.get("seconds") or 0); return self.todo.put(i)
+        if j["kind"] == "read" and j["told"]["kind"] == "other" and isinstance(out.get("answers"), dict):   # a paper outside the ten kinds: also ask its opinion
+            j.update(kind="about", question=opinion_ask(j["told"]["words"]), answers=out["answers"], taken=0, first=out.get("seconds") or 0); return self.todo.put(i)
         j["image"] = None; j["out"] = out
     def result(self, i):
         j = self.jobs.get(i)
@@ -65,11 +65,10 @@ class Desk:
         o = j["out"]
         if j["kind"] == "read" and isinstance(o.get("answers"), dict): return 200, dict(judge(j["told"], o["answers"]), source="live", seconds=o.get("seconds"))
         if j["kind"] == "about":
-            text = plain(j["answers"].get("copy", "")); s = checked(str(o.get("answer", "")), text, ABOUT)
-            return 200, dict(judge_other(j["told"], j["answers"], text, "" if s == NOT_FOUND else s), text=text, source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
+            text = plain(j["answers"].get("copy", "")); honest, about = opinion(o.get("answer")); s = checked(about, text)
+            return 200, dict(judge_other(j["told"], j["answers"], text, honest, "" if s == NOT_FOUND else s), text=text, source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
         if j["kind"] == "ask" and "answer" in o: return 200, dict(answer=checked(str(o["answer"]), j["text"], j["question"]), seconds=o.get("seconds"))
         return 502, dict(error="Patram could not read that. Please try again.")
-ABOUT = "What is this document for, and who is it between?"
 DESK = Desk(); CLOSED = "Patram is not connected right now, so I can't read papers yet."
 
 def judge(told, a):

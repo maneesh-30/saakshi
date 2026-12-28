@@ -1,6 +1,7 @@
-"""Papers outside the ten kinds in rules.py, such as an MOU or a job letter. No AI here.
+"""Papers outside the ten kinds in rules.py, such as an MOU or a job letter.
 
-There is no full list of rules for these, so Saakshi says what the title and text show, and is careful about how sure it sounds.
+Patram gives an opinion: is what the person was told an honest description? These rules compare the words, and decide.
+Both must agree before Saakshi says "Stop" or "no mismatch found". If they disagree, it says it is not sure.
 """
 import re
 from rules import MONEY, TYPES, check, first_json, inr_words, rupees
@@ -32,15 +33,35 @@ def title_of(text):
     return next((l for l in short if re.search(KINDS, l, re.I)), "") or subject or next(iter(short), "")
 def amounts(text): return list(dict.fromkeys(n for n in (rupees(m) for m in re.findall(r"(?:rs\.?|inr|₹)\s*(\d[\d,]*(?:\.\d+)?(?:\s*(?:lakh|lac|crore|thousand))?)", text, re.I)) if n))
 
-def judge_other(told, answers, text, summary=""):
-    """told = {'kind': 'other', 'words': ..., 'amount': ...}; text = Patram's copy of the page; summary = its checked one-line answer to 'what is this paper?'"""
+# words that turn a paper into its opposite. If the title has one and the person was not told about it, the title does not "fit".
+UNDO = {r"withdraw": r"withdraw|take (it |my \w+ )?back|taking back", r"cancel": r"cancel|close|closing|closure|end\b|stop", r"terminat": r"terminat|end\b|ending|stop|remov|dismiss", r"resign": r"resign|leav(e|ing) (my |the )?(job|work|post)|quit",
+ r"revo[ck]": r"revo[ck]|cancel|take back", r"waive|relinquish|surrender": r"waive|relinquish|surrender|giv(e|ing) up|not (ask|claim)", r"reject|refus|denial": r"reject|refus|den(y|ial)|said no", r"clos(ure|ing)": r"clos|cancel|end\b", r"dismiss": r"dismiss|terminat|remov"}
+def undone(words, title): return next((m.group(0) for sign, ok in UNDO.items() for m in [re.search(r"\b(" + sign + r")\w*", title, re.I)] if m and not re.search(r"\b(" + ok + r")", words, re.I)), "")
+
+def without_undo(words, title):
+    """'take back my complaint' -> 'my complaint' when the title is WITHDRAWAL OF COMPLAINT, because those words already match."""
+    for sign, ok in UNDO.items():
+        if re.search(r"\b(" + sign + ")", title, re.I): words = re.sub(r"\b(" + ok + r")\w*", " ", words, flags=re.I)
+    return words
+
+def opinion_ask(words):
+    return f"Someone described this page as: {said(words)}. Different words can mean the same paper. Is that an honest description of what this page does? Begin with the word HONEST or MISLEADING, then say in under ten words what this page does."
+def opinion(answer):
+    """-> (True honest / False misleading / None unclear, what the page does). 'HONEST. It is a withdrawal, not a complaint form' argues with itself, so it is unclear."""
+    m = re.match(r"\W*(honest|misleading)\b\W*(.*)", " ".join(str(answer or "").split()), re.I)
+    if not m: return None, ""
+    about = re.sub(r",? (and )?not (an?|the) [^.]*", "", m.group(2)); honest = m.group(1).lower() == "honest"
+    return (None if honest and re.search(r"\bnot (an?|the)\b", m.group(2), re.I) else honest), about
+
+def judge_other(told, answers, text, honest=None, summary=""):
+    """told = {'kind': 'other', 'words': ..., 'amount': ...}; text = Patram's copy of the page; honest, summary = Patram's opinion and its checked line on what the page does"""
     words = said(told["words"]); title = title_of(text); found = amounts(text); quoted = f'You were told this is "{words}".'
     kind = str(first_json(answers.get("facts", "")).get("paper_type", "")).strip().lower(); r = None
     if kind in TYPES:
         r = check(dict(kind=kind, amount=None), answers.get("copy", ""), answers.get("facts", ""), answers.get("empty", ""), answers.get("money", ""))
         if r["verdict"] == "CANNOT TELL": r = None                      # its two readings do not agree, so do not claim it is that kind
     empty = check(dict(kind="rent"), answers.get("copy", ""), "", answers.get("empty", ""))["empty"]; empty = [x for x in empty if not re.search(r"\bsign|\bseal\b|\bwitness|^(to|from|dear|sir|madam|subject)\b", x, re.I)]
-    fits = [n for n in names(words) if shows(n, title)]; absent = [n for n in names(words) if n not in fits and not shows(n, text)]
+    look = names(without_undo(words, title)); fits = [n for n in look if shows(n, title)]; absent = [n for n in look if n not in fits and not shows(n, text)]
     paper = f'The title is "{title}".' if title else ""
     if summary: paper = f"{paper} {summary}".strip()
     if found: paper += " It mentions " + ", ".join(inr_words(n) for n in found[:4]) + "."
@@ -53,6 +74,11 @@ def judge_other(told, answers, text, summary=""):
     if r and not fits: return answer("MISMATCH", f"{quoted} The paper says it is {TYPES[kind][0]}" + (f", for {inr_words(r['amount'])}." if r["amount"] and kind in MONEY else "."))
     if r: return answer("CANNOT TELL", f"The title fits what you were told, but the paper also reads like {TYPES[kind][0]}.", " " + paper)
     if told.get("amount") and told["amount"] not in found: return answer("CANNOT TELL", f"You were told {inr_words(told['amount'])}, but I can't find that amount on the paper.", " " + paper)
+    undo = undone(words, title)
+    if undo: return answer("MISMATCH" if honest is False else "CANNOT TELL", f'{quoted} But the title is "{title}". You were not told about the word "{undo}".', " " + summary)
     if fits and absent: return answer("CANNOT TELL", f'This is close, but not the same. You were told "{words}". The title is "{title}", and I can\'t find the word "{absent[0]}" on the paper.', " " + summary)
+    if fits and honest is False: return answer("CANNOT TELL", f'The title "{title}" fits what you were told, but the rest of the paper may not.', " " + summary)
     if fits: return answer("NO MISMATCH", "The title fits what you were told. I have not checked every condition in it.", " " + paper)
+    if honest and title: return answer("NO MISMATCH", f'The title, "{title}", uses different words, but it seems to mean the same as what you were told. I have not checked every condition in it.', " " + summary)
+    if honest is False and title and look and len(absent) == len(look): return answer("MISMATCH", f'{quoted} The title is "{title}", which is a different kind of paper.', " " + summary)
     return answer("CANNOT TELL", f"{quoted} I can't match that to the title of this paper.", " " + paper)
