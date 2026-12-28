@@ -56,7 +56,7 @@ Four tests of 40 papers, 20 with a lie, each read once. Each cell shows lies cau
 
 **Real contracts.** On 120 pages from the public ContractNLI benchmark we tried answering only when three questions agree. It was right on 40 of 120 pages and one plain question on 79 of 120, so we did not keep it.
 
-**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and a simple form takes longer, about 25 seconds more, because each sentence is asked about too. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
+**Speed and cost.** These are estimates for one T4 GPU, from the times of the easier papers. A paper with money in it takes about 30 seconds: 2.0 pages a minute, or $2.93 of GPU time for 1,000 pages. A simple form takes about 55 seconds, because each sentence is asked about too: 1.1 pages a minute, or $5.32 of GPU time for 1,000 pages. We use Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
 
 ## What went wrong, and what we changed
@@ -65,7 +65,7 @@ The harder test gave three false alarms. In two, a note saying "This is not a po
 
 Then we tested on 40 fresh papers, worded by a separate AI helper that was not shown our rules or questions. It went badly: Saakshi caught 10 of 20 lies and was not sure on 17 of the 40 papers, while Patram told what to look for caught 17. Our rules leaned on particular words, and new wording left them unsure.
 
-So we redesigned the check. Shown a whole page, Patram often misses one bad sentence. Shown that sentence alone, it does much better, so Saakshi now asks about each sentence of a simple form. We fixed the new rules and saved them in the repo before Patram read a second set of 40 papers, worded by another helper.
+So we redesigned the check. Shown a whole page, Patram often misses one bad sentence. Shown that sentence alone, it did much better on papers we had already seen, so Saakshi now asks about each sentence of a simple form. On test 4 the gain was small: 17 lies caught with this step, 15 without it. We fixed the new rules and saved them in the repo before Patram read a second set of 40 papers, worded by another helper.
 
 ## Limits
 

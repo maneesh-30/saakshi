@@ -45,7 +45,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `print_these.pdf` | The 10 papers to print and photograph with a real phone |
 | `results/` | The Kaggle reports and every raw answer Patram gave |
 | `run_all.py` | Recomputes every result from those answers |
-| `fresh.py`, `bad_photos.py`, `real_papers.py`, `benchmark/` | The fresh papers, the spoiled photos, 30 real contracts and the public contract benchmark |
+| `fresh.py`, `bad_photos.py`, `real_papers.py`, `benchmark/` | The fresh papers, the spoiled photos, 30 real contracts (this test is locked but not finished, so no result is given yet) and the public contract benchmark |
 | `rules_first.py`, `rules_second.py`, `rules_third.py` | The rules as they were when the harder test and the two fresh tests were read |
 | `make_page.py`, `docs/` | Builds the judges' page from the saved answers |
 | `WRITEUP.md` | The two-page write-up |
@@ -150,13 +150,13 @@ An idea we tried and did not keep: answer only when three questions agree. It st
 | Blurry | 5 of 7 / 6 of 7 | 2 of 7 / 0 of 7 | 4 / 1 |
 | Bottom cut off | 3 of 7 / 3 of 7 | 2 of 7 / 1 of 7 | 4 / 4 |
 
-**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and a simple form takes longer, about 25 seconds more, because each sentence is asked about too. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
+**Speed and cost.** These are estimates for one T4 GPU, from the times of the easier papers. A paper with money in it takes about 30 seconds: 2.0 pages a minute, or $2.93 of GPU time for 1,000 pages. A simple form takes about 55 seconds, because each sentence is asked about too: 1.1 pages a minute, or $5.32 of GPU time for 1,000 pages. We use Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
 
 ## Limits
 
 - We wrote both the rules and most of the papers, so papers made by other people may be harder.
 - The app itself was tested only on made-up papers in English, drawn by computer. Some are made to look like phone photos.
-- Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter, get a lighter check. The rules compare what the person said with the title and the text, and Patram says if the description is honest. If the two clearly disagree, Saakshi says it is not sure. On 12 made-up descriptions of 6 pages, read once after this was fixed (commit `59fcfec`): 9 right, 3 "not sure", 0 wrong. That is a very small trial, on clean pages we wrote ourselves. Run `python score_other.py` to recompute it.
+- Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter, get a lighter check. The rules compare what the person said with the title and the text, and Patram says if the description is honest. If the title is a different kind of paper and nothing they said is on the page, Saakshi warns them. If the signs point both ways, it says it is not sure. On 12 made-up descriptions of 6 pages, read once after this was fixed (commit `59fcfec`): 9 right, 3 "not sure", 0 wrong. That is a very small trial, on clean pages we wrote ourselves. Run `python score_other.py` to recompute it.
 - Not yet tested with blind users.
 - Every name, number and place in the samples is invented.
