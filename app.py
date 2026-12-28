@@ -6,6 +6,7 @@ Sample papers use answers saved from a real Patram run (results/practice_answers
 import base64, datetime, html, json, os, pathlib, queue, re, secrets, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from answers import NO_ADVICE, NOT_FOUND, checked, wants_advice
+from reader import LIMIT, careful_ask
 from other import judge_other, opinion, opinion_ask, said
 from rules import MONEY, TYPES, check, inr_words, needs_money, story
 from told import understand
@@ -51,13 +52,15 @@ class Desk:
             try: i = self.todo.get(timeout=max(0.05, end - time.time()))[2]
             except queue.Empty: break
             j = self.jobs.get(i)
-            if j and time.time() - j["made"] < 150: j["taken"] = time.time(); return dict(id=i, kind=j["kind"], image=j["image"], told=j.get("told"), question=j.get("question"), prompt=j.get("prompt"), limit=j.get("limit"))
+            if j and time.time() - j["made"] < 150: j["taken"] = time.time(); return dict(id=i, kind="raw" if j["kind"] == "careful" else j["kind"], image=j["image"], told=j.get("told"), question=j.get("question"), prompt=j.get("prompt"), limit=j.get("limit"))
         self.seen = time.time(); return {}
     def done(self, i, out):
         self.seen = time.time(); j = self.jobs.get(i)
         if not j: return
         if j["kind"] == "read" and j["told"]["kind"] == "other" and isinstance(out.get("answers"), dict):   # a paper outside the ten kinds: also ask its opinion
             j.update(kind="about", question=opinion_ask(j["told"]["words"]), answers=out["answers"], taken=0, first=out.get("seconds") or 0); return self.put(i)
+        if j["kind"] == "read" and isinstance(out.get("answers"), dict):   # a second witness: one careful, direct question
+            j.update(kind="careful", prompt=careful_ask(story(j["told"])), limit=LIMIT["careful"], answers=out["answers"], taken=0, first=out.get("seconds") or 0); return self.put(i)
         j["image"] = None; j["out"] = out
     def result(self, i):
         j = self.jobs.get(i)
@@ -65,6 +68,7 @@ class Desk:
         if j["out"] is None: return (200, dict(waiting=True)) if time.time() - j["made"] < 180 else (504, dict(error="Patram took too long. Please try again."))
         o = j["out"]
         if j["kind"] == "read" and isinstance(o.get("answers"), dict): return 200, dict(judge(j["told"], o["answers"]), source="live", seconds=o.get("seconds"))
+        if j["kind"] == "careful": return 200, dict(judge(j["told"], dict(j["answers"], careful=str(o.get("answer", "")))), source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
         if j["kind"] == "about":
             text = plain(j["answers"].get("copy", "")); honest, about = opinion(o.get("answer")); s = checked(about, text)
             return 200, dict(judge_other(j["told"], j["answers"], text, honest, "" if s == NOT_FOUND else s), text=text, source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
@@ -74,7 +78,7 @@ class Desk:
 DESK = Desk(); CLOSED = "Patram is not connected right now, so I can't read papers yet."
 
 def judge(told, a):
-    r = check(told, a.get("copy", ""), a.get("facts", ""), a.get("empty", ""), a.get("money", ""), a.get("extra", ""))
+    r = check(told, a.get("copy", ""), a.get("facts", ""), a.get("empty", ""), a.get("money", ""), a.get("extra", ""), a.get("careful", ""))
     if r["verdict"] == "NO MISMATCH" and r["kind"] in MONEY and not told.get("amount"):
         r["verdict"] = "MISMATCH"; r["why"] = f"You were not told an amount. The paper says {inr_words(r['amount'])}."; r["say"] = "Stop. " + r["why"]
     kind = r.get("hidden") or r["kind"]; paper = story(dict(kind=kind, amount=r["amount"] if kind in MONEY else None)) if kind in TYPES else None
@@ -136,7 +140,7 @@ class Site(BaseHTTPRequestHandler):
             if base64.b64decode(q.get("image", ""), validate=True)[:3] != b"\xff\xd8\xff": raise ValueError("not a JPEG")
             if not DESK.open(): return self.send(503, dict(error=CLOSED))
             self.send(200, dict(job=DESK.add(kind="read", image=q["image"], told=told)))
-        except (ValueError, KeyError, TypeError): self.send(400, dict(error="I could not understand that request."))
+        except (ValueError, KeyError, TypeError, AttributeError): self.send(400, dict(error="I could not understand that request."))
         except OSError: self.send(502, dict(error="Patram is busy. Please try again in a minute."))
 
 if __name__ == "__main__":

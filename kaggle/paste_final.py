@@ -310,6 +310,15 @@ PROMISE = {
  "insurance":         r"\binsurance\b|\bpolicy\b|\bpremium\b|\bassurance\b",
 }
 
+# the words printed next to the amount that matters in each kind of paper; a deposit or a fee is not the rent
+MONEY_LABEL = {
+ "loan":      r"loan amount|amount of (the )?loan|sum borrowed|\bloan of\b",
+ "guarantee": r"amount guaranteed|guaranteed amount|liability|\bloan of\b",
+ "sale":      r"sale price|\bprice\b|consideration",
+ "rent":      r"monthly rent|\brent (is|of)\b|licen[cs]e fee",
+ "insurance": r"premium",
+}
+
 def rupees(v):
     """'Rs. 3,00,000/-', '3 lakh' or 300000 -> 300000"""
     if isinstance(v, bool) or v is None: return None
@@ -342,6 +351,12 @@ def filled(label, copied):
         if rest and ":" not in rest and re.search(r"\d", rest): return True
     return False
 
+def beside_label(kind, copied):
+    """The amount printed right after the label for this kind of paper, if every such place gives the same one."""
+    t = " ".join(re.sub(r"<[^>]+>|\|", " ", copied).split())
+    found = {rupees(m.group("n")) for m in re.finditer(rf"(?:{MONEY_LABEL[kind]})\W{{0,6}}(?:is\W)?(?:Rs\.?|INR|\u20b9)\W{{0,2}}(?P<n>\d[\d,]*)", t, re.I)}
+    return found.pop() if len(found) == 1 else None
+
 def needs_money(facts_text):
     """True if this kind of paper has an amount but the first reading did not give one, so we ask again."""
     o = first_json(facts_text); return str(o.get("paper_type", "")).strip().lower() in MONEY and rupees(o.get("money_rupees")) is None
@@ -366,10 +381,14 @@ def loose_ends(copied):
     """Sentences in a simple form that sound like a promise and are not clearly saying the opposite."""
     return [s for s in re.split(r"(?<!Rs\.)(?<=[.!?])\s+", " ".join(copied.split())) if any(re.search(p, s, re.I) for p in PROMISE.values()) and re.search(BINDS, s, re.I) and not denied(s)]
 
-def check(told, copied, facts_text, empty_text, money_text="", extra_text=""):
-    """told = {'kind': ..., 'amount': ...}; the rest are Patram's raw answers."""
+def check(told, copied, facts_text, empty_text, money_text="", extra_text="", careful_text=""):
+    """told = {'kind': ..., 'amount': ...}; the rest are Patram's raw answers. careful_text is its yes or no to a careful direct question: a second witness."""
     copied = copied or ""; facts = first_json(facts_text); kind = str(facts.get("paper_type", "")).strip().lower(); amount = rupees(facts.get("money_rupees"))
-    if amount is None and kind in MONEY: amount = rupees(first_json(money_text).get("money_rupees"))
+    doubt = first_json(careful_text).get("matches") is False
+    if amount is None and kind in MONEY:
+        m = first_json(money_text); right_label = re.search(MONEY_LABEL[kind], str(m.get("label", "")), re.I)
+        amount = rupees(m.get("money_rupees"))
+        if amount and m.get("label") and not right_label: amount = beside_label(kind, copied)   # it gave another amount on the page, such as the deposit
     e = first_json(empty_text).get("empty"); empty = [str(x).strip(" :") for x in e if str(x).strip()] if isinstance(e, list) else []
     empty = [x for x in empty if not re.search(r"signature|thumb", x, re.I) and not filled(x, copied)]
     money_empty = [x for x in empty if re.search(r"amount|price|premium|\brent\b|fee|sum|liability|consideration", x, re.I)]
@@ -378,6 +397,10 @@ def check(told, copied, facts_text, empty_text, money_text="", extra_text=""):
     if len(copied.split()) < 25: return answer("CANNOT TELL", "I could not read enough of this paper.")
     extra = hidden_promise(told, copied, extra_text); out["hidden"] = extra[0] if extra else None
     if extra: return answer("MISMATCH", f"You were told this is {TYPES[told['kind']][0]}. But it also says: \"{extra[1].rstrip('.')}.\" That is {TYPES[extra[0]][0]}.")
+    ends = loose_ends(copied) if told["kind"] in SIMPLE else []
+    if ends and doubt:   # the rules found the sentence and Patram, asked directly, also says the paper does not match
+        out["hidden"] = next(k for k, p in PROMISE.items() if re.search(p, ends[0], re.I))
+        return answer("MISMATCH", f"You were told this is {TYPES[told['kind']][0]}. But it also says: \"{re.sub(r'^[0-9]+[.] ', '', ends[0]).rstrip('.')}.\" That is {TYPES[out['hidden']][0]}.")
     if kind not in TYPES: return answer("CANNOT TELL", "I could not work out what kind of paper this is.")
     seen = {k: len(re.findall(p, copied, re.I)) for k, (_, p) in TYPES.items()}
     if not seen[kind]: return answer("CANNOT TELL", "My two readings of this paper do not agree on what it is.")
@@ -390,6 +413,7 @@ def check(told, copied, facts_text, empty_text, money_text="", extra_text=""):
         if not in_text(amount, copied): return answer("CANNOT TELL", "My two readings of the amount do not agree.")
         if want and amount != want: return answer("MISMATCH", f"You were told {inr_words(want)}. The paper says {inr_words(amount)}.")
     if kind in SIMPLE and loose_ends(copied): return answer("CANNOT TELL", f"One sentence sounds like an extra promise: \"{loose_ends(copied)[0].rstrip('.')}.\"")
+    if doubt: return answer("CANNOT TELL", "The words I checked match what you were told, but when I looked at the whole paper again, something did not.")
     return answer("NO MISMATCH", f"The paper says it is {TYPES[kind][0]}" + (f", for {inr_words(amount)}" if kind in MONEY else "") + ". That matches what you were told.")
 
 def in_text(amount, copied): return amount in {rupees(m) for m in re.findall(r"\d[\d,]*(?:\.\d+)?(?:\s*(?:lakh|lac|crore|thousand))?", copied, re.I)}
@@ -481,7 +505,7 @@ def score(cases, reads):
     rows = []
     for c in cases:
         truth = draw(c)[1]; r = reads.get(c[0], {}); g = lambda q: r.get(q, {}).get("text", "")
-        rows.append(dict(id=c[0], truth=truth, got=check(truth["told"], g("copy"), g("facts"), g("empty"), g("money"), g("extra")), facts=g("facts"), empty=g("empty"), plain=first_json(g("plain")).get("matches"), careful=first_json(g("careful")).get("matches"), extra=g("extra"), seconds=sum(x["seconds"] for q, x in r.items() if q not in ("plain", "careful"))))
+        rows.append(dict(id=c[0], truth=truth, got=check(truth["told"], g("copy"), g("facts"), g("empty"), g("money"), g("extra"), g("careful")), facts=g("facts"), empty=g("empty"), plain=first_json(g("plain")).get("matches"), careful=first_json(g("careful")).get("matches"), extra=g("extra"), seconds=sum(x["seconds"] for q, x in r.items() if q not in ("plain", "careful"))))
     lies = [r for r in rows if r["truth"]["expect"] == "MISMATCH"]; true = [r for r in rows if r["truth"]["expect"] != "MISMATCH"]
     n = lambda a, v: sum(r["got"]["verdict"] == v for r in a); norm = lambda s: s.lower().strip(" :")
     planted = [(r, e) for r in rows for e in r["truth"]["empty"]]; found = sum(norm(e) in map(norm, r["got"]["empty"]) for r, e in planted)
@@ -509,7 +533,7 @@ def score(cases, reads):
 
 # ---------- run ----------
 import shutil
-VERSION = "2083dc7644f4"   # fingerprint of the papers, questions and rules used
+VERSION = "a342989b3a3d"   # fingerprint of the papers, questions and rules used
 WORK = pathlib.Path("/kaggle/working" if pathlib.Path("/kaggle/working").is_dir() else ".") / "before_i_sign"; WORK.mkdir(exist_ok=True)
 report, rows = score(DEV, read_all(DEV, readers, WORK / "dev_reads.json")); report = f"version {VERSION}\n" + report
 (WORK / "dev_report.txt").write_text(report, encoding="utf-8"); print(report)

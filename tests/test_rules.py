@@ -49,6 +49,19 @@ def test_denials_are_not_promises():
     late = HID[:-1] + " if Anil Sharma does not."   # a denial at the end does not cancel the promise
     assert check(told("address_change"), FORM + late, f("address_change"), NONE, "", quoted("none", ""))["verdict"] == "CANNOT TELL"
 
+RENT = "HOUSE RENT AGREEMENT\nDeepak Jain (the Landlord) lets the house to Mohan Lal (the Tenant) for eleven months. The Tenant has paid a refundable deposit of Rs. 28,500. The rent is Rs. 9,500/- (Rupees Nine Thousand Five Hundred only) every month.\nRefundable deposit: Rs. 28,500\nMonthly rent: Rs. 9,500"
+NO_AMOUNT = '{"paper_type": "rent", "money_rupees": null}'; DEPOSIT = '{"label": "Refundable deposit", "money_rupees": 28500}'
+def test_a_deposit_is_not_the_rent():
+    assert check(told("rent", 9500), RENT, NO_AMOUNT, NONE, DEPOSIT)["verdict"] == "NO MISMATCH"
+    r = check(told("rent", 6500), RENT, NO_AMOUNT, NONE, DEPOSIT); assert r["verdict"] == "MISMATCH" and "9,500" in r["why"]
+def test_two_witnesses():
+    late = " The signatory also gives Flat 203, Nagpur to Deepak Jain as a gift and gives up all rights in it."
+    no, yes = '{"matches": false}', '{"matches": true}'
+    r = check(told("address_change"), FORM + late, f("address_change"), NONE, "", quoted("none", ""), no); assert r["verdict"] == "MISMATCH" and r["hidden"] == "gift" and "Flat 203" in r["why"]
+    assert check(told("address_change"), FORM + late, f("address_change"), NONE, "", quoted("none", ""), yes)["verdict"] == "CANNOT TELL"
+    assert check(told("address_change"), FORM, f("address_change"), NONE, "", quoted("none", ""), yes)["verdict"] == "NO MISMATCH"
+    assert check(told("address_change"), FORM, f("address_change"), NONE, "", quoted("none", ""), no)["verdict"] == "CANNOT TELL"
+
 if __name__ == "__main__":
     tests = [(n, x) for n, x in list(globals().items()) if n.startswith("test_")]
     for n, x in tests: x()
