@@ -87,7 +87,7 @@ class Site(BaseHTTPRequestHandler):
         if p == "/api/start":
             return self.send(200, dict(kinds=[dict(id=k, words=w, money=k in MONEY) for k, (w, _) in TYPES.items()], live=DESK.open(),
                 samples=[dict(id=s, told=SAMPLES[s]["told"], story=story(SAMPLES[s]["told"]), box=SAMPLES[s]["signature_box"], ready=bool(saved(s))) for s in SHOW]))
-        if p == "/api/work": return self.send(200, DESK.take()) if self.has(WORK_KEY) else self.send(403, dict(error="Wrong key."))
+        if p == "/api/work": return self.send(200, DESK.take(0.1 if self.path.endswith("?now") else 20)) if self.has(WORK_KEY) else self.send(403, dict(error="Wrong key."))
         if p == "/api/job": return self.send(*DESK.result(self.path.partition("?id=")[2]))
         s = p.removeprefix("/paper/").removesuffix(".jpg")
         if s in SAMPLES: return self.send(200, (HERE / "samples" / "dev" / f"{s}.jpg").read_bytes(), "image/jpeg")

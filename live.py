@@ -35,7 +35,7 @@ def serve(url, key, readers, open_image, forever=lambda: True):
         q = urllib.request.Request(url + path, json.dumps(body).encode() if body is not None else None, {"X-Key": key, "Content-Type": "application/json", "User-Agent": "saakshi-reader"})
         with urllib.request.urlopen(q, timeout=60) as r: return json.loads(r.read())
     while forever():
-        try: job = call("/api/work")
+        try: job = call("/api/work" if up else "/api/work?now")   # the first call returns at once, to show it works
         except Exception as e:
             if up is not False: print("Cannot reach the website, still trying:", repr(e)[:120], flush=True)
             up = False; time.sleep(4); continue
