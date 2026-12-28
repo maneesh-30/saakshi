@@ -48,7 +48,7 @@ To open the website, run `python app.py` and open the link it prints in Chrome o
 
 The whole screen is one button and every step is spoken, so nothing has to be found by looking. Tap anywhere once, then talk. Say "repeat" to hear something again, "start again" to go back, and ask questions about the paper after the result. An answer is spoken only if its numbers and most of its words are in the text Patram copied from the same photo.
 
-To read new photos, load Patram in a notebook, run `python kaggle/build.py https://your-link` and paste `kaggle/connect_now.py` into it. That file holds a private key, so it is never added to this repo. Photos wait in memory until they are read. If you open the link with its photo key, test photos are also kept in `photos/` on your computer.
+To read new photos, run `python kaggle/build.py https://your-link` and paste `kaggle/connect_now.py` into one cell of a Kaggle notebook. It loads Patram (see `kaggle/load_patram.py` for the settings it needs) and connects it. That file holds a private key, so it is never added to this repo. Photos wait in memory until they are read. If you open the link with its photo key, test photos are also kept in `photos/` on your computer.
 
 ```bash
 python tests/test_app.py                                         # checks the website
@@ -56,7 +56,7 @@ python tests/test_live.py                                        # checks the li
 python tests/make_scenes.py scenes && node tests/test_find.js scenes   # checks the camera directions
 ```
 
-Reading papers with Patram needs a GPU. On Kaggle, load Patram 1.5 into `readers` (one `ask(image, prompt, limit)` function per GPU), then run `kaggle/paste_final.py`.
+Reading papers with Patram needs a GPU. On Kaggle, run `kaggle/load_patram.py`, then `kaggle/paste_final.py`.
 
 ## Results
 

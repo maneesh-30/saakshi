@@ -37,8 +37,9 @@ shutil.make_archive("/kaggle/working/saakshi_hard" if pathlib.Path("/kaggle/work
 '''
 (here / "paste_hard.py").write_text(start + "\n\n".join(parts) + "\n\n" + hard, encoding="utf-8")
 
-# python kaggle/build.py https://address-of-the-website  -> connect_now.py, which lets the website use this Patram. It holds a key, so it stays off GitHub.
+# python kaggle/build.py https://address-of-the-website  -> connect_now.py: one cell that loads Patram and lets the website use it. It holds a key, so it stays off GitHub.
 if len(sys.argv) > 1:
     code = [f"# ---------- {n}.py ----------\n" + "\n".join(l for l in (here.parent / f"{n}.py").read_text(encoding="utf-8").splitlines() if "# local" not in l).strip() for n in ("rules", "reader", "live")]
     key = json.loads((here.parent / "keys.json").read_text())["work"]
-    (here / "connect_now.py").write_text(start.replace("BEFORE I SIGN.", "SAAKSHI: connect the website to Patram.") + "\n\n".join(code) + f"""\n\n# ---------- run ----------\nfrom PIL import Image\nserve({sys.argv[1].rstrip("/")!r}, {key!r}, readers, Image.open)\n""", encoding="utf-8")
+    load = (here / "load_patram.py").read_text(encoding="utf-8")
+    (here / "connect_now.py").write_text("# SAAKSHI: loads Patram and connects it to the website. Private: it holds a key.\n" + load + "\n\n".join(code) + f"""\n\n# ---------- run ----------\nfrom PIL import Image\nprint("3 of 3: connecting to the website", flush=True)\nserve({sys.argv[1].rstrip("/")!r}, {key!r}, readers, Image.open)\n""", encoding="utf-8")
