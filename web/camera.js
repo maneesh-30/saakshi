@@ -6,16 +6,17 @@ const SAY = {   // what to say, and the arrow to show. It always says "the phone
   higher: ["Raise the phone higher.", "⤢"], lower: ["Lower the phone a little.", "⤡"], "turn right": ["Turn the phone a little to the right.", "↻"], "turn left": ["Turn the phone a little to the left.", "↺"],
   flat: ["Hold the phone flat, facing the table.", ""], good: ["Good. Hold still.", ""],
 };
+const HOW = "Put the paper on a dark table. Rest your phone flat on the middle of the paper, then lift it up slowly. I will guide you and take the photo myself.";
 let stream, timer, lock, finish, going = 0, small = document.createElement("canvas"), pen = small.getContext("2d", { willReadFrequently: true });
 let now, same, advice, spokenAt, spokenWhat, goodSince, lastCorners, startedAt, lostSince, hinted, story;
 
 async function start() {
-  stop(); const mine = going; $("tell").textContent = "Show me the paper"; $("arrow").firstChild.textContent = ""; $("shape").setAttribute("points", ""); $("stage").classList.remove("good"); $("now").disabled = true;
-  say("Put the paper on a dark table. Hold the phone flat above it."); let s;
+  stop(); const mine = going; $("tell").textContent = "Show me the paper"; $("arrow").firstChild.textContent = ""; $("shape").setAttribute("points", ""); $("stage").classList.remove("good");
+  say(HOW); let s;
   try { s = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: "environment" }, width: { ideal: 2560 }, height: { ideal: 1920 } } }); }
   catch (e) { throw Error(!navigator.mediaDevices ? "The camera needs a secure link that starts with https." : e.name === "NotAllowedError" ? "I need the camera. Please allow it in Chrome, then try again." : "I could not open the camera. Close other camera apps, then try again."); }
   if (mine !== going) { s.getTracks().forEach(t => t.stop()); return new Promise(() => {}); }   // the person has already gone back
-  stream = s; $("video").srcObject = s; await $("video").play(); if (mine !== going) return new Promise(() => {}); fit(); $("now").disabled = false;
+  stream = s; $("video").srcObject = s; await $("video").play(); if (mine !== going) return new Promise(() => {}); fit();
   if (navigator.wakeLock) navigator.wakeLock.request("screen").then(l => mine === going ? lock = l : l.release(), () => {});
   now = same = advice = null; spokenAt = performance.now() + 1500; spokenWhat = null; goodSince = 0; lastCorners = null; startedAt = performance.now(); lostSince = startedAt; hinted = false; story = [];
   return new Promise(done => { finish = done; timer = setInterval(look, 120); });
@@ -40,12 +41,13 @@ function look() {
   $("shape").setAttribute("points", f.paper ? f.paper.corners.map(([x, y]) => `${x * v.videoWidth},${y * v.videoHeight}`).join(" ") : "");
   same = a === now ? same + 1 : 1; now = a; if (same < 3) return;            // ignore flickers
   if (a !== advice) { advice = a; story.push([a, Math.round((t - startedAt) / 100) / 10]); $("tell").textContent = SAY[a][0]; $("arrow").firstChild.textContent = SAY[a][1]; $("stage").classList.toggle("good", a === "good"); if (a === "good") { buzz(60); beep(880, 120); } }
-  if (a === "dark" && torch()) return say("It is dark. Turning on the light.");
+  const resting = a === "dark" && t - startedAt < 15000;                      // the phone is still lying on the paper
+  if (resting && a !== spokenWhat) $("tell").textContent = "Lift the phone up slowly."; if (a === "dark" && !resting && torch()) return say("It is dark. Turning on the light.");
   lostSince = a === "lost" ? lostSince || t : 0;
-  if (lostSince && t - lostSince > 8000 && !hinted) { hinted = true; spokenAt = t; spokenWhat = a; return say("I still can't see the paper. If the table is white, put something dark under the paper."); }
-  if ((lostSince && t - lostSince > 20000) || t - startedAt > 60000) { say("I will take the photo anyway."); return shoot("time ran out"); }
+  if (lostSince && t - lostSince > 16000 && !hinted) { hinted = true; spokenAt = t; spokenWhat = a; return say("I still can't see the paper. If the table is white, put something dark under the paper."); }
+  if ((lostSince && t - lostSince > 35000) || t - startedAt > 90000) { say("I will take the photo anyway."); return shoot("time ran out"); }
   const busy = window.speechSynthesis && speechSynthesis.speaking;
-  if (a !== spokenWhat ? t - spokenAt > (a === "good" ? 0 : 1500) && (a === "good" || !busy) : t - spokenAt > 4500 && !busy) { spokenWhat = a; spokenAt = t; say(SAY[a][0]); }
+  if (a !== spokenWhat ? t - spokenAt > (a === "good" ? 0 : 1500) && (a === "good" || !busy) : t - spokenAt > 4500 && !busy) { spokenWhat = a; spokenAt = t; say(resting ? "Lift the phone up slowly." : SAY[a][0]); }
   if (a !== "good") { goodSince = 0; lastCorners = null; return; }
   const moved = lastCorners ? Math.max(...f.paper.corners.map((c, i) => Math.hypot(c[0] - lastCorners[i][0], c[1] - lastCorners[i][1]))) : 1; lastCorners = f.paper.corners;
   if (moved > 0.025) goodSince = 0; else goodSince = goodSince || t;
@@ -60,7 +62,7 @@ function shoot(how, paper) {
   const url = c.toDataURL("image/jpeg", 0.9), took = Math.round((performance.now() - startedAt) / 100) / 10;
   stop(); beep(1200, 90); beep(1600, 140, 0.12); buzz([80, 60, 80]); finish({ url, about: { how, took, crisp, camera: [W, H], photo: [c.width, c.height], story } });
 }
-$("now").onclick = () => shoot("button"); addEventListener("resize", () => stream && fit()); $("video").onresize = () => stream && fit();
+addEventListener("resize", () => stream && fit()); $("video").onresize = () => stream && fit();
 document.addEventListener("visibilitychange", () => { if (document.hidden && stream) { stop(); check(); } });
-return { start, stop };
+return { start, stop, again: () => { spokenAt = performance.now(); say(story && story.length ? $("tell").textContent : HOW); } };
 })();
