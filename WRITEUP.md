@@ -14,7 +14,7 @@ The person says what they were **told** the paper is. They hold up the phone, sp
 
 ## How it uses Patram
 
-Patram 1.5 does all the reading. We ask it separate short questions about the same photo: copy the text, name the kind of paper and the amount, list the empty spaces, quote any sentence that hides a promise, and say if the paper matches what the person was told. For a simple form, we then show Patram each sentence alone, on a small picture, and ask three yes or no questions: does it make the signer pay, does it give away property, does it let someone else act for them? Plain rules then check those answers against each other. An amount counts only if it is printed in the copied text. A hidden promise counts only if at least 85% of the quoted words are in the copied text. If the answers disagree and no rule settles it, Saakshi says it is not sure.
+Patram 1.5 does all the reading. We ask it separate short questions about the same photo: copy the text, name the kind of paper and the amount, list the empty spaces, and say if the paper matches what the person was told. For a simple form, we then show Patram each sentence alone, on a small picture, and ask three yes or no questions: does it make the signer pay, does it give away property, does it let someone else act for them? Plain rules then check those answers against each other. An amount counts only if it is printed in the copied text. If the answers disagree and no rule settles it, Saakshi says it is not sure.
 
 So Patram reads, and rules anyone can inspect decide. Every warning comes with its reason. The reason can be wrong: in 2 of the 20 lies caught in the harder test, a hidden gift was called a sale.
 

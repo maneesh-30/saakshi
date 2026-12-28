@@ -19,7 +19,7 @@ Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bhara
 
 ## How it works
 
-1. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads a photo of the paper. It answers four separate questions: copy the text, say what signing it means, list the empty spaces, and say if the whole paper matches what the person was told. If an amount is missing, it is asked about the money again. If the person was told it is a simple form, it is also asked to quote any sentence that hides a promise. Then it is shown each sentence alone, on a small picture, and asked if that sentence makes the signer pay, gives property away, or lets someone else act for them.
+1. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads a photo of the paper. It answers four separate questions: copy the text, say what signing it means, list the empty spaces, and say if the whole paper matches what the person was told. If an amount is missing, it is asked about the money again. If the person was told it is a simple form, it is also asked to quote any sentence that hides a promise (used now only if the next step fails). Then it is shown each sentence alone, on a small picture, and asked if that sentence makes the signer pay, gives property away, or lets someone else act for them.
 2. Plain rules, with no AI, check those answers against each other and against what the person was told.
 3. The result is one of three: **mismatch**, **no mismatch found**, or **cannot tell, ask someone you trust**.
 
