@@ -104,7 +104,7 @@ if __name__ == "__main__":
     parts("   WHAT EACH QUESTION ADDS, test 2", HARD_TEST, "results/hard_final_answers.json", rules_first.check); parts("   WHAT EACH QUESTION ADDS, test 3", FRESH, "results/fresh_answers.json", rules.check)
     print("\n4. BAD PHOTOS of 14 papers from test 2"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way))]
     print("   the same answers with the rules as they are now. We had seen these papers, but not these photos, when we changed the rules"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way, rules.check))]
-    print("\n5. PUBLIC BENCHMARK"); contracts()
+    print("\n5. REAL CONTRACTS"); import real_papers; real_papers.report(); contracts()
     speed()
     papers("PRACTICE for test 2 (used to build the rules, so not proof)", HARD_DEV, "results/hard_practice_answers.json")
     print("\nOTHER KINDS OF PAPERS"); import runpy; runpy.run_path(str(HERE / "score_other.py"), run_name="__main__")

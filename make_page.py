@@ -4,7 +4,7 @@ The page needs no Patram and no server, so it opens any time. Every number and e
 """
 import html, json, pathlib, shutil
 from bad_photos import WAYS as SPOIL, rows as bad_rows
-import rules, rules_first
+import real_papers, rules, rules_first
 from evaluate import score
 from fresh import FRESH
 from hard import HARD_TEST
@@ -39,14 +39,17 @@ def build():
     bad = [(w.capitalize(), *[" / ".join(x) for x in zip(three_counts(r), three_counts(bad_rows(w, rules.check)))]) for w in SPOIL if (r := bad_rows(w))]
     def bads(table): return table(("Photo", "Lies caught", "False alarms", "Not sure"), bad) if bad else ""
     q, one, full = timing(); speed = f"On one T4 GPU, we estimate about {full:.0f} seconds a page, and longer for a simple form, which gets one extra question. That is about {60 / full:.0f} pages a minute, or ${full / 3600 * T4_DOLLARS * 1000:.2f} of GPU time for 1,000 pages at Google Cloud's list price of ${T4_DOLLARS} an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy."; three = ("Saakshi", CAREFUL, PLAIN)
+    real = real_papers.results(); REAL = "**30 real contracts through the app's own check.** The first page of each, half told truly and half with a lie. All are non-disclosure agreements, so this is one kind of paper, and the lies are about the kind of paper only"
+    def reals(table): return table(("", "Lies caught", "False alarms", "Not sure"), [(n, part(c, l), part(f, k), str(u)) for n, c, l, f, k, u in real_papers.counts(real)]) if real else ""
     def adds(table): return table(("", "Lies caught", "False alarms", "Not sure"), [(n.capitalize(), part(c, l), part(f, k), str(u)) for n, c, l, f, k, u in parts_rows(HARD_TEST, load("results/hard_final_answers.json"), rules_first.check)])
-    text = "\n\n".join(x for x in (("**40 fresh papers**, read once, with the rules as they are now", two(fresh, three, md)) if fresh else ()) + ("**40 harder papers**, read once, with the rules as they were then", two(hard, three, md), HARD_NOTE, "**What each question adds**, on the same 40 harder papers", adds(md), "**40 easier papers**, read once, with the first version, which asked fewer questions", two(easy, ("Saakshi", PLAIN), md)) + (("**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. These are real American contracts, read once", contracts_table(md), CONTRACT_NOTE) if contracts_table(md) else ()) + (("**Bad photos** of 14 of the harder papers. " + BAD_NOTE, bads(md)) if bad else ()) + ("**Speed and cost.** " + speed,))
+    text = "\n\n".join(x for x in (("**40 fresh papers**, read once, with the rules as they are now", two(fresh, three, md)) if fresh else ()) + ((REAL, reals(md)) if real else ()) + ("**40 harder papers**, read once, with the rules as they were then", two(hard, three, md), HARD_NOTE, "**What each question adds**, on the same 40 harder papers", adds(md), "**40 easier papers**, read once, with the first version, which asked fewer questions", two(easy, ("Saakshi", PLAIN), md)) + (("**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. These are real American contracts, read once", contracts_table(md), CONTRACT_NOTE) if contracts_table(md) else ()) + (("**Bad photos** of 14 of the harder papers. " + BAD_NOTE, bads(md)) if bad else ()) + ("**Speed and cost.** " + speed,))
     for name in ("README.md", "WRITEUP.md"):
         f = HERE / name; t = f.read_text(encoding="utf-8"); a, b = t.index("<!--RESULTS-->") + 14, t.index("<!--/RESULTS-->"); f.write_text(t[:a] + "\n" + text + "\n" + t[b:], encoding="utf-8")
-    fill = dict(HARDNOTE=HARD_NOTE, CONNOTE=CONTRACT_NOTE, BADNOTE=BAD_NOTE, PARTS=adds(table), FRESH=two(fresh, three) if fresh else "", SPEED=speed, TRIES=json.dumps(tries, ensure_ascii=False).replace("</", "<\\/"), HARD=two(hard, ("Saakshi", CAREFUL, PLAIN)), EASY=two(easy, ("Saakshi", PLAIN)), CONTRACTS=contracts_table(table), BAD=bads(table))
+    fill = dict(REAL=reals(table), HARDNOTE=HARD_NOTE, CONNOTE=CONTRACT_NOTE, BADNOTE=BAD_NOTE, PARTS=adds(table), FRESH=two(fresh, three) if fresh else "", SPEED=speed, TRIES=json.dumps(tries, ensure_ascii=False).replace("</", "<\\/"), HARD=two(hard, ("Saakshi", CAREFUL, PLAIN)), EASY=two(easy, ("Saakshi", PLAIN)), CONTRACTS=contracts_table(table), BAD=bads(table))
     page = (HERE / "web" / "judges.html").read_text(encoding="utf-8")
     shutil.copy(HERE / "web" / "icon-192.png", DOCS / "icon.png")
     if not fresh: page = page[:page.index("<!--fresh-->")] + page[page.index("<!--/fresh-->"):]
+    if not real: page = page[:page.index("<!--real-->")] + page[page.index("<!--/real-->"):]
     for k, v in fill.items(): page = page.replace("{{" + k + "}}", v)
     (DOCS / "index.html").write_text(page, encoding="utf-8"); (DOCS / ".nojekyll").touch(); print("docs/index.html,", len(tries), "papers to try")
 if __name__ == "__main__": build()
