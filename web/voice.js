@@ -1,5 +1,5 @@
 // Speaking, listening, beeps and buzzes. Uses what Chrome already has, so there is nothing to download.
-const $ = id => document.getElementById(id); let ear = null, sound = null, kept = [];
+const $ = id => document.getElementById(id); let ear = null, sound = null, kept = [], skip = () => {};
 const SYNTH = window.speechSynthesis, EAR = window.SpeechRecognition || window.webkitSpeechRecognition;
 
 function amountInWords(n) {   // 350000 -> "3 lakh 50 thousand", so the phone's voice does not read out digits
@@ -10,11 +10,12 @@ const spoken = text => String(text).replace(/(?:Rs\.?|₹)\s*(\d[\d,]*)(?:\.\d+)
 
 function hush() { if (SYNTH) SYNTH.cancel(); if (ear) { ear.abort(); ear = null; } }
 function say(text, cut = true) {   // finishes when the speaking ends. Says one sentence at a time, because Chrome cuts off long ones.
-  return new Promise(done => {
+  return new Promise(end => {
+    let over = false; const done = () => { if (over) return; over = true; clearTimeout(late); end(); }, late = setTimeout(done, 4000 + spoken(text).length * 130);   // some phones forget to say they finished
+    skip = () => { if (SYNTH) SYNTH.cancel(); done(); };
     if (!SYNTH) return done(); if (cut) { SYNTH.cancel(); kept = []; }
     const parts = spoken(text).split(/(?<=[.!?])\s+|\n+/).filter(s => /\w/.test(s)); if (!parts.length) return done();
     parts.forEach((p, i) => { const u = new SpeechSynthesisUtterance(p); u.lang = "en-IN"; kept.push(u); if (i === parts.length - 1) u.onend = u.onerror = done; SYNTH.speak(u); });
-    setTimeout(done, 4000 + spoken(text).length * 130);   // some phones forget to say they finished
   });
 }
 function listen() {   // hears one sentence. Gives { words: [best guess, next guess, ...] } or { error }
