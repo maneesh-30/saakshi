@@ -8,11 +8,11 @@ A blind person who is asked to sign a paper usually has to trust whoever is hold
 
 Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bharat.
 
-[![The film: a phone on a table says Stop above a paper titled Waiver of Claim](docs/film.jpg)](docs/film.mp4)
+[![The film: the word Saakshi in red on a table, with dark glasses, a white cane and a pen](docs/film.jpg)](docs/film.mp4)
 
 **For judges**
 
-- [Watch the film](docs/film.mp4), about two minutes, narrated and captioned
+- [Watch the film](docs/film.mp4), two and a half minutes, narrated and captioned, with a recording of the real app
 - [Read the write-up](docs/saakshi-writeup.pdf), two pages
 - Open `docs/index.html` in a browser to try eight test papers. It needs no Patram and no server
 - Run `python run_all.py` to work out every result again from Patram's saved answers. It takes a few seconds and needs no GPU
