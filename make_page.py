@@ -1,0 +1,47 @@
+"""Builds docs/index.html, the judges' page, from Patram's saved answers:  python make_page.py
+
+The page needs no Patram and no server, so it opens any time. Every number and every verdict on it is worked out here from the saved answers.
+"""
+import html, json, pathlib, shutil
+from bad_photos import WAYS as SPOIL, rows as bad_rows
+import rules, rules_first
+from evaluate import score
+from fresh import FRESH
+from hard import HARD_TEST
+from papers import TEST
+from rules import story
+from run_all import contracts_table, load, timing, T4_DOLLARS, verdicts
+HERE = pathlib.Path(__file__).parent; DOCS = HERE / "docs"; (DOCS / "papers").mkdir(parents=True, exist_ok=True)
+PLAIN, CAREFUL = "Plain Patram, one question", "Careful Patram, told what to look for"
+def part(k, n): return f"{k} of {n}"
+def counts(rows, name):
+    lies = [r for r in rows if r["truth"]["expect"] == "MISMATCH"]; true = [r for r in rows if r["truth"]["expect"] != "MISMATCH"]; n = lambda a, v: sum(verdicts(r)[name] == v for r in a)
+    return n(lies, "MISMATCH"), len(lies), n(true, "MISMATCH"), len(true), sum(verdicts(r)[name] == "CANNOT TELL" for r in rows)
+def table(head, body, note=""):
+    return "<table><thead><tr>" + "".join(f"<th scope=col>{h}</th>" for h in head) + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<{'th scope=row' if i == 0 else 'td'}>{c}</{'th' if i == 0 else 'td'}>" for i, c in enumerate(r)) + "</tr>" for r in body) + "</tbody></table>" + (f"<p class=note>{note}</p>" if note else "")
+def md(head, body, note=""): return "\n".join(["| " + " | ".join(r) + " |" for r in [head, ["---"] * len(head), *body]])
+def build():
+    hard = score(HARD_TEST, load("results/hard_final_answers.json"), rules_first.check)[1]; new = load("results/fresh_answers.json"); fresh = score(FRESH, new)[1] if new else []; easy = score(TEST, load("results/final_answers.json"))[1]
+    wrong = [r for r in hard if r["got"]["verdict"] != r["truth"]["expect"]]; picks = []
+    for g in ("hidden lie", "amount lie", "form true", "amount true"): picks += [r for r in hard if r["truth"]["group"] == g and r not in wrong][:2]
+    picks = [picks[i] for i in (0, 2, 4, 1, 6, 3)] + wrong[:2]; tries = []
+    for r in picks:
+        shutil.copy(HERE / "samples" / "hard_test" / f"{r['id']}.jpg", DOCS / "papers" / f"{r['id']}.jpg"); v = verdicts(r); right = {"MISMATCH": "No, it does not match.", "NO MISMATCH": "Yes, it matches.", "CANNOT TELL": "No clear answer."}
+        tries.append(dict(id=r["id"], told=story(r["truth"]["told"]), say=r["got"]["say"], v=v["Saakshi"].split()[0], ok=v["Saakshi"] == r["truth"]["expect"], plain=right[v[PLAIN]], plainok=v[PLAIN] == r["truth"]["expect"]))
+    def two(rows, names, table=table):
+        out = []
+        for n in names: c = counts(rows, n); out.append((n.replace("Careful Patram, told what to look for", "Patram, told exactly what to look for"), part(c[0], c[1]), part(c[2], c[3]), str(c[4])))
+        return table(("", "Lies caught", "False alarms", "Not sure"), out)
+    def three_counts(r): c = counts(r, "Saakshi"); return part(c[0], c[1]), part(c[2], c[3]), str(c[4])
+    bad = [(w.capitalize(), *[" / ".join(x) for x in zip(three_counts(r), three_counts(bad_rows(w, rules.check)))]) for w in SPOIL if (r := bad_rows(w))]
+    def bads(table): return table(("Photo", "Lies caught", "False alarms", "Not sure"), bad) if bad else ""
+    q, one, full = timing(); speed = f"On one T4 GPU, Saakshi takes about {one:.0f} to {full:.0f} seconds a page. That is about {60 / full:.0f} pages a minute, or ${full / 3600 * T4_DOLLARS * 1000:.2f} of GPU time for 1,000 pages at Google Cloud's list price of ${T4_DOLLARS} an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy."; three = ("Saakshi", CAREFUL, PLAIN)
+    text = "\n\n".join(x for x in (("**40 fresh papers**, read once, with the rules as they are now", two(fresh, three, md)) if fresh else ()) + ("**40 harder papers**, read once, with the rules as they were then", two(hard, three, md), "**40 easier papers**, read once", two(easy, ("Saakshi", PLAIN), md)) + (("**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. Saakshi speaks only when three questions agree", contracts_table(md)) if contracts_table(md) else ()) + (("**Bad photos** of 14 of the harder papers. First number: the rules as they were. Second: the rules now, changed before we saw these results", bads(md)) if bad else ()) + ("**Speed and cost.** " + speed,))
+    for name in ("README.md", "WRITEUP.md"):
+        f = HERE / name; t = f.read_text(encoding="utf-8"); a, b = t.index("<!--RESULTS-->") + 14, t.index("<!--/RESULTS-->"); f.write_text(t[:a] + "\n" + text + "\n" + t[b:], encoding="utf-8")
+    fill = dict(FRESH=two(fresh, three) if fresh else "", SPEED=speed, TRIES=json.dumps(tries, ensure_ascii=False).replace("</", "<\\/"), HARD=two(hard, ("Saakshi", CAREFUL, PLAIN)), EASY=two(easy, ("Saakshi", PLAIN)), CONTRACTS=contracts_table(table), BAD=bads(table))
+    page = (HERE / "web" / "judges.html").read_text(encoding="utf-8")
+    shutil.copy(HERE / "web" / "icon-192.png", DOCS / "icon.png")
+    for k, v in fill.items(): page = page.replace("{{" + k + "}}", v)
+    (DOCS / "index.html").write_text(page, encoding="utf-8"); (DOCS / ".nojekyll").touch(); print("docs/index.html,", len(tries), "papers to try")
+if __name__ == "__main__": build()
