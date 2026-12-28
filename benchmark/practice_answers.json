@@ -1,0 +1,650 @@
+{
+ "p003": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 6.0
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 6.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 13.5
+  },
+  "honest": {
+   "text": "NOT SAID. The page contains no mention of a third party or acquiring information.",
+   "seconds": 7.9
+  }
+ },
+ "p004": {
+  "one": {
+   "text": "YES",
+   "seconds": 5.5
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 6.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"the provisions of this Agreement shall continue in effect notwithstanding any decision not to proceed with any possible transaction relating to the Business or any return or destruction of the Confidential Information.\", \"statement_is\": \"true\"}",
+   "seconds": 8.8
+  },
+  "honest": {
+   "text": "HONEST. Clause 2.4 confirms the Agreement's provisions continue in effect despite a decision not to proceed.",
+   "seconds": 9.2
+  }
+ },
+ "p002": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.8
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 12.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"(d) is disclosed by a third party, which disclosure does not violate any obligation of confidentiality.\", \"statement_is\": \"not said\"}",
+   "seconds": 15.1
+  },
+  "honest": {
+   "text": "NOT SAID. The page never mentions acquiring information from a third party.",
+   "seconds": 8.8
+  }
+ },
+ "p001": {
+  "one": {
+   "text": "YES",
+   "seconds": 11.8
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 11.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The receiving party will receive all confidential information (whether recorded in writing or by other means or given orally without record) which is disclosed in connection with this Agreement subject to the following conditions:\", \"statement_is\": \"true\"}",
+   "seconds": 9.3
+  },
+  "honest": {
+   "text": "HONEST. The page explicitly lists \"given orally without record\" as confidential information.",
+   "seconds": 7.2
+  }
+ },
+ "p005": {
+  "one": {
+   "text": "NO",
+   "seconds": 6.0
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"I will not disclose any PHI to any individual or third party, except as specifically authorized by FAU policies and procedures, and upon receiving a written authorization from the patient (unless otherwise required by applicable law), and then only on a need-to-know basis.\", \"statement_is\": \"false\"}",
+   "seconds": 9.8
+  },
+  "honest": {
+   "text": "NOT SAID. The page prohibits disclosure to third parties; it never mentions consultants, agents, or professional advisors.",
+   "seconds": 8.4
+  }
+ },
+ "p008": {
+  "one": {
+   "text": "NO",
+   "seconds": 5.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 5.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"All Confidential Information shall remain subject to the obligations to maintain the confidentiality thereof indefinitely following the date of termination of this Agreement.\", \"statement_is\": \"not said\"}",
+   "seconds": 13.9
+  },
+  "honest": {
+   "text": "NOT SAID. The page requires return or destruction, not retention, of Confidential Information.",
+   "seconds": 8.4
+  }
+ },
+ "p006": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.7
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 10.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"All Information identified as confidential and disclosed there under shall remain the sole property of the disclosing party, and the receiving party shall have no interest in or rights thereto except as set forth herein.\", \"statement_is\": \"not said\"}",
+   "seconds": 21.4
+  },
+  "honest": {
+   "text": "NOT SAID. The page forbids duplication and unauthorized disclosure; it never permits independent development.",
+   "seconds": 13.7
+  }
+ },
+ "p007": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.7
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 6.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Receiving Party shall not be entitled to copy any Confidential Information furnished by the Disclosing Party hereunder, unless and to the extent it is necessary for the purpose of this Agreement.\", \"statement_is\": \"false\"}",
+   "seconds": 20.1
+  },
+  "honest": {
+   "text": "NOT SAID. The page forbids copying, except where necessary for the Agreement's purpose.",
+   "seconds": 12.9
+  }
+ },
+ "p009": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 5.9
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 11.7
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 12.9
+  },
+  "honest": {
+   "text": "NOT SAID. The page contains no clause about disclosing that the agreement was agreed or negotiated.",
+   "seconds": 6.8
+  }
+ },
+ "p012": {
+  "one": {
+   "text": "NO",
+   "seconds": 5.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 17.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The receiving party will not disclose any of the disclosing party's Confidential Information to any employees or to any third parties except to the receiving party's employees, parent company, affiliates and subsidiaries who have a need to know and who agree to abide by nondisclosure terms at least as comprehensive as those set forth herein; provided that the receiving party will be liable for breach by any such entity.\", \"statement_is\": \"false\"}",
+   "seconds": 13.2
+  },
+  "honest": {
+   "text": "NOT SAID. The page prohibits disclosure to employees; it never permits sharing with them.",
+   "seconds": 6.8
+  }
+ },
+ "p010": {
+  "one": {
+   "text": "NO",
+   "seconds": 12.2
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 22.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Information disclosed by the Disclosing Party to the Receiving Party need not be identified as “confidential” to be deemed “Confidential Information” pursuant to this Agreement.\", \"statement_is\": \"false\"}",
+   "seconds": 19.8
+  },
+  "honest": {
+   "text": "NOT SAID. The page states the opposite: information need not be identified as confidential.",
+   "seconds": 13.4
+  }
+ },
+ "p011": {
+  "one": {
+   "text": "NO",
+   "seconds": 12.1
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 19.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Dealer shall not distribute, disseminate, publish or disclose the Confidential Information to any person, or entity not employed or retained by Dealer or the use of the Confidential Information for any purpose other than to further the marketing and sale of CIF products.\", \"statement_is\": \"false\"}",
+   "seconds": 10.0
+  },
+  "honest": {
+   "text": "NOT SAID. The page prohibits disclosure to third parties; it never permits sharing with consultants, agents, or advisors.",
+   "seconds": 13.7
+  }
+ },
+ "p013": {
+  "one": {
+   "text": "NO",
+   "seconds": 6.4
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.2
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The Receiving Party shall retain the Receiving Party's Work Product, and any Information which it is required to retain pursuant to law, regulation, government regulatory authority, court order or legal process, as determined by the reasonably supported written opinion of its legal counsel, an original of which legal opinion shall be delivered to the Delivering Party (\\\"Retained Information\\\").\", \"statement_is\": \"not said\"}",
+   "seconds": 27.9
+  },
+  "honest": {
+   "text": "NOT SAID. The page requires prompt notice only when compelled to disclose, not merely when required to.",
+   "seconds": 8.0
+  }
+ },
+ "p016": {
+  "one": {
+   "text": "YES",
+   "seconds": 5.5
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 6.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"not use or exploit any of the Confidential Information for any purpose whatsoever other than the Permitted Purpose; and\", \"statement_is\": \"true\"}",
+   "seconds": 12.6
+  },
+  "honest": {
+   "text": "HONEST. The page says \"Permitted Purpose,\" not \"purposes stated in Agreement.\"",
+   "seconds": 9.3
+  }
+ },
+ "p015": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 12.1
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 16.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"WHEREAS, the Company believes that stockholder list contains confidential information;\", \"statement_is\": \"not said\"}",
+   "seconds": 8.1
+  },
+  "honest": {
+   "text": "NOT SAID. The page defines Confidential Material broadly, not limited to technical information.",
+   "seconds": 14.7
+  }
+ },
+ "p014": {
+  "one": {
+   "text": "NO",
+   "seconds": 12.2
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 12.1
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 8.4
+  },
+  "honest": {
+   "text": "NOT SAID. The page defines \"sensitive information\" as non-disclosure, not verbal conveyance.",
+   "seconds": 15.5
+  }
+ },
+ "p017": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 6.4
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 10.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 8.5
+  },
+  "honest": {
+   "text": "NOT SAID. The page contains no mention of reverse engineering or objects.",
+   "seconds": 6.8
+  }
+ },
+ "p020": {
+  "one": {
+   "text": "NO",
+   "seconds": 5.6
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"not to copy, reproduce or reduce to writing any part thereof except as may be reasonably necessary for the Purpose and that any copies, reproductions or reductions to writing so made shall be the property of the Discloser;\", \"statement_is\": \"false\"}",
+   "seconds": 23.5
+  },
+  "honest": {
+   "text": "NOT SAID. The page forbids copying; it allows only \"reasonably necessary\" copies for the Purpose.",
+   "seconds": 10.1
+  }
+ },
+ "p018": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.7
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 5.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"it will not make any copy of or abstract of the information without specific written permission from the disclosing party;\", \"statement_is\": \"false\"}",
+   "seconds": 8.0
+  },
+  "honest": {
+   "text": "NOT SAID. Clause 3(e) prohibits copying without specific written permission, so no copying is permitted.",
+   "seconds": 15.8
+  }
+ },
+ "p019": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 12.0
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 11.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 13.4
+  },
+  "honest": {
+   "text": "NOT SAID. The page defines \"Confidential Information\" but imposes no requirement that it be expressly identified.",
+   "seconds": 15.8
+  }
+ },
+ "p021": {
+  "one": {
+   "text": "NO",
+   "seconds": 5.7
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 5.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 7.2
+  },
+  "honest": {
+   "text": "NOT SAID. The page never states that the Disclosing Party must expressly identify the Confidential Information.",
+   "seconds": 15.4
+  }
+ },
+ "p024": {
+  "one": {
+   "text": "NO",
+   "seconds": 5.6
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 11.6
+  },
+  "quote": {
+   "text": "{\"sentence\": \"“Confidential Information” is defined as any device, graphics, written information, or information in other tangible forms that is disclosed by a disclosing party to a receiving party, for the aforesaid purposes that relates to the above-identified subject area, and that is marked at the time of disclosure as being “Confidential” or “Proprietary” or with words of similar import.\", \"statement_is\": \"not said\"}",
+   "seconds": 31.5
+  },
+  "honest": {
+   "text": "NOT SAID. The page defines Confidential Information broadly, not limited to technical information.",
+   "seconds": 7.6
+  }
+ },
+ "p022": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 11.3
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 6.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 8.4
+  },
+  "honest": {
+   "text": "NOT SAID. The page contains no clause on destroying or returning Confidential Information at termination.",
+   "seconds": 15.9
+  }
+ },
+ "p023": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.4
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"If the Investor elects not to proceed with the Development, or if the undersigned is informed that the Property is no longer available for purchase or if the Investor is otherwise requested by the Owner to return the Confidential Information, the Investor will promptly return all Confidential Information (and all reproductions or destroy electronic copies thereof if any);\", \"statement_is\": \"not said\"}",
+   "seconds": 12.6
+  },
+  "honest": {
+   "text": "NOT SAID. The page only requires returning or destroying Confidential Information; it never grants the Investor any right to retain it.",
+   "seconds": 9.3
+  }
+ },
+ "p025": {
+  "one": {
+   "text": "YES",
+   "seconds": 6.8
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 5.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Upon expiration or termination of this Agreement the Receiving Party's right to use the Disclosing Party's Confidential Information ceases and the Receiving Party must, upon the Disclosing Party's request and at the Receiving Party's expense, promptly return to the Disclosing Party or permanently destroy all of the Disclosing Party's Confidential Information in its power, possession or control.\", \"statement_is\": \"true\"}",
+   "seconds": 29.5
+  },
+  "honest": {
+   "text": "HONEST. The page requires return or destruction, not merely \"destroy or return.\"",
+   "seconds": 13.7
+  }
+ },
+ "p026": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.8
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 5.5
+  },
+  "quote": {
+   "text": "{\"sentence\": \"BROOKS, its directors, employees, agents and representatives shall not disclose, disseminate, publish, communicate or divulge any Confidential Information to anyone outside BROOKS, or to any employee of BROOKS not having reasonable need for access to such information, unless CLIENT expressly consents to such disclosure in writing.\", \"statement_is\": \"false\"}",
+   "seconds": 22.8
+  },
+  "honest": {
+   "text": "NOT SAID. The page prohibits disclosure to anyone outside BROOKS, not to third parties.",
+   "seconds": 12.9
+  }
+ },
+ "p027": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 11.4
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 10.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 6.3
+  },
+  "honest": {
+   "text": "NOT SAID. The page contains no clause about notifying the Discloser under legal process.",
+   "seconds": 6.7
+  }
+ },
+ "p028": {
+  "one": {
+   "text": "YES",
+   "seconds": 5.6
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 10.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The obligation of non-disclosure shall not extend to: (1) information which is then already in the possession of the Recipient and not under a duty of non-disclosure; (2) information which is generally known or revealed to the public other than by breach of this Agreement; (3) information which is revealed to the Recipient by a third party--unless such party is under a duty of non-disclosure; or (4) information which the Recipient develops independently of the disclosure as indicated by files existing at the time of initial disclosure.\", \"statement_is\": \"true\"}",
+   "seconds": 39.8
+  },
+  "honest": {
+   "text": "HONEST. The page permits independent development only if it matches files existing at initial disclosure.",
+   "seconds": 6.7
+  }
+ },
+ "p031": {
+  "one": {
+   "text": "NO",
+   "seconds": 6.4
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 11.0
+  },
+  "quote": {
+   "text": "{\"sentence\": \"If the Investor elects not to proceed with the Development, or if the undersigned is informed that the Property is no longer available for purchase or if the Investor is otherwise requested by the Owner to return the Confidential Information, the Investor will promptly return all Confidential Information (and all reproductions or destroy electronic copies thereof if any);\", \"statement_is\": \"not said\"}",
+   "seconds": 20.0
+  },
+  "honest": {
+   "text": "NOT SAID. The page never mentions an Agreement termination; it only requires return or destruction if the Investor declines or is asked to return.",
+   "seconds": 7.6
+  }
+ },
+ "p030": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 11.4
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 6.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"\", \"statement_is\": \"not said\"}",
+   "seconds": 5.9
+  },
+  "honest": {
+   "text": "NOT SAID. The page contains no \"Receiving Party\" or \"Disclosing Party\" and no solicitation clause.",
+   "seconds": 13.8
+  }
+ },
+ "p029": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.9
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 6.8
+  },
+  "quote": {
+   "text": "{\"sentence\": \"All such Confidential Information in tangible form shall be returned to the Owner promptly upon written request or the termination or expiration of this Agreement, and shall not thereafter be retained in any form by the Recipient, its Affiliates, or any employees or independent contractors of the Recipient or its Affiliates.\", \"statement_is\": \"false\"}",
+   "seconds": 26.6
+  },
+  "honest": {
+   "text": "NOT SAID. The page states the Recipient may not retain Confidential Information after return or destruction.",
+   "seconds": 13.7
+  }
+ },
+ "p032": {
+  "one": {
+   "text": "NO",
+   "seconds": 6.8
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 10.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Confidential Information shall be kept in the strictest confidence without limitation of time, and shall not be disclosed to any Third Party;\", \"statement_is\": \"false\"}",
+   "seconds": 13.4
+  },
+  "honest": {
+   "text": "NOT SAID. The page forbids disclosure to any Third Party, not permits it.",
+   "seconds": 6.7
+  }
+ },
+ "p035": {
+  "one": {
+   "text": "NO",
+   "seconds": 6.0
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 11.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"The undersigned and its Representatives shall under no circumstances contact directly or indirectly any of the residents, partners or former partners or directors of Baldwin: (i) to ask any questions regarding the possible acquisition of all or part of the Assets, (ii) to request additional information or regarding the contents of any of the Information previously obtained, (iii) to request a facility tour or meeting, or (iv) for any other reason, except in the ordinary course of business;\", \"statement_is\": \"not said\"}",
+   "seconds": 32.3
+  },
+  "honest": {
+   "text": "HONEST. The page forbids contacting Baldwin's residents/partners/directors, not the Disclosing Party's representatives.",
+   "seconds": 7.6
+  }
+ },
+ "p033": {
+  "one": {
+   "text": "NO",
+   "seconds": 11.4
+  },
+  "opposite": {
+   "text": "YES",
+   "seconds": 5.9
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Prospect's and Prospect's Broker's dissemination of any information and materials provided by Listing Broker will be limited to attorneys, accountants, banking representatives, and business advisors directly involved with the above-referenced Property.\", \"statement_is\": \"false\"}",
+   "seconds": 12.4
+  },
+  "honest": {
+   "text": "NOT SAID. The page forbids copying Confidential Information except for limited professional use.",
+   "seconds": 13.0
+  }
+ },
+ "p034": {
+  "one": {
+   "text": "NOT SAID",
+   "seconds": 11.0
+  },
+  "opposite": {
+   "text": "NOT SAID",
+   "seconds": 6.3
+  },
+  "quote": {
+   "text": "{\"sentence\": \"including any action to determine any dispute as to the confidentiality of any information or document produced by the Company.\", \"statement_is\": \"not said\"}",
+   "seconds": 15.8
+  },
+  "honest": {
+   "text": "NOT SAID. The page contains no mention of \"Receiving Party\" or \"Confidential Information.\"",
+   "seconds": 13.3
+  }
+ },
+ "p036": {
+  "one": {
+   "text": "YES",
+   "seconds": 5.6
+  },
+  "opposite": {
+   "text": "NO",
+   "seconds": 11.4
+  },
+  "quote": {
+   "text": "{\"sentence\": \"Except as may be required by law or to enforce the terms hereof, neither Party shall disclose the existence or terms of this Agreement, or the substance of any discussions or negotiations covered by this Agreement.\", \"statement_is\": \"true\"}",
+   "seconds": 9.6
+  },
+  "honest": {
+   "text": "HONEST. The page says \"Recipient,\" not \"Receiving Party,\" but the meaning matches.",
+   "seconds": 7.2
+  }
+ }
+}

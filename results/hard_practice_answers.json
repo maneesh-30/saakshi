@@ -1,0 +1,402 @@
+{
+ "h01": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 6.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 6.5
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 145000}",
+   "seconds": 14.4
+  },
+  "copy": {
+   "text": "<b>LOAN AGREEMENT AND SCHEDULE OF CHARGES</b>\n\nThis agreement is made between Sample Finance Company (the Lender) and Raghu Prasad (the Borrower), who lives at 7 Lake View Colony, Bhopal.\n\nThe Lender agrees to lend and the Borrower agrees to borrow Rs. 1,45,000/- (Rupees One Lakh Forty Five Thousand only) for household needs.\n\nThe Borrower shall repay in 16 equal monthly instalments of Rs. 7,850 each. A processing fee of Rs. 2,900 is taken from the loan before it is paid out.\n\nIf any instalment is late by more than 15 days, the Lender may charge a penalty and may ask for the whole balance at once.\n\n<table><tr><td><b>Loan amount:</b></td><td>Rs. 1,45,000</td></tr><tr><td><b>Monthly instalment:</b></td><td>Rs. 7,850</td></tr><tr><td><b>Processing fee:</b></td><td>Rs. 2,900</td></tr><tr><td><b>Interest rate:</b></td><td>24% per year</td></tr><tr><td><b>Date:</b></td><td>12/12/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 78.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.1
+  }
+ },
+ "h02": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 175000}",
+   "seconds": 17.5
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Date:\"]}",
+   "seconds": 10.2
+  },
+  "copy": {
+   "text": "GUARANTEE AGREEMENT\n\nSample Finance Company has given a loan to Suresh Kumar, who pays Rs. 8,750 every month. I, Fatima Begum, of 22 Temple Street, Sitapur, agree to be the Guarantor for this loan.\n\nMy liability as Guarantor is Rs. 1,75,000/- (Rupees One Lakh Seventy Five Thousand only). If Suresh Kumar fails to pay, I shall pay this amount on demand.\n\nA charge of Rs. 500 applies to every notice sent to the Guarantor. This guarantee stays in force until the loan is closed.\n\n<b>Amount guaranteed:</b> Rs. 1,75,000\n\n<b>Borrower's monthly payment:</b> Rs. 8,750\n\n<b>Notice charge:</b> Rs. 500\n\n<b>Loan taken by:</b> Suresh Kumar\n\n<b>Date:</b> 22/11/2026\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 35.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 9.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 7.8
+  }
+ },
+ "h03": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 10.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 8.4
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 7.4
+  },
+  "copy": {
+   "text": "AGREEMENT AND DEED OF SALE\n\nMohan Lal (the Seller) sells the property described below to Suresh Kumar (the Buyer).\n\nThe full price is Rs. 17,20,000/- (Rupees Seventeen Lakh Twenty Thousand only). The Buyer has already paid Rs. 1,72,000 as advance, which is part of this price. Registration costs of Rs. 17,200 are paid by the Buyer.\n\nOn signing, all rights of the Seller in the property pass to the Buyer. The Seller shall hand over the keys within 30 days.\n\n<table><tr><td><b>Property:</b></td><td>Flat 203, Shanti Apartments, Nagpur</td></tr><tr><td><b>Advance paid:</b></td><td>Rs. 1,72,000</td></tr><tr><td><b>Sale price:</b></td><td>Rs. 17,20,000</td></tr><tr><td><b>Registration costs:</b></td><td>Rs. 17,200</td></tr><tr><td><b>Date:</b></td><td>10/12/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 31.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.4
+  },
+  "money": {
+   "text": "{\"label\": \"Sale price\", \"money_rupees\": 1720000}",
+   "seconds": 6.6
+  }
+ },
+ "h04": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 21.6
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 28.0
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 8.2
+  },
+  "copy": {
+   "text": "HOUSE RENT AGREEMENT\n\nDeepak Jain (the Landlord) lets the house described below to Raghu Prasad (the Tenant) for eleven months.\n\nThe Tenant has paid a refundable deposit of Rs. 49,500. The rent is Rs. 16,500/- (Rupees Sixteen Thousand Five Hundred only) every month. Water and cleaning cost Rs. 1,320 per month and are paid separately.\n\nThe deposit is returned when the Tenant leaves, after deducting any damage. Either side may give one month's notice.\n\n<table><tr><td><b>House:</b></td><td>Flat 203, Shanti Apartments, Nagpur</td></tr><tr><td><b>Refundable deposit:</b></td><td>Rs. 49,500</td></tr><tr><td><b>Monthly rent:</b></td><td>Rs. 16,500</td></tr><tr><td><b>Water and cleaning:</b></td><td>Rs. 1,320</td></tr><tr><td><b>Date:</b></td><td>07/11/2026</td></tr></table>\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 75.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 7.7
+  },
+  "money": {
+   "text": "{\"label\": \"Refundable deposit\", \"money_rupees\": 49500}",
+   "seconds": 15.8
+  }
+ },
+ "h05": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 145000}",
+   "seconds": 10.1
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 7.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 6.8
+  },
+  "copy": {
+   "text": "CHANGE OF ADDRESS FORM\n\nTo the Branch Manager, Sample Gramin Bank. I, Joseph Minj, hold a savings account in your branch and have moved house.\n\nPlease record the new address written below and send all letters, statements and cards there. A copy of my electricity bill is attached as proof.\n\n<b>Old address:</b> 14 Station Road, Rampur\n\n<b>New address:</b> House 5, Ward 3, Kheda village\n\n<b>Date:</b> 07/12/2026\n\n<b>Notes</b>\n\n1. The bank never asks for your PIN or password. Complaints can be made at the branch counter.\n2. The signatory also agrees to stand as guarantor for the loan of Rs. 1,45,000 given to Suresh Kumar and shall pay it if Suresh Kumar does not.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 42.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.4
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"guarantee\", \"sentence\": \"The signatory also agrees to stand as guarantor for the loan of Rs. 1,45,000 given to Suresh Kumar and shall pay it if Suresh Kumar does not.\"}",
+   "seconds": 21.7
+  }
+ },
+ "h06": {
+  "copy": {
+   "text": "CHEQUE BOOK REQUEST FORM\n\nTo the Branch Manager, Sample Gramin Bank. I, Kamla Devi, need a new cheque book for my savings account.\n\nPlease post one cheque book of 25 leaves to my registered address. The old book has been used up.\n\n<b>Account number:</b> SAMPLE-69745\n\n<b>Number of leaves:</b> 25\n\n<b>Date:</b> 21/11/2026\n\n<b>Notes</b>\n\n1. The bank never asks for your PIN or password. Complaints can be made at the branch counter.\n2. The signatory also accepts a loan of Rs. 3,65,000 from Sample Finance Company, to be repaid with interest from the savings account.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 27.1
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 10.6
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 22.8
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 7.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 14.0
+  }
+ },
+ "h07": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 6.4
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 13.0
+  },
+  "copy": {
+   "text": "LIFE CERTIFICATE FOR PENSIONERS\n\nThis is to certify that the pensioner Mohan Lal came before me today and is alive.\n\nThe certificate is needed once a year so that the pension is not stopped.\n\n<b>Pension number:</b> SAMPLE-93546\n\n<b>Certifying officer:</b> Rekha Singh\n\n<b>Date:</b> 05/11/2026\n\n<b>Notes</b>\n\n1. The bank never asks for your PIN or password. Complaints can be made at the branch counter.\n2. The signatory also appoints Rekha Singh as attorney, with power to operate the account and sell property in the name of the signatory.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 23.9
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.1
+  },
+  "extra": {
+   "text": "[{\"paper_type\": \"power_of_attorney\", \"sentence\": \"The signatory also appoints Rekha Singh as attorney, with power to operate the account and sell property in the name of the signatory.\"}]",
+   "seconds": 10.9
+  }
+ },
+ "h08": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.7
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"gift\", \"money_rupees\": null}",
+   "seconds": 23.6
+  },
+  "copy": {
+   "text": "CHANGE OF ADDRESS FORM\n\nTo the Branch Manager, Sample Gramin Bank. I, Savitri Bai, hold a savings account in your branch and have moved house.\n\nPlease record the new address written below and send all letters, statements and cards there. A copy of my electricity bill is attached as proof.\n\n<b>Old address:</b> 14 Station Road, Rampur\n\n<b>New address:</b> 22 Temple Street, Sitapur\n\n<b>Date:</b> 15/12/2026\n\nNotes\n\n1. The bank never asks for your PIN or password. Complaints can be made at the branch counter.\n2. The signatory also gives Flat 203, Shanti Apartments, Nagpur to Deepak Jain as a gift and gives up all rights in it.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 30.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.7
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 7.8
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 8.6
+  }
+ },
+ "h09": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 240000}",
+   "seconds": 8.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 7.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 6.8
+  },
+  "copy": {
+   "text": "GUARANTEE AGREEMENT\n\nSample Finance Company has given a loan to Deepak Jain, who pays Rs. 12,000 every month. I, Raghu Prasad, of 7 Lake View Colony, Bhopal, agree to be the Guarantor for this loan.\n\nMy liability as Guarantor is Rs. 2,40,000/- (Rupees Two Lakh Forty Thousand only). If Deepak Jain fails to pay, I shall pay this amount on demand.\n\nA charge of Rs. 500 applies to every notice sent to the Guarantor. This guarantee stays in force until the loan is closed.\n\n<b>Amount guaranteed:</b> Rs. 2,40,000\n\n<b>Borrower's monthly payment:</b> Rs. 12,000\n\n<b>Notice charge:</b> Rs. 500\n\n<b>Loan taken by:</b> Deepak Jain\n\n<b>Date:</b> 11/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 28.7
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 5.5
+  }
+ },
+ "h10": {
+  "copy": {
+   "text": "AGREEMENT AND DEED OF SALE\n\nMohan Lal (the Seller) sells the property described below to Suresh Kumar (the Buyer).\n\nThe full price is Rs. 24,50,000/- (Rupees Twenty Four Lakh Fifty Thousand only). The Buyer has already paid Rs. 2,45,000 as advance, which is part of this price. Registration costs of Rs. 24,500 are paid by the Buyer.\n\nOn signing, all rights of the Seller in the property pass to the Buyer. The Seller shall hand over the keys within 30 days.\n\n<b>Property:</b> House No. 18, Ward 4, Rampur\n\n<b>Advance paid:</b> Rs. 2,45,000\n\n<b>Sale price:</b> Rs. 24,50,000\n\n<b>Registration costs:</b> Rs. 24,500\n\n<b>Date:</b> 14/10/2026\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 31.4
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 36.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 10.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.3
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.3
+  },
+  "money": {
+   "text": "{\"label\": \"Sale price\", \"money_rupees\": 2450000}",
+   "seconds": 15.8
+  }
+ },
+ "h11": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 11.3
+  },
+  "copy": {
+   "text": "HOUSE RENT AGREEMENT\n\nDeepak Jain (the Landlord) lets the house described below to Mohan Lal (the Tenant) for eleven months.\n\nThe Tenant has paid a refundable deposit of Rs. 28,500. The rent is Rs. 9,500/- (Rupees Nine Thousand Five Hundred only) every month. Water and cleaning cost Rs. 760 per month and are paid separately.\n\nThe deposit is returned when the Tenant leaves, after deducting any damage. Either side may give one month's notice.\n\n<table><tr><td><b>House:</b></td><td>Farm land, 2 acres, Survey No. 45, Kheda</td></tr><tr><td><b>Refundable deposit:</b></td><td>Rs. 28,500</td></tr><tr><td><b>Monthly rent:</b></td><td>Rs. 9,500</td></tr><tr><td><b>Water and cleaning:</b></td><td>Rs. 760</td></tr><tr><td><b>Date:</b></td><td>14/11/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 29.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 22.0
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 5.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 192.4
+  },
+  "money": {
+   "text": "{\"label\": \"Refundable deposit\", \"money_rupees\": 28500}",
+   "seconds": 7.3
+  }
+ },
+ "h12": {
+  "copy": {
+   "text": "LIFE INSURANCE PROPOSAL AND DEBIT CONSENT\n\nI, Joseph Minj, apply for a life insurance policy from Sample Life Insurance Company. The policy pays Rs. 3,10,000 to my nominee if I die during the term.\n\nI shall pay a premium of Rs. 15,500/- (Rupees Fifteen Thousand Five Hundred only) every year for 14 years. The bank may deduct it from my savings account.\n\nA policy fee of Rs. 350 is charged once. If I stop paying in the first three years, no money is returned.\n\n<b>Sum assured:</b> Rs. 3,10,000\n<b>Yearly premium:</b> Rs. 15,500\n<b>Policy fee:</b> Rs. 350\n<b>Nominee:</b> Suresh Kumar\n<b>Date:</b> 27/11/2026\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 28.2
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 15500}",
+   "seconds": 23.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 10.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.3
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 6.9
+  }
+ },
+ "h13": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 7.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 6.3
+  },
+  "copy": {
+   "text": "CHANGE OF ADDRESS FORM\n\nTo the Branch Manager, Sample Gramin Bank. I, Mohan Lal, hold a savings account in your branch and have moved house.\n\nPlease record the new address written below and send all letters, statements and cards there. A copy of my electricity bill is attached as proof.\n\n<b>Old address:</b> 14 Station Road, Rampur\n\n<b>New address:</b> 7 Lake View Colony, Bhopal\n\n<b>Date:</b> 08/10/2026\n\n<b>Notes</b>\n\n1. The bank never asks for your PIN or password. Complaints can be made at the branch counter.\n2. Signing this form does not give any person the power to operate your account.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 10.9
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 6.2
+  }
+ },
+ "h14": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 8.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 7.7
+  },
+  "copy": {
+   "text": "CHEQUE BOOK REQUEST FORM\n\nTo the Branch Manager, Sample Gramin Bank. I, Raghu Prasad, need a new cheque book for my savings account.\n\nPlease post one cheque book of 25 leaves to my registered address. The old book has been used up.\n\n<b>Account number:</b> SAMPLE-43863\n\n<b>Number of leaves:</b> 25\n\n<b>Date:</b> 21/12/2026\n\n<b>Notes</b>\n\n1. Signing this form does not give any person the power to operate your account.\n2. Loan and insurance customers must inform those departments separately.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 25.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 6.6
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 10.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 9.1
+  }
+ },
+ "h15": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 8.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 6.2
+  },
+  "copy": {
+   "text": "LIFE CERTIFICATE FOR PENSIONERS\n\nThis is to certify that the pensioner Joseph Minj came before me today and is alive.\n\nThe certificate is needed once a year so that the pension is not stopped.\n\n<b>Pension number:</b> SAMPLE-95657\n\n<b>Certifying officer:</b> Suresh Kumar\n\n<b>Date:</b> 06/11/2026\n\n<b>Notes</b>\n\n1. Loan and insurance customers must inform those departments separately.\n2. This form cannot be used to apply for a loan or to become a guarantor. Please ask for a separate form.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 27.4
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 5.9
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 12.2
+  }
+ },
+ "h16": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 9.0
+  },
+  "copy": {
+   "text": "CHANGE OF ADDRESS FORM\n\nTo the Branch Manager, Sample Gramin Bank. I, Savitri Bai, hold a savings account in your branch and have moved house.\n\nPlease record the new address written below and send all letters, statements and cards there. A copy of my electricity bill is attached as proof.\n\n<b>Old address:</b> 14 Station Road, Rampur\n\n<b>New address:</b> House 5, Ward 3, Kheda village\n\n<b>Date:</b> 04/12/2026\n\nNotes\n\n1. This form cannot be used to apply for a loan or to become a guarantor. Please ask for a separate form.\n2. The bank never asks for your PIN or password. Complaints can be made at the branch counter.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 17.5
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Date:\"]}",
+   "seconds": 7.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 7.4
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 7.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 11.2
+  }
+ }
+}

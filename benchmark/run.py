@@ -44,15 +44,21 @@ WAYS = {
  "opposite, flipped": lambda a: flip.get(word(a["opposite"]["text"]), word(a["opposite"]["text"])),
  "quote": lambda a: quoted(a["quote"]["text"])[0],
 }
+EXCEPTION = r"\b(except|unless|other than|save (as|for)|without (the |specific |prior |express )*(written )?(consent|permission|approval|authori[sz]ation)|only (as|to the extent)|to the extent|provided)\b"
+def saakshi(a):
+    """Speak only when the question, its opposite and the copied sentence all agree. A "no" resting on a sentence with an exception in it is not a safe "no". Chosen on the practice pages."""
+    one, two = WAYS["one question"](a), WAYS["opposite, flipped"](a); says, sentence = quoted(a["quote"]["text"])
+    if one is None or not one == two == says: return "unsure"
+    return "unsure" if one == "no" and re.search(EXCEPTION, sentence, re.I) else one
 def agree(*names): return lambda a: (lambda v: v[0] if len(set(v)) == 1 and v[0] else "unsure")([WAYS[n](a) for n in names])
 def table(name, ways):
     f = HERE / f"{name}_answers.json"; got = json.loads(f.read_text(encoding="utf-8")); rows = []
     for w, way in ways.items():
-        n = dict.fromkeys(("right", "sure", "all", "said yes, contract says no", "said no, contract says yes", "caught"), 0)
+        n = dict.fromkeys(("right", "sure", "all", "said yes, contract says no", "said no, contract says yes", "caught", "answered", "wrong"), 0)
         for c in CASES[name]:
             try: v = way(got[c["id"]])
             except KeyError: continue
-            want = dict(Entailment="yes", Contradiction="no", NotMentioned="unsaid")[c["label"]]; n["all"] += 1; n["right"] += v == want; n["sure"] += v in ("yes", "no")
+            want = dict(Entailment="yes", Contradiction="no", NotMentioned="unsaid")[c["label"]]; n["all"] += 1; n["right"] += v == want; n["answered"] += v in ("yes", "no", "unsaid"); n["wrong"] += v in ("yes", "no", "unsaid") and v != want; n["sure"] += v in ("yes", "no")
             n["said yes, contract says no"] += v == "yes" and want == "no"; n["said no, contract says yes"] += v == "no" and want == "yes"; n["caught"] += v == "no" and want == "no"
         if n["all"]: rows.append((w, n))
     return rows
@@ -60,7 +66,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "read": read(sys.argv[2], sys.argv[3], sys.argv[4].split(",") if len(sys.argv) > 4 else None)
     else:
         from itertools import combinations
-        ways = dict(WAYS, **{" + ".join(x): agree(*x) for k in (2, 3) for x in combinations(WAYS, k)})
+        ways = dict(WAYS, Saakshi=saakshi, **{" + ".join(x): agree(*x) for k in (2, 3) for x in combinations(WAYS, k)})
         for name in ("practice", "final"):
             if (HERE / f"{name}_answers.json").exists():
                 print("\n" + name.upper())
