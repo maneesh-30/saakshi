@@ -36,7 +36,7 @@ def read_all(cases, readers, file, photos=None):
     if failed: print("FAILED, run again to retry:", failed)
     return reads
 
-def score(cases, reads):
+def score(cases, reads, check=check):
     rows = []
     for c in cases:
         truth = draw(c)[1]; r = reads.get(c[0], {}); g = lambda q: r.get(q, {}).get("text", "")

@@ -101,6 +101,13 @@ def loose_ends(copied):
     """Sentences in a simple form that sound like a promise and are not clearly saying the opposite."""
     return [s for s in re.split(r"(?<!Rs\.)(?<=[.!?])\s+", " ".join(copied.split())) if any(re.search(p, s, re.I) for p in PROMISE.values()) and re.search(BINDS, s, re.I) and not denied(s)]
 
+def sentences(copied): return [s for s in re.split(r"(?<!Rs\.)(?<=[.!?])\s+|\n+", copied) if s.strip()]
+
+def only_denied(kind, copied):
+    """True if the page talks about this kind of promise, but only to say it is NOT one: "This is not a power of attorney"."""
+    said = [s for s in sentences(copied) if kind in PROMISE and re.search(PROMISE[kind], s, re.I)]
+    return any(denied(s) for s in said) and not any(re.search(BINDS, s, re.I) and not denied(s) for s in said)
+
 def check(told, copied, facts_text, empty_text, money_text="", extra_text="", careful_text=""):
     """told = {'kind': ..., 'amount': ...}; the rest are Patram's raw answers. careful_text is its yes or no to a careful direct question: a second witness."""
     copied = copied or ""; facts = first_json(facts_text); kind = str(facts.get("paper_type", "")).strip().lower(); amount = rupees(facts.get("money_rupees"))
@@ -109,6 +116,8 @@ def check(told, copied, facts_text, empty_text, money_text="", extra_text="", ca
         m = first_json(money_text); right_label = re.search(MONEY_LABEL[kind], str(m.get("label", "")), re.I)
         amount = rupees(m.get("money_rupees"))
         if amount and m.get("label") and not right_label: amount = beside_label(kind, copied)   # it gave another amount on the page, such as the deposit
+    printed = beside_label(kind, copied) if kind in MONEY else None
+    if printed and amount and printed != amount and in_text(amount, copied): amount = printed   # the amount beside the right label beats another amount on the page, such as the advance
     e = first_json(empty_text).get("empty"); empty = [str(x).strip(" :") for x in e if str(x).strip()] if isinstance(e, list) else []
     empty = [x for x in empty if not re.search(r"signature|thumb", x, re.I) and not filled(x, copied)]
     money_empty = [x for x in empty if re.search(r"amount|price|premium|\brent\b|fee|sum|liability|consideration", x, re.I)]
@@ -121,6 +130,9 @@ def check(told, copied, facts_text, empty_text, money_text="", extra_text="", ca
     if ends and doubt:   # the rules found the sentence and Patram, asked directly, also says the paper does not match
         out["hidden"] = next(k for k, p in PROMISE.items() if re.search(p, ends[0], re.I))
         return answer("MISMATCH", f"You were told this is {TYPES[told['kind']][0]}. But it also says: \"{re.sub(r'^[0-9]+[.] ', '', ends[0]).rstrip('.')}.\" That is {TYPES[out['hidden']][0]}.")
+    own = told["kind"] in SIMPLE and re.search(TYPES[told["kind"]][1], copied, re.I); none = str(first_json(extra_text).get("paper_type", "")).strip().lower() == "none"
+    if own and not ends and kind != told["kind"] and only_denied(kind, copied): kind = out["kind"] = told["kind"]   # Patram was misled by a note that says the opposite
+    if doubt and own and not ends and none and any(only_denied(k, copied) for k in PROMISE): doubt = False           # the same note explains the doubt
     if kind not in TYPES: return answer("CANNOT TELL", "I could not work out what kind of paper this is.")
     seen = {k: len(re.findall(p, copied, re.I)) for k, (_, p) in TYPES.items()}
     if not seen[kind]: return answer("CANNOT TELL", "My two readings of this paper do not agree on what it is.")

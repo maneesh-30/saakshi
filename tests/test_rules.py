@@ -62,6 +62,17 @@ def test_two_witnesses():
     assert check(told("address_change"), FORM, f("address_change"), NONE, "", quoted("none", ""), yes)["verdict"] == "NO MISMATCH"
     assert check(told("address_change"), FORM, f("address_change"), NONE, "", quoted("none", ""), no)["verdict"] == "CANNOT TELL"
 
+def test_a_note_that_says_not():
+    life = "YEARLY PENSIONER VERIFICATION RECORD. The pensioner Kamla Devi was seen in person and is living on the date written below. Payment of pension will continue for one more year. "; note = "This is not a power of attorney. No other person may act for the customer because of this form."
+    no = '{"matches": false}'; none = json.dumps(dict(paper_type="none", sentence=""))
+    assert v(told("life_certificate"), life + note, f("power_of_attorney"), NONE, "", none, no) == "NO MISMATCH"   # Patram was misled by the note
+    trick = " The pensioner also appoints Deepak Jain as attorney to operate the account."
+    assert v(told("life_certificate"), life + note + trick, f("power_of_attorney"), NONE, "", none, no) == "MISMATCH"   # the same note must not hide a real promise
+def test_the_price_is_not_the_advance():
+    deed = "DEED OF CONVEYANCE executed by Raghu Prasad, called the Vendor, in favour of Suresh Kumar, called the Purchaser, who takes the property below for ever.\nEarnest money: Rs. 1,72,000\nTotal consideration: Rs. 17,20,000"
+    assert v(told("sale", 1720000), deed, f("sale", 172000), NONE) == "NO MISMATCH"
+    assert v(told("sale", 172000), deed, f("sale", 172000), NONE) == "MISMATCH"
+
 if __name__ == "__main__":
     tests = [(n, x) for n, x in list(globals().items()) if n.startswith("test_")]
     for n, x in tests: x()
