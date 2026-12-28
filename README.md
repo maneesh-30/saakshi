@@ -25,6 +25,8 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `reader.py` | The questions we ask Patram |
 | `rules.py` | Compares the answers and decides |
 | `app.py`, `told.py` | The website's server, and how it understands what a person says they were told |
+| `live.py` | Runs next to Patram: collects photos from the website and sends back the answers |
+| `answers.py` | Checks Patram's answers to spoken questions before they are said aloud |
 | `web/` | The phone screens. `app.js` moves between them, `voice.js` speaks and listens, `camera.js` guides the camera, `find.js` finds the paper in the picture |
 | `evaluate.py` | Reads the papers and scores the results |
 | `kaggle/` | One block to run the evaluation on a free Kaggle GPU |
@@ -42,10 +44,15 @@ python tests/test_rules.py   # checks the rules, no GPU needed
 python score.py              # recomputes our results from Patram's saved answers, no GPU needed
 ```
 
-To open the website, run `python app.py` and open the link it prints. Say or choose what you were told, confirm it, then show the paper. Speaking works in Chrome on Android; there is also a list. The made-up samples work without a GPU, using answers Patram gave earlier. New photos need a computer running Patram (`PATRAM_URL`), which is not included yet. A phone needs a secure (https) link to use its camera, for example `cloudflared tunnel --url http://127.0.0.1:8000`. If you open the link with its key, test photos are kept in `photos/` on your computer. They are never added to this repo.
+To open the website, run `python app.py` and open the link it prints in Chrome on an Android phone. A phone needs a secure (https) link to use its camera and microphone, for example `cloudflared tunnel --url http://127.0.0.1:8000`.
+
+The whole screen is one button and every step is spoken, so nothing has to be found by looking. Tap anywhere once, then talk. Say "repeat" to hear something again, "start again" to go back, and ask questions about the paper after the result. An answer is spoken only if its numbers and most of its words are in the text Patram copied from the same photo.
+
+To read new photos, load Patram in a notebook, run `python kaggle/build.py https://your-link` and paste `kaggle/connect_now.py` into it. That file holds a private key, so it is never added to this repo. Photos wait in memory until they are read. If you open the link with its photo key, test photos are also kept in `photos/` on your computer.
 
 ```bash
 python tests/test_app.py                                         # checks the website
+python tests/test_live.py                                        # checks the link to Patram, with a stand-in
 python tests/make_scenes.py scenes && node tests/test_find.js scenes   # checks the camera directions
 ```
 
