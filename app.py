@@ -67,15 +67,23 @@ class Desk:
         if not j: return 404, dict(error="I lost that photo. Please take it again.")
         if j["out"] is None: return (200, dict(waiting=True)) if time.time() - j["made"] < 180 else (504, dict(error="Patram took too long. Please try again."))
         o = j["out"]
-        if j["kind"] == "read" and isinstance(o.get("answers"), dict): return 200, dict(judge(j["told"], o["answers"]), source="live", seconds=o.get("seconds"))
-        if j["kind"] == "careful": return 200, dict(judge(j["told"], dict(j["answers"], careful=str(o.get("answer", "")))), source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
+        if j["kind"] == "read" and isinstance(o.get("answers"), dict): return 200, dict(whole(judge(j["told"], o["answers"])), source="live", seconds=o.get("seconds"))
+        if j["kind"] == "careful": return 200, dict(whole(judge(j["told"], dict(j["answers"], careful=str(o.get("answer", ""))))), source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
         if j["kind"] == "about":
             text = plain(j["answers"].get("copy", "")); honest, about = opinion(o.get("answer")); s = checked(about, text)
-            return 200, dict(judge_other(j["told"], j["answers"], text, honest, "" if s == NOT_FOUND else s), text=text, source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
+            return 200, dict(whole(judge_other(j["told"], j["answers"], text, honest, "" if s == NOT_FOUND else s), text), text=text, source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
         if j["kind"] == "ask" and "answer" in o: return 200, dict(answer=checked(str(o["answer"]), j["text"], j["question"]), seconds=o.get("seconds"))
         if j["kind"] == "raw" and "answer" in o: return 200, dict(text=str(o["answer"]), seconds=o.get("seconds"))
         return 502, dict(error="Patram could not read that. Please try again.")
 DESK = Desk(); CLOSED = "Patram is not connected right now, so I can't read papers yet."
+
+SIGN = r"signature|thumb impression|sign here|signed by"
+def whole(r, text=None):
+    """A page with no place to sign may be cut off, and the missing part may hold the lie. So "no mismatch" is not said for it."""
+    if r["verdict"] != "NO MISMATCH" or re.search(SIGN, text if text is not None else r["text"], re.I): return r
+    more = "I can't see the place to sign, so part of the paper may be missing."
+    if r["kind"] == "other": return dict(r, why=f"{r['why']} {more}", say=f"{r['say']} {more} Show me the other pages too.")   # often page one of several
+    why = f"What I can see matches what you were told, but {more}"; return dict(r, verdict="CANNOT TELL", why=why, say=f"I am not sure. {why} Take the photo again with the whole page in it.")
 
 def judge(told, a):
     r = check(told, a.get("copy", ""), a.get("facts", ""), a.get("empty", ""), a.get("money", ""), a.get("extra", ""), a.get("careful", ""))

@@ -104,6 +104,12 @@ if __name__ == "__main__":
     parts("   WHAT EACH QUESTION ADDS, test 2", HARD_TEST, "results/hard_final_answers.json", rules_first.check); parts("   WHAT EACH QUESTION ADDS, test 3", FRESH, "results/fresh_answers.json", rules.check)
     print("\n4. BAD PHOTOS of 14 papers from test 2"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way))]
     print("   the same answers with the rules as they are now. We had seen these papers, but not these photos, when we changed the rules"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way, rules.check))]
+    import app; cut, full = [0, 0], [0, 0]
+    for cases, name in [(TEST, "final"), (HARD_DEV, "hard_practice"), (HARD_TEST, "hard_final")] + [(bad_photos.CASES, "bad_" + w.replace(" ", "_")) for w in bad_photos.WAYS]:
+        a = load(f"results/{name}_answers.json") or {}
+        for r in score(cases, a)[1] if a else ():
+            if r["got"]["verdict"] == "NO MISMATCH": k = cut if "cut_off" in name else full; k[1] += 1; k[0] += app.whole(dict(r["got"], text=a[r["id"]]["copy"]["text"]))["verdict"] == "CANNOT TELL"
+    print(f"   added after this test: no place to sign means not sure. It changes {cut[0]} of the {cut[1]} cut-off papers that were passed, and {full[0]} of {full[1]} whole ones")
     print("\n5. REAL CONTRACTS"); import real_papers; real_papers.report(); contracts()
     speed()
     papers("PRACTICE for test 2 (used to build the rules, so not proof)", HARD_DEV, "results/hard_practice_answers.json")
