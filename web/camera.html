@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#14171f">
+<title>Saakshi: show the paper</title><link rel="stylesheet" href="/camera.css">
+</head>
+<body>
+<button id="start"><strong>Now show me the paper</strong><span>Put it on a dark table. Hold the phone flat above it.</span><em>Tap anywhere to start</em></button>
+<main id="live" hidden>
+  <div id="stage"><div id="frame"><video id="video" playsinline muted></video><svg id="outline" aria-hidden="true"><polygon id="shape"/></svg><div id="arrow" aria-hidden="true"></div></div></div>
+  <p id="tell"></p>
+  <button id="now">Take photo now</button>
+</main>
+<main id="done" hidden>
+  <h1 tabindex="-1">Got it</h1>
+  <img id="photo" alt="The photo of your paper">
+  <p id="saved"></p>
+  <button id="again">Take it again</button>
+</main>
+<p id="problem" role="alert"></p>
+<script src="/find.js"></script><script src="/camera.js"></script>
+</body>
+</html>
