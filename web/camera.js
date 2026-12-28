@@ -8,7 +8,7 @@ const SAY = {   // what to say, and the arrow to show. It always says "the phone
 };
 const HOW = "Put the paper on a dark table. Rest your phone flat on the middle of the paper, then lift it up slowly. I will guide you and take the photo myself.";
 let stream, timer, lock, finish, going = 0, small = document.createElement("canvas"), pen = small.getContext("2d", { willReadFrequently: true });
-let now, same, advice, spokenAt, spokenWhat, goodSince, lastCorners, startedAt, lostSince, hinted, story;
+let now, same, advice, spokenAt, spokenWhat, goodSince, lastCorners, startedAt, lostSince, hinted, story, blurred;
 
 async function start() {
   stop(); const mine = going; $("tell").textContent = "Show me the paper"; $("arrow").firstChild.textContent = ""; $("shape").setAttribute("points", ""); $("stage").classList.remove("good");
@@ -18,7 +18,7 @@ async function start() {
   if (mine !== going) { s.getTracks().forEach(t => t.stop()); return new Promise(() => {}); }   // the person has already gone back
   stream = s; $("video").srcObject = s; await $("video").play(); if (mine !== going) return new Promise(() => {}); fit();
   if (navigator.wakeLock) navigator.wakeLock.request("screen").then(l => mine === going ? lock = l : l.release(), () => {});
-  now = same = advice = null; spokenAt = performance.now() + 1500; spokenWhat = null; goodSince = 0; lastCorners = null; startedAt = performance.now(); lostSince = startedAt; hinted = false; story = [];
+  now = same = advice = null; spokenAt = performance.now() + 1500; spokenWhat = null; goodSince = 0; lastCorners = null; startedAt = performance.now(); lostSince = startedAt; hinted = false; story = []; blurred = 0;
   return new Promise(done => { finish = done; timer = setInterval(look, 120); });
 }
 function fit() {   // make the frame exactly the shape of the camera picture, so the outline sits on the paper
@@ -54,13 +54,14 @@ function look() {
   if (goodSince && t - goodSince > 900) shoot("steady", f.paper);
 }
 function shoot(how, paper) {
-  const v = $("video"), W = v.videoWidth, H = v.videoHeight; if (!W) return; clearInterval(timer);
+  const v = $("video"), W = v.videoWidth, H = v.videoHeight; if (!W) return;
   let x0 = 0, y0 = 0, x1 = 1, y1 = 1;
   if (paper) { const xs = paper.corners.map(c => c[0]), ys = paper.corners.map(c => c[1]); x0 = Math.max(0, Math.min(...xs) - 0.03); x1 = Math.min(1, Math.max(...xs) + 0.03); y0 = Math.max(0, Math.min(...ys) - 0.03); y1 = Math.min(1, Math.max(...ys) + 0.03); }
   const w = (x1 - x0) * W, h = (y1 - y0) * H, k = Math.min(1, 1754 / Math.max(w, h)), c = document.createElement("canvas"); c.width = Math.round(w * k); c.height = Math.round(h * k);
   const g = c.getContext("2d"); g.drawImage(v, x0 * W, y0 * H, w, h, 0, 0, c.width, c.height); const crisp = Math.round(sharp(g.getImageData(0, 0, c.width, c.height).data, c.width, c.height));
-  const url = c.toDataURL("image/jpeg", 0.9), took = Math.round((performance.now() - startedAt) / 100) / 10;
-  stop(); beep(1200, 90); beep(1600, 140, 0.12); buzz([80, 60, 80]); finish({ url, about: { how, took, crisp, camera: [W, H], photo: [c.width, c.height], story } });
+  if (crisp < 12 && blurred < 2) { blurred++; goodSince = 0; lastCorners = null; spokenAt = performance.now(); return say("That photo is blurry. Hold still. I will take another."); }   // clear photos of print measure 47 or more, blurred ones about 3
+  clearInterval(timer); const url = c.toDataURL("image/jpeg", 0.9), took = Math.round((performance.now() - startedAt) / 100) / 10;
+  stop(); beep(1200, 90); beep(1600, 140, 0.12); buzz([80, 60, 80]); finish({ url, about: { how, took, crisp, camera: [W, H], photo: [c.width, c.height], blurred, story } });
 }
 addEventListener("resize", () => stream && fit()); $("video").onresize = () => stream && fit();
 document.addEventListener("visibilitychange", () => { if (document.hidden && stream) { stop(); check(); } });
