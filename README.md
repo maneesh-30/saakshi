@@ -61,6 +61,8 @@ python run_all.py            # recomputes every result from Patram's saved answe
 
 To open the website, run `python app.py`. A phone needs a secure (https) link to use its camera and microphone, so also run, for example, `cloudflared tunnel --url http://127.0.0.1:8000`, and open the https link it prints in Chrome on an Android phone.
 
+For a more natural voice, run `python voice.py` once and paste a [Gnani](https://docs.gnani.ai) key. This is optional. Everything Saakshi says is then sent to Gnani, including words read from the paper. Without a key, or if Gnani fails, the phone's own voice speaks.
+
 The whole screen is one button and every step is spoken, so nothing has to be found by looking. Tap anywhere once, then talk. Say "repeat" to hear something again, "start again" to go back, and ask questions about the paper after the result. An answer is spoken only if its numbers and most of its words are in the text Patram copied from the same photo.
 
 To read new photos, run `python kaggle/build.py https://your-link` and paste `kaggle/connect_now.py` into one cell of a Kaggle notebook. It loads Patram (see `kaggle/load_patram.py` for the settings it needs) and connects it. That file holds a private key, so it is never added to this repo. Photos wait in memory until they are read. The link `app.py` prints ends in `?k=` and a key. Opened with that key, the website also keeps every photo in `photos/` on your computer. Leave the key out to keep none.

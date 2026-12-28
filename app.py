@@ -11,6 +11,7 @@ from reader import LIMIT, careful_ask
 from other import judge_other, opinion, opinion_ask, said
 from rules import MONEY, SIMPLE, TYPES, check, inr_words, needs_money, story
 from told import understand
+import voice
 HERE = pathlib.Path(__file__).parent; PORT = int(os.environ.get("PORT", 8000)); MAX = 12_000_000
 READS = pathlib.Path(os.environ.get("READS", HERE / "results" / "practice_answers.json"))
 SAMPLES = json.loads((HERE / "samples" / "dev_answers.json").read_text(encoding="utf-8"))
@@ -129,7 +130,7 @@ class Site(BaseHTTPRequestHandler):
         p = self.path.split("?")[0]
         if p in PAGES: return self.send(200, (HERE / "web" / PAGES[p][0]).read_bytes(), PAGES[p][1])
         if p == "/api/start":
-            return self.send(200, dict(kinds=[dict(id=k, words=w, money=k in MONEY) for k, (w, _) in TYPES.items()], live=DESK.open(),
+            return self.send(200, dict(kinds=[dict(id=k, words=w, money=k in MONEY) for k, (w, _) in TYPES.items()], live=DESK.open(), voice=bool(voice.key()),
                 samples=[dict(id=s, told=SAMPLES[s]["told"], story=story(SAMPLES[s]["told"]), box=SAMPLES[s]["signature_box"], ready=bool(saved(s))) for s in SHOW]))
         if p == "/api/tests": return self.send(200, dict(ready=DESK.open() and DESK.tests)) if self.has(WORK_KEY) else self.send(403, dict(error="Wrong key."))
         if p == "/api/work" and self.has(WORK_KEY): DESK.tests = self.headers.get("X-Can") == "raw"
@@ -146,6 +147,8 @@ class Site(BaseHTTPRequestHandler):
             if self.path == "/api/photo":
                 if not self.has(KEY): return self.send(403, dict(error="Open the full link to save photos."))
                 return self.send(200, dict(name=keep_photo(q.get("image", ""), q.get("about"))))
+            if self.path == "/api/voice":
+                s = voice.speak(q.get("text", "")); return self.send(200, s, "audio/mpeg") if s else self.send(503, dict(error="Use the phone's own voice."))
             if self.path == "/api/told": text = str(q.get("text", ""))[:500]; return self.send(200, dict(understand(text), words=said(text)))
             if self.path == "/api/done":
                 if not self.has(WORK_KEY): return self.send(403, dict(error="Wrong key."))
