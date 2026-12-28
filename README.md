@@ -24,6 +24,8 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `hard.py` | Draws the harder papers: several amounts on a page, and promises hidden in small print |
 | `reader.py` | The questions we ask Patram |
 | `rules.py` | Compares the answers and decides |
+| `app.py`, `told.py` | The website's server, and how it understands what a person says they were told |
+| `web/` | The phone screens. `find.js` finds the paper in the camera picture |
 | `evaluate.py` | Reads the papers and scores the results |
 | `kaggle/` | One block to run the evaluation on a free Kaggle GPU |
 | `samples/` | 16 practice and 40 final papers, the same again for the harder test, and 10 papers to print |
@@ -38,6 +40,13 @@ pip install -r requirements.txt
 python papers.py             # draws the sample papers again
 python tests/test_rules.py   # checks the rules, no GPU needed
 python score.py              # recomputes our results from Patram's saved answers, no GPU needed
+```
+
+To try the guided camera, run `python app.py` and open the link it prints. A phone needs a secure (https) link to use its camera, for example `cloudflared tunnel --url http://127.0.0.1:8000`. Test photos are kept in `photos/` on your computer and are never added to this repo.
+
+```bash
+python tests/test_app.py                                         # checks the website
+python tests/make_scenes.py scenes && node tests/test_find.js scenes   # checks the camera directions
 ```
 
 Reading papers with Patram needs a GPU. On Kaggle, load Patram 1.5 into `readers` (one `ask(image, prompt, limit)` function per GPU), then run `kaggle/paste_final.py`.
