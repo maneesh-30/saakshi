@@ -2,12 +2,13 @@
 
 python bad_photos.py read     needs Patram connected to the website
 python bad_photos.py          recomputes the results from the saved answers, no GPU needed
-The rules and questions are the same as in the harder test. Nothing was changed after these were read.
+The rules and questions are the same as when the harder test was first read.
 """
 import pathlib, sys
 from PIL import Image, ImageEnhance, ImageFilter
 from evaluate import draw, read_all, score
 from hard import HARD_TEST
+from rules_first import check as first_check   # these photos were read with the first version of the rules
 OUT = pathlib.Path(__file__).parent / "results"
 CASES = HARD_TEST[::3]
 def tilted(im): return im.rotate(12, expand=True, fillcolor=(96, 84, 74), resample=Image.BICUBIC)
@@ -21,7 +22,7 @@ WAYS = {"tilted": tilted, "dim": dim, "blurry": blurry, "bottom cut off": cut}
 def file(way): return OUT / f"bad_{way.replace(' ', '_')}_answers.json"
 def rows(way):
     import json
-    return score(CASES, json.loads(file(way).read_text(encoding="utf-8")))[1] if file(way).exists() else []
+    return score(CASES, json.loads(file(way).read_text(encoding="utf-8")), first_check)[1] if file(way).exists() else []
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if "read" in sys.argv:

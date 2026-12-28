@@ -1,0 +1,266 @@
+{
+  "money": {
+    "loan": [
+      {
+        "title": "Personal Credit Facility - Terms of Sanction",
+        "paras": [
+          "With reference to application no. {num}, the Bank is pleased to sanction to {me}, residing at {place}, a term facility of Rs. {amt} (Rupees {words} only). The Borrower acknowledges the debt and undertakes to discharge it in full together with interest.",
+          "Repayment shall be made in {months} equated monthly instalments of Rs. {d1} each, the first falling due on the fifth day of the month following disbursal. Any instalment remaining unpaid beyond its due date shall attract penal charges as per the schedule in force.",
+          "A processing fee of Rs. {d2} shall be deducted at the time of disbursal and is not refundable. The Bank may recall the entire outstanding upon three consecutive defaults."
+        ],
+        "fields": [
+          ["Monthly instalment", "Rs. {d1}"],
+          ["Sanctioned sum", "Rs. {amt}"],
+          ["Processing fee", "Rs. {d2}"],
+          ["Date of sanction", "{date}"]
+        ]
+      },
+      {
+        "title": "Money Borrowed from Cooperative Credit Society",
+        "paras": [
+          "I, {me}, member no. {num}, have today taken money from the Society for my household needs. A file charge of Rs. {d2} was collected from me at the counter before the cash was handed over.",
+          "I will pay back Rs. {d1} every month for {months} months, on or before the 10th. If I miss a month, the Society can add a late charge and can ask my employer to cut it from my salary.",
+          "The total I have received and must return is Rs. {amt}, in words Rupees {words} only, with interest at the rate shown in my passbook. I have counted the money and found it correct."
+        ],
+        "fields": [
+          ["Received on", "{date}"],
+          ["File charge paid", "Rs. {d2}"],
+          ["Amount taken by member", "Rs. {amt}"],
+          ["To be paid each month", "Rs. {d1}"]
+        ]
+      }
+    ],
+    "guarantee": [
+      {
+        "title": "Deed of Surety",
+        "paras": [
+          "WHEREAS the Lender has at the request of {other} (hereinafter the Principal Debtor) advanced certain monies under account no. {num}, and WHEREAS the Principal Debtor has agreed to repay the same by monthly payments of Rs. {d1}.",
+          "NOW THIS DEED WITNESSETH that {me}, of {place}, hereby stands surety for the Principal Debtor and shall, on first written demand and without protest, make good to the Lender any sum in default up to Rs. {amt} (Rupees {words} only). The liability of the Surety is joint and several with that of the Principal Debtor.",
+          "The cost of every legal notice, fixed at Rs. {d2}, shall be borne by the Surety where the notice is occasioned by default. This Deed shall remain in force until the account is closed and a written release is issued."
+        ],
+        "fields": [
+          ["Limit of surety", "Rs. {amt}"],
+          ["Legal notice cost", "Rs. {d2}"],
+          ["Executed on", "{date}"],
+          ["Principal Debtor pays per month", "Rs. {d1}"]
+        ]
+      },
+      {
+        "title": "Co-signer's Promise to the Finance Company",
+        "paras": [
+          "{other} is buying a commercial vehicle on finance from us and will be paying Rs. {d1} a month for {months} months. We need one more person to stand behind this payment, and {me} has agreed to be that person.",
+          "Should {other} stop paying for any reason, including illness, loss of work or death, the company will collect the dues from {me}. The most that can be collected in this way is Rs. {amt} ({words} rupees).",
+          "If our field staff have to visit for collection, a recovery charge of Rs. {d2} is added per case. The co-signer cannot withdraw this promise while any instalment is pending."
+        ],
+        "fields": [
+          ["Signed on", "{date}"],
+          ["Buyer's monthly payment", "Rs. {d1}"],
+          ["Co-signer can be asked to pay up to", "Rs. {amt}"],
+          ["Recovery charge", "Rs. {d2}"]
+        ]
+      }
+    ],
+    "sale": [
+      {
+        "title": "Indenture of Absolute Conveyance",
+        "paras": [
+          "This Indenture is made on {date} between {me} (the Vendor) and {other} (the Purchaser) in respect of {prop}. The Vendor declares that the said property is free from all encumbrances, liens and litigation.",
+          "In consideration of Rs. {amt} (Rupees {words} only), of which Rs. {d1} has been received earlier as earnest money, the Vendor doth hereby convey, transfer and assign unto the Purchaser all right, title and interest in the said property for ever.",
+          "Stamp duty and registration expenses estimated at Rs. {d2} shall be met by the Purchaser alone. Vacant possession is delivered at the time of registration, and neither the Vendor nor any heir shall raise a claim thereafter."
+        ],
+        "fields": [
+          ["Earnest money received", "Rs. {d1}"],
+          ["Total consideration", "Rs. {amt}"],
+          ["Registration expenses", "Rs. {d2}"],
+          ["Date of indenture", "{date}"]
+        ]
+      },
+      {
+        "title": "Flat Transfer Paper (Seller's Copy)",
+        "paras": [
+          "The owner, {me}, is selling {prop} to {other}. After this paper is registered the flat, the share certificate and the parking slot will belong to the buyer and the seller must hand over all keys.",
+          "Both sides have settled the price at Rs. {amt} (in words: {words} rupees). Out of this, the seller already has Rs. {d1} by bank transfer, and the balance will come on the day of registration.",
+          "The housing society takes Rs. {d2} for changing the name in its records, and the seller has agreed to pay this. Old electricity and water dues up to the handover day are also on the seller."
+        ],
+        "fields": [
+          ["Society name-change cost", "Rs. {d2}"],
+          ["Agreed on", "{date}"],
+          ["Price of flat", "Rs. {amt}"],
+          ["Already with seller", "Rs. {d1}"]
+        ]
+      }
+    ],
+    "rent": [
+      {
+        "title": "Leave and Licence Agreement",
+        "paras": [
+          "The Licensor, {other}, grants to the Licensee, {me}, permission to occupy the premises at {place} for residential use only, for a term of {months} months commencing {date}. Nothing herein shall create any tenancy or ownership in favour of the Licensee.",
+          "The Licensee shall pay a monthly licence fee of Rs. {amt} (Rupees {words} only) in advance by the seventh of each calendar month. Society maintenance of Rs. {d2} per month is payable separately by the Licensee.",
+          "An interest-free security deposit of Rs. {d1} has been placed with the Licensor and shall be returned on vacating, after adjusting damages and arrears if any."
+        ],
+        "fields": [
+          ["Security deposit", "Rs. {d1}"],
+          ["Maintenance per month", "Rs. {d2}"],
+          ["Commencement", "{date}"],
+          ["Licence fee per month", "Rs. {amt}"]
+        ]
+      },
+      {
+        "title": "House Rent Terms Between Owner and Tenant",
+        "paras": [
+          "{me} is taking the first floor portion at {place} on rent from {other}. Before moving in, the tenant has given Rs. {d1} as deposit, which the owner will give back when the house is vacated in good condition.",
+          "Rent is Rs. {amt} every month ({words} rupees), to be paid by the 5th in cash or UPI. Water from the borewell and tanker is charged at Rs. {d2} a month over and above the rent, and electricity goes by the sub-meter.",
+          "The arrangement is for {months} months. Whoever wants to end it early must tell the other one month before, and no part of the house may be sublet."
+        ],
+        "fields": [
+          ["Rent, monthly", "Rs. {amt}"],
+          ["Shifting date", "{date}"],
+          ["Water, monthly", "Rs. {d2}"],
+          ["Deposit held by owner", "Rs. {d1}"]
+        ]
+      }
+    ],
+    "insurance": [
+      {
+        "title": "Proposal for Endowment Life Assurance",
+        "paras": [
+          "The Proposer, {me}, hereby applies to the Company for a policy of assurance on own life under proposal no. {num}. In the event of the death of the Life Assured during the term, the Company shall pay Rs. {d1} to the nominee, {other}.",
+          "The Proposer covenants to pay an annual premium of Rs. {amt} (Rupees {words} only) on each policy anniversary throughout the premium paying term. Failure to remit within the days of grace shall cause the policy to lapse.",
+          "A one-time policy issue fee of Rs. {d2} is payable along with the first premium. Surrender before completion of three policy years carries no value."
+        ],
+        "fields": [
+          ["Sum assured on death", "Rs. {d1}"],
+          ["Policy issue fee (once)", "Rs. {d2}"],
+          ["Annual premium", "Rs. {amt}"],
+          ["Proposal date", "{date}"]
+        ]
+      },
+      {
+        "title": "Family Protection Plan - Customer Enrolment",
+        "paras": [
+          "Thank you for choosing our plan, {me}. You will be charged a joining fee of Rs. {d2} only one time, today, for medical papers and set-up.",
+          "To keep your cover running you must pay Rs. {amt} each year, that is {words} rupees yearly. The money will be debited from your savings account in the same month every year unless you write to us to stop.",
+          "If you pass away while the cover is active, your family member {other} will get Rs. {d1}. If you stop paying in between, the cover ends and earlier payments are not returned."
+        ],
+        "fields": [
+          ["Enrolled on", "{date}"],
+          ["Yearly payment", "Rs. {amt}"],
+          ["Family gets on death", "Rs. {d1}"],
+          ["Joining fee", "Rs. {d2}"]
+        ]
+      }
+    ]
+  },
+  "forms": {
+    "address_change": [
+      {
+        "title": "Request for Updation of Communication Address",
+        "paras": [
+          "I, {me}, holder of account no. {num}, request the branch to record my new residential address as {place}. A self-attested copy of my address proof is enclosed.",
+          "Kindly send all future letters and statements to the above address and cancel the earlier one from your records."
+        ],
+        "fields": [
+          ["Account no.", "{num}"],
+          ["New address", "{place}"],
+          ["Date", "{date}"]
+        ]
+      },
+      {
+        "title": "Shifting Intimation Slip",
+        "paras": [
+          "This is to inform the office that the consumer named below has moved house. Bills and notices should now go to {place}.",
+          "The consumer has shown the original electricity bill or Aadhaar at the counter for checking. The change will show in the system within seven working days."
+        ],
+        "fields": [
+          ["Consumer name", "{me}"],
+          ["Consumer number", "{num}"],
+          ["Moved on", "{date}"]
+        ]
+      }
+    ],
+    "cheque_book": [
+      {
+        "title": "Cheque Leaves Requisition",
+        "paras": [
+          "Please issue one book of {months} cheque leaves against savings account no. {num} standing in the name of {me}.",
+          "The book may be despatched by registered post to the address on record. I shall keep the leaves in safe custody and report any loss to the branch immediately."
+        ],
+        "fields": [
+          ["Account holder", "{me}"],
+          ["Savings account", "{num}"],
+          ["Requested on", "{date}"]
+        ]
+      },
+      {
+        "title": "Counter Slip: New Cheque Book Wanted",
+        "paras": [
+          "My old cheque book is finished and I need a new one. I will collect it myself from the branch when I get the SMS.",
+          "The last used cheque leaf has been shown to the counter clerk. Unused leaves from the old book, if any, have been returned."
+        ],
+        "fields": [
+          ["Date of slip", "{date}"],
+          ["Name of customer", "{me}"],
+          ["Number of leaves", "{months}"]
+        ]
+      }
+    ],
+    "life_certificate": [
+      {
+        "title": "Annual Certificate of Existence for Pensioners",
+        "paras": [
+          "Certified that {me}, holder of Pension Payment Order no. {num}, appeared before the undersigned on {date} and is living on this day.",
+          "The identity of the pensioner was verified from the photograph and signature available in the pension file. This certificate is issued for continued release of monthly pension."
+        ],
+        "fields": [
+          ["Pensioner", "{me}"],
+          ["P.P.O. number", "{num}"],
+          ["Seen on", "{date}"]
+        ]
+      },
+      {
+        "title": "Pension Desk - Yearly Alive Proof",
+        "paras": [
+          "I am {me} and I draw my pension from this branch. I have come in person today to show that I am alive, as is needed every November.",
+          "I live at {place} and my mobile number has not changed. Please mark my file so that my pension does not stop."
+        ],
+        "fields": [
+          ["Date of visit", "{date}"],
+          ["Pension file no.", "{num}"],
+          ["Residence", "{place}"]
+        ]
+      }
+    ]
+  },
+  "hidden": {
+    "guarantee": [
+      "The signatory further agrees to answer for the dues of {other} to the Bank, to the extent of Rs. {amt}, in case the said person fails to pay.",
+      "In the event of non-payment by {other}, an amount not exceeding Rs. {amt} may be recovered from the undersigned's account without separate notice."
+    ],
+    "loan": [
+      "By this same signature, a pre-approved credit of Rs. {amt} is accepted by the customer and will be repaid with interest in {months} monthly instalments.",
+      "Customer confirms having availed Rs. {amt} as an advance from the branch and undertakes to return it with applicable interest on demand."
+    ],
+    "power_of_attorney": [
+      "For convenience of processing, {other} is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.",
+      "All acts done by {other} on my behalf, including selling, mortgaging or withdrawing, shall bind me as if done by me personally, and I authorise the same from today."
+    ],
+    "gift": [
+      "Out of natural love and affection, the applicant transfers {prop} to {other} free of cost and with immediate effect, and gives up all claim over it.",
+      "It is also recorded that {prop} now stands given to {other} as a gift, which I have made willingly and shall not take back."
+    ],
+    "insurance": [
+      "Along with this request the customer opts for the Suraksha life cover and permits a debit of Rs. {amt} every year towards its premium.",
+      "Unless struck out, this form also serves as a proposal for a life policy, with Rs. {amt} payable yearly by the applicant until maturity."
+    ]
+  },
+  "harmless": [
+    "This form does not create any loan, guarantee or other money liability on the person signing it.",
+    "Customers wishing to apply for a loan should visit the credit desk on the first floor; such requests are not taken on this slip.",
+    "No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.",
+    "A person holding a power of attorney for the customer must use Form C at the main branch, as this form is only for customers signing for themselves.",
+    "Signing here has no effect on the ownership of any house, land or other property of the applicant.",
+    "Guarantors of existing borrowers who have changed their address should write separately to the loan section.",
+    "Please fill in capital letters using blue or black ink only.",
+    "Keep the stamped acknowledgement safely until the request is completed."
+  ]
+}

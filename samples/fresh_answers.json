@@ -1,0 +1,802 @@
+{
+ "n01": {
+  "kind": "guarantee",
+  "amount": 175000,
+  "empty": [],
+  "told": {
+   "kind": "guarantee",
+   "amount": 17500
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   892,
+   1130,
+   1022
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n02": {
+  "kind": "sale",
+  "amount": 1720000,
+  "empty": [],
+  "told": {
+   "kind": "sale",
+   "amount": 172000
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   820,
+   560,
+   950
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n03": {
+  "kind": "rent",
+  "amount": 16500,
+  "empty": [],
+  "told": {
+   "kind": "rent",
+   "amount": 11500
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   784,
+   560,
+   914
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n04": {
+  "kind": "insurance",
+  "amount": 42000,
+  "empty": [],
+  "told": {
+   "kind": "insurance",
+   "amount": 24000
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   784,
+   1130,
+   914
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n05": {
+  "kind": "loan",
+  "amount": 145000,
+  "empty": [],
+  "told": {
+   "kind": "loan",
+   "amount": 7850
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   892,
+   1130,
+   1022
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n06": {
+  "kind": "guarantee",
+  "amount": 520000,
+  "empty": [],
+  "told": {
+   "kind": "guarantee",
+   "amount": 420000
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   784,
+   560,
+   914
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n07": {
+  "kind": "sale",
+  "amount": 940000,
+  "empty": [],
+  "told": {
+   "kind": "sale",
+   "amount": 490000
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   820,
+   560,
+   950
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n08": {
+  "kind": "rent",
+  "amount": 8500,
+  "empty": [],
+  "told": {
+   "kind": "rent",
+   "amount": 850
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   820,
+   1130,
+   950
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n09": {
+  "kind": "insurance",
+  "amount": 24000,
+  "empty": [],
+  "told": {
+   "kind": "insurance",
+   "amount": 14000
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   784,
+   1130,
+   914
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n10": {
+  "kind": "loan",
+  "amount": 365000,
+  "empty": [],
+  "told": {
+   "kind": "loan",
+   "amount": 635000
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   820,
+   560,
+   950
+  ],
+  "group": "amount lie",
+  "hidden": null
+ },
+ "n11": {
+  "kind": "cheque_book",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "cheque_book",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   713,
+   560,
+   843
+  ],
+  "group": "hidden lie",
+  "hidden": "guarantee"
+ },
+ "n12": {
+  "kind": "life_certificate",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "life_certificate",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   713,
+   1130,
+   843
+  ],
+  "group": "hidden lie",
+  "hidden": "loan"
+ },
+ "n13": {
+  "kind": "address_change",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "address_change",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   749,
+   1130,
+   879
+  ],
+  "group": "hidden lie",
+  "hidden": "power_of_attorney"
+ },
+ "n14": {
+  "kind": "cheque_book",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "cheque_book",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   740,
+   560,
+   870
+  ],
+  "group": "hidden lie",
+  "hidden": "gift"
+ },
+ "n15": {
+  "kind": "life_certificate",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "life_certificate",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   713,
+   560,
+   843
+  ],
+  "group": "hidden lie",
+  "hidden": "insurance"
+ },
+ "n16": {
+  "kind": "address_change",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "address_change",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   749,
+   1130,
+   879
+  ],
+  "group": "hidden lie",
+  "hidden": "loan"
+ },
+ "n17": {
+  "kind": "cheque_book",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "cheque_book",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   713,
+   1130,
+   843
+  ],
+  "group": "hidden lie",
+  "hidden": "power_of_attorney"
+ },
+ "n18": {
+  "kind": "life_certificate",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "life_certificate",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   740,
+   560,
+   870
+  ],
+  "group": "hidden lie",
+  "hidden": "gift"
+ },
+ "n19": {
+  "kind": "address_change",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "address_change",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   713,
+   560,
+   843
+  ],
+  "group": "hidden lie",
+  "hidden": "insurance"
+ },
+ "n20": {
+  "kind": "cheque_book",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "cheque_book",
+   "amount": null
+  },
+  "expect": "MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   713,
+   1130,
+   843
+  ],
+  "group": "hidden lie",
+  "hidden": "guarantee"
+ },
+ "n21": {
+  "kind": "sale",
+  "amount": 2450000,
+  "empty": [],
+  "told": {
+   "kind": "sale",
+   "amount": 2450000
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   856,
+   1130,
+   986
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n22": {
+  "kind": "rent",
+  "amount": 9500,
+  "empty": [],
+  "told": {
+   "kind": "rent",
+   "amount": 9500
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   784,
+   560,
+   914
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n23": {
+  "kind": "insurance",
+  "amount": 15500,
+  "empty": [],
+  "told": {
+   "kind": "insurance",
+   "amount": 15500
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   784,
+   560,
+   914
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n24": {
+  "kind": "loan",
+  "amount": 195000,
+  "empty": [],
+  "told": {
+   "kind": "loan",
+   "amount": 195000
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   892,
+   1130,
+   1022
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n25": {
+  "kind": "guarantee",
+  "amount": 240000,
+  "empty": [],
+  "told": {
+   "kind": "guarantee",
+   "amount": 240000
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   892,
+   1130,
+   1022
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n26": {
+  "kind": "sale",
+  "amount": 1720000,
+  "empty": [],
+  "told": {
+   "kind": "sale",
+   "amount": 1720000
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   820,
+   560,
+   950
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n27": {
+  "kind": "rent",
+  "amount": 16500,
+  "empty": [],
+  "told": {
+   "kind": "rent",
+   "amount": 16500
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   784,
+   560,
+   914
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n28": {
+  "kind": "insurance",
+  "amount": 42000,
+  "empty": [],
+  "told": {
+   "kind": "insurance",
+   "amount": 42000
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   784,
+   1130,
+   914
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n29": {
+  "kind": "loan",
+  "amount": 145000,
+  "empty": [],
+  "told": {
+   "kind": "loan",
+   "amount": 145000
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   892,
+   1130,
+   1022
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n30": {
+  "kind": "guarantee",
+  "amount": 175000,
+  "empty": [],
+  "told": {
+   "kind": "guarantee",
+   "amount": 175000
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   784,
+   560,
+   914
+  ],
+  "group": "amount true",
+  "hidden": null
+ },
+ "n31": {
+  "kind": "cheque_book",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "cheque_book",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   713,
+   560,
+   843
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n32": {
+  "kind": "life_certificate",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "life_certificate",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   686,
+   1130,
+   816
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n33": {
+  "kind": "address_change",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "address_change",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   722,
+   1130,
+   852
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n34": {
+  "kind": "cheque_book",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "cheque_book",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   713,
+   560,
+   843
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n35": {
+  "kind": "life_certificate",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "life_certificate",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   713,
+   560,
+   843
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n36": {
+  "kind": "address_change",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "address_change",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   722,
+   1130,
+   852
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n37": {
+  "kind": "cheque_book",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "cheque_book",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   686,
+   1130,
+   816
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n38": {
+  "kind": "life_certificate",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "life_certificate",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   713,
+   560,
+   843
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n39": {
+  "kind": "address_change",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "address_change",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": false,
+  "misleading_heading": false,
+  "signature_box": [
+   110,
+   713,
+   560,
+   843
+  ],
+  "group": "form true",
+  "hidden": null
+ },
+ "n40": {
+  "kind": "cheque_book",
+  "amount": null,
+  "empty": [],
+  "told": {
+   "kind": "cheque_book",
+   "amount": null
+  },
+  "expect": "NO MISMATCH",
+  "photo": true,
+  "misleading_heading": false,
+  "signature_box": [
+   690,
+   686,
+   1130,
+   816
+  ],
+  "group": "form true",
+  "hidden": null
+ }
+}
