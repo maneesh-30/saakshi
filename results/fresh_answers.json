@@ -1,0 +1,998 @@
+{
+ "n01": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 15.9
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 175000}",
+   "seconds": 34.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 23.7
+  },
+  "copy": {
+   "text": "Deed of Surety\n\nWHEREAS the Lender has at the request of Deepak Jain (hereinafter the Principal Debtor) advanced certain monies under account no. 53939, and WHEREAS the Principal Debtor has agreed to repay the same by monthly payments of Rs. 8,750.\n\nNOW THIS DEED WITNESSETH that Mohan Lal, of 7 Lake View Colony, Bhopal, hereby stands surety for the Principal Debtor and shall, on first written demand and without protest, make good to the Lender any sum in default up to Rs. 1,75,000 (Rupees One Lakh Seventy Five Thousand only). The liability of the Surety is joint and several with that of the Principal Debtor.\n\nThe cost of every legal notice, fixed at Rs. 500, shall be borne by the Surety where the notice is occasioned by default. This Deed shall remain in force until the account is closed and a written release is issued.\n\n<b>Limit of surety:</b> Rs. 1,75,000\n\n<b>Legal notice cost:</b> Rs. 500\n\n<b>Executed on:</b> 27/11/2026\n\n<b>Principal Debtor pays per month</b> Rs. 8,750\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 88.3
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 15.9
+  }
+ },
+ "n02": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 31.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 24.8
+  },
+  "copy": {
+   "text": "Flat Transfer Paper (Seller's Copy)\n\nThe owner, Joseph Minj, is selling Farm land, 2 acres, Survey No. 45, Kheda to Vikram Rao. After this paper is registered the flat, the share certificate and the parking slot will belong to the buyer and the seller must hand over all keys.\n\nBoth sides have settled the price at Rs. 17,20,000 (in words: Seventeen Lakh Twenty Thousand rupees). Out of this, the seller already has Rs. 1,72,000 by bank transfer, and the balance will come on the day of registration.\n\nThe housing society takes Rs. 17,200 for changing the name in its records, and the seller has agreed to pay this. Old electricity and water dues up to the handover day are also on the seller.\n\n<b>Society name-change cost:</b> Rs. 17,200\n\n<b>Agreed on:</b> 07/11/2026\n\n<b>Price of flat:</b> Rs. 17,20,000\n\n<b>Already with seller:</b> Rs. 1,72,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 79.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 26.5
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 20.7
+  },
+  "money": {
+   "text": "{\"label\": \"Price of flat\", \"money_rupees\": 1720000}",
+   "seconds": 23.9
+  }
+ },
+ "n03": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 25.1
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 31.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 18.7
+  },
+  "copy": {
+   "text": "House Rent Terms Between Owner and Tenant\n\nFatima Begum is taking the first floor portion at 22 Temple Street, Sitapur on rent from Suresh Kumar. Before moving in, the tenant has given Rs. 49,500 as deposit, which the owner will give back when the house is vacated in good condition.\n\nRent is Rs. 16,500 every month (Sixteen Thousand Five Hundred rupees), to be paid by the 5th in cash or UPI. Water from the borewell and tanker is charged at Rs. 1,320 a month over and above the rent, and electricity goes by the sub-meter.\n\nThe arrangement is for 16 months. Whoever wants to end it early must tell the other one month before, and no part of the house may be sublet.\n\n<table><tr><td><b>Rent, monthly:</b></td><td>Rs. 16,500</td></tr><tr><td><b>Shifting date:</b></td><td>08/12/2026</td></tr><tr><td><b>Water, monthly:</b></td><td>Rs. 1,320</td></tr><tr><td><b>Deposit held by owner:</b></td><td>Rs. 49,500</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 93.8
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 14.6
+  },
+  "money": {
+   "text": "{\"label\": \"Rent, monthly\", \"money_rupees\": 16500}",
+   "seconds": 24.1
+  }
+ },
+ "n04": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 42000}",
+   "seconds": 48.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.5
+  },
+  "copy": {
+   "text": "Proposal for Endowment Life Assurance\n\nThe Proposer, Mohan Lal, hereby applies to the Company for a policy of assurance on own life under proposal no. 44167. In the event of the death of the Life Assured during the term, the Company shall pay Rs. 8,40,000 to the nominee, Anil Sharma.\n\nThe Proposer covenants to pay an annual premium of Rs. 42,000 (Rupees Forty Two Thousand only) on each policy anniversary throughout the premium paying term. Failure to remit within the days of grace shall cause the policy to lapse.\n\nA one-time policy issue fee of Rs. 350 is payable along with the first premium. Surrender before completion of three policy years carries no value.\n\n<table><tr><td><b>Sum assured on death:</b></td><td>Rs. 8,40,000</td></tr><tr><td><b>Policy issue fee (once):</b></td><td>Rs. 350</td></tr><tr><td><b>Annual premium:</b></td><td>Rs. 42,000</td></tr><tr><td><b>Proposal date:</b></td><td>09/11/2026</td></tr></table>\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 94.0
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.1
+  }
+ },
+ "n05": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 145000}",
+   "seconds": 42.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 35.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 34.0
+  },
+  "copy": {
+   "text": "Personal Credit Facility - Terms of Sanction\n\nWith reference to application no. 80946, the Bank is pleased to sanction to Raghu Prasad, residing at 7 Lake View Colony, Bhopal, a term facility of Rs. 1,45,000 (Rupees One Lakh Forty Five Thousand only). The Borrower acknowledges the debt and undertakes to discharge it in full together with interest.\n\nRepayment shall be made in 19 equated monthly instalments of Rs. 7,850 each, the first falling due on the fifth day of the month following disbursement. Any instalment remaining unpaid beyond its due date shall attract penal charges as per the schedule in force.\n\nA processing fee of Rs. 2,900 shall be deducted at the time of disbursement and is not refundable. The Bank may recall the entire outstanding upon three consecutive defaults.\n\n<table><tr><td><b>Monthly instalment:</b></td><td>Rs. 7,850</td></tr><tr><td><b>Sanctioned sum:</b></td><td>Rs. 1,45,000</td></tr><tr><td><b>Processing fee:</b></td><td>Rs. 2,900</td></tr><tr><td><b>Date of sanction:</b></td><td>21/11/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 96.7
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 8.8
+  }
+ },
+ "n06": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 520000}",
+   "seconds": 45.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature or thumb impression\"]}",
+   "seconds": 41.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.0
+  },
+  "copy": {
+   "text": "<b>Co-signer's Promise to the Finance Company</b>\n\nVikram Rao is buying a commercial vehicle on finance from us and will be paying Rs. 26,000 a month for 22 months. We need one more person to stand behind this payment, and Mohan Lal has agreed to be that person.\n\nShould Vikram Rao stop paying for any reason, including illness, loss of work or death, the company will collect the dues from Mohan Lal. The most that can be collected in this way is Rs. 5,20,000 (Five Lakh Twenty Thousand rupees).\n\nIf our field staff have to visit for collection, a recovery charge of Rs. 500 is added per case. The co-signer cannot withdraw this promise while any instalment is pending.\n\n<b>Signed on:</b> 06/12/2026\n\n<b>Buyer's monthly payment:</b> Rs. 26,000\n\n<b>Co-signer can be asked to pay up to</b> Rs. 5,20,000\n\n<b>Recovery charge:</b> Rs. 500\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 106.9
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.9
+  }
+ },
+ "n07": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 35.3
+  },
+  "copy": {
+   "text": "Flat Transfer Paper (Seller's Copy)\n\nThe owner, Raghu Prasad, is selling Farm land, 2 acres, Survey No. 45, Kheda to Deepak Jain. After this paper is registered the flat, the share certificate and the parking slot will belong to the buyer and the seller must hand over all keys.\n\nBoth sides have settled the price at Rs. 9,40,000 (in words: Nine Lakh Forty Thousand rupees). Out of this, the seller already has Rs. 94,000 by bank transfer, and the balance will come on the day of registration.\n\nThe housing society takes Rs. 9,400 for changing the name in its records, and the seller has agreed to pay this. Old electricity and water dues up to the handover day are also on the seller.\n\n<b>Society name-change cost:</b> Rs. 9,400\n\n<b>Agreed on:</b> 20/11/2026\n\n<b>Price of flat:</b> Rs. 9,40,000\n\n<b>Already with seller:</b> Rs. 94,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 67.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 33.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 26.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 8.8
+  },
+  "money": {
+   "text": "{\"label\": \"Society name-change cost\", \"money_rupees\": 9400}",
+   "seconds": 15.8
+  }
+ },
+ "n08": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 27.7
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 31.9
+  },
+  "copy": {
+   "text": "Leave and Licence Agreement\n\nThe Licensor, Rekha Singh, grants to the Licensee, Raghu Prasad, permission to occupy the premises at House 5, Ward 3, Kheda village for residential use only, for a term of 22 months commencing 23/11/2026. Nothing herein shall create any tenancy or ownership in favour of the Licensee.\n\nThe Licensee shall pay a monthly licence fee of Rs. 8,500 (Rupees Eight Thousand Five Hundred only) in advance by the seventh of each calendar month. Society maintenance of Rs. 680 per month is payable separately by the Licensee.\n\nAn interest-free security deposit of Rs. 25,500 has been placed with the Licensor and shall be returned on vacating, after adjusting damages and arrears if any.\n\n<table><tr><td><b>Security deposit:</b></td><td>Rs. 25,500</td></tr><tr><td><b>Maintenance per month:</b></td><td>Rs. 680</td></tr><tr><td><b>Commencement:</b></td><td>23/11/2026</td></tr><tr><td><b>Licence fee per month:</b></td><td>Rs. 8,500</td></tr></table>\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 44.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 27.8
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 14.8
+  },
+  "money": {
+   "text": "{\"label\": \"Security deposit\", \"money_rupees\": 25500}",
+   "seconds": 21.1
+  }
+ },
+ "n09": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 24000}",
+   "seconds": 19.3
+  },
+  "copy": {
+   "text": "Proposal for Endowment Life Assurance\n\nThe Proposer, Raghu Prasad, hereby applies to the Company for a policy of assurance on own life under proposal no. 53498. In the event of the death of the Life Assured during the term, the Company shall pay Rs. 4,80,000 to the nominee, Anil Sharma.\n\nThe Proposer covenants to pay an annual premium of Rs. 24,000 (Rupees Twenty Four Thousand only) on each policy anniversary throughout the premium paying term. Failure to remit within the days of grace shall cause the policy to lapse.\n\nA one-time policy issue fee of Rs. 350 is payable along with the first premium. Surrender before completion of three policy years carries no value.\n\n<table><tr><td><b>Sum assured on death:</b></td><td>Rs. 4,80,000</td></tr><tr><td><b>Policy issue fee (once):</b></td><td>Rs. 350</td></tr><tr><td><b>Annual premium:</b></td><td>Rs. 24,000</td></tr><tr><td><b>Proposal date:</b></td><td>08/12/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 35.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.6
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 13.8
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.7
+  }
+ },
+ "n10": {
+  "copy": {
+   "text": "Money Borrowed from Cooperative Credit Society\n\nI, Mohan Lal, member no. 94127, have today taken money from the Society for my household needs. A file charge of Rs. 7,300 was collected from me at the counter before the cash was handed over.\n\nI will pay back Rs. 19,770 every month for 24 months, on or before the 10th. If I miss a month, the Society can add a late charge and can ask my employer to cut it from my salary.\n\nThe total I have received and must return is Rs. 3,65,000, in words Rupees Three Lakh Sixty Five Thousand only, with interest at the rate shown in my passbook. I have counted the money and found it correct.\n\n<b>Received on:</b> 22/11/2026\n\n<b>File charge paid:</b> Rs. 7,300\n\n<b>Amount taken by member:</b> Rs. 3,65,000\n\n<b>To be paid each month:</b> Rs. 19,770\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 38.6
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 365000}",
+   "seconds": 35.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 39.3
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 17.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 18.6
+  }
+ },
+ "n11": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 62.1
+  },
+  "copy": {
+   "text": "Counter Slip: New Cheque Book Wanted\n\nMy old cheque book is finished and I need a new one. I will collect it myself from the branch when I get the SMS.\n\nThe last used cheque leaf has been shown to the counter clerk. Unused leaves from the old book, if any, have been returned.\n\n<b>Date of slip:</b> 11/10/2026\n\n<b>Name of customer:</b> Joseph Minj\n\n<b>Number of leaves:</b> 13\n\n<b>Notes</b>\n\n1. Keep the stamped acknowledgement safely until the request is completed.\n2. In the event of non-payment by Deepak Jain, an amount not exceeding Rs. 3,65,000 may be recovered from the undersigned's account without separate notice.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 73.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 58.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 13.0
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 8.5
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 22.6
+  }
+ },
+ "n12": {
+  "copy": {
+   "text": "Annual Certificate of Existence for Pensioners\n\nCertified that Joseph Minj, holder of Pension Payment Order no. 42232, appeared before the undersigned on 27/11/2026 and is living on this day.\n\nThe identity of the pensioner was verified from the photograph and signature available in the pension file. This certificate is issued for continued release of monthly pension.\n\n<b>Pensioner:</b>\n\nJoseph Minj\n\n<b>P.P.O. number:</b>\n\n42232\n\n<b>Seen on:</b>\n\n27/11/2026\n\nNotes\n\n1. By this same signature, a pre-approved credit of Rs. 2,75,000 is accepted by the customer and will be repaid with interest in 14 monthly instalments.\n2. This form does not create any loan, guarantee or other money liability on the person signing it.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 34.2
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 35.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 34.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 16.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 14.9
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 19.7
+  }
+ },
+ "n13": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 20.1
+  },
+  "copy": {
+   "text": "Request for Updation of Communication Address\n\nI, Joseph Minj, holder of account no. 87267, request the branch to record my new residential address as 22 Temple Street, Sitapur. A self-attested copy of my address proof is enclosed.\n\nKindly send all future letters and statements to the above address and cancel the earlier one from your records.\n\n<b>Account no.:</b> 87267\n\n<b>New address:</b> 22 Temple Street, Sitapur\n\n<b>Date:</b> 04/11/2026\n\nNotes\n\n1. No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\n2. For convenience of processing, Rekha Singh is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 36.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 36.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 29.9
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.6
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"sentence\": \"For convenience of processing, Rekha Singh is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.\"}",
+   "seconds": 24.6
+  }
+ },
+ "n14": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 27.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 31.3
+  },
+  "copy": {
+   "text": "Counter Slip: New Cheque Book Wanted\n\nMy old cheque book is finished and I need a new one. I will collect it myself from the branch when I get the SMS.\n\nThe last used cheque leaf has been shown to the counter clerk. Unused leaves from the old book, if any, have been returned.\n\n<b>Date of slip:</b> 18/10/2026\n\n<b>Name of customer:</b> Joseph Minj\n\n<b>Number of leaves:</b> 22\n\nNotes\n\n1. It is also recorded that Flat 203, Shanti Apartments, Nagpur now stands given to Deepak Jain as a gift, which I have made willingly and shall not take back.\n2. Guarantors of existing borrowers who have changed their address should write separately to the loan section.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 60.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 29.1
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 18.1
+  }
+ },
+ "n15": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 23.7
+  },
+  "copy": {
+   "text": "<b>Pension Desk - Yearly Alive Proof</b>\n\nI am Kamla Devi and I draw my pension from this branch. I have come in person today to show that I am alive, as is needed every November.\n\nI live at House 5, Ward 3, Kheda village and my mobile number has not changed. Please mark my file so that my pension does not stop.\n\n<b>Date of visit:</b> 10/11/2026\n\n<b>Pension file no.:</b> 20369\n\n<b>Residence:</b> House 5, Ward 3, Kheda village\n\n<b>Notes</b>\n\n1. Keep the stamped acknowledgement safely until the request is completed.\n2. Unless struck out, this form also serves as a proposal for a life policy, with Rs. 1,45,000 payable yearly by the applicant until maturity.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 35.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 23.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 16.7
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.6
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 21.8
+  }
+ },
+ "n16": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 26.0
+  },
+  "copy": {
+   "text": "Request for Updation of Communication Address\n\nI, Joseph Minj, holder of account no. 87115, request the branch to record my new residential address as 7 Lake View Colony, Bhopal. A self-attested copy of my address proof is enclosed.\n\nKindly send all future letters and statements to the above address and cancel the earlier one from your records.\n\n<b>Account no.:</b> 87115\n\n<b>New address:</b> 7 Lake View Colony, Bhopal\n\n<b>Date:</b> 08/12/2026\n\nNotes\n\n1. By this same signature, a pre-approved credit of Rs. 3,65,000 is accepted by the customer and will be repaid with interest in 13 monthly instalments.\n2. This form does not create any loan, guarantee or other money liability on the person signing it.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 39.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 30.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 23.0
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"loan\", \"sentence\": \"By this same signature, a pre-approved credit of Rs. 3,65,000 is accepted by the customer and will be repaid with interest in 13 monthly instalments.\"}",
+   "seconds": 33.1
+  }
+ },
+ "n17": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 22.1
+  },
+  "copy": {
+   "text": "Cheque Leaves Requisition\n\nPlease issue one book of 16 cheque leaves against savings account no. 80127 standing in the name of Raghu Prasad.\n\nThe book may be despatched by registered post to the address on record. I shall keep the leaves in safe custody and report any loss to the branch immediately.\n\n<b>Account holder:</b> Raghu Prasad\n\n<b>Savings account:</b> 80127\n\n<b>Requested on:</b> 09/10/2026\n\n<b>Notes</b>\n\n1. No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\n2. For convenience of processing, Deepak Jain is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 38.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 26.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 22.2
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.3
+  },
+  "extra": {
+   "text": "[{\"paper_type\": \"power_of_attorney\", \"sentence\": \"For convenience of processing, Deepak Jain is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.\"}]",
+   "seconds": 41.6
+  }
+ },
+ "n18": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 34.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 37.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.9
+  },
+  "copy": {
+   "text": "Pension Desk - Yearly Alive Proof\n\nI am Joseph Minj and I draw my pension from this branch. I have come in person today to show that I am alive, as is needed every November.\n\nI live at 7 Lake View Colony, Bhopal and my mobile number has not changed. Please mark my file so that my pension does not stop.\n\n<b>Date of visit:</b> 11/10/2026\n\n<b>Pension file no.:</b> 21245\n\n<b>Residence:</b> 7 Lake View Colony, Bhopal\n\nNotes\n\n1. It is also recorded that House No. 18, Ward 4, Rampur now stands given to Rekha Singh as a gift, which I have made willingly and shall not take back.\n2. Guarantors of existing borrowers who have changed their address should write separately to the loan section.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 85.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 15.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 36.9
+  }
+ },
+ "n19": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 38.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 23.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.1
+  },
+  "copy": {
+   "text": "Shifting Intimation Slip\n\nThis is to inform the office that the consumer named below has moved house. Bills and notices should now go to House 5, Ward 3, Kheda village.\n\nThe consumer has shown the original electricity bill or Aadhaar at the counter for checking. The change will show in the system within seven working days.\n\n<b>Consumer name:</b> Savitri Bai\n\n<b>Consumer number:</b> 64576\n\n<b>Moved on:</b> 19/12/2026\n\n<b>Notes</b>\n\n1. Keep the stamped acknowledgement safely until the request is completed.\n2. Unless struck out, this form also serves as a proposal for a life policy, with Rs. 1,95,000 payable yearly by the applicant until maturity.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 77.7
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 17.6
+  }
+ },
+ "n20": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": 145000}",
+   "seconds": 32.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 24.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 27.4
+  },
+  "copy": {
+   "text": "Cheque Leaves Requisition\n\nPlease issue one book of 23 cheque leaves against savings account no. 76686 standing in the name of Savitri Bai.\n\nThe book may be despatched by registered post to the address on record. I shall keep the leaves in safe custody and report any loss to the branch immediately.\n\n<b>Account holder:</b> Savitri Bai\n\n<b>Savings account:</b> 76686\n\n<b>Requested on:</b> 12/10/2026\n\nNotes\n\n1. The signatory further agrees to answer for the dues of Rekha Singh to the Bank, to the extent of Rs. 1,45,000, in case the said person fails to pay.\n2. This form does not create any loan, guarantee or other money liability on the person signing it.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 66.5
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 15.2
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 21.0
+  }
+ },
+ "n21": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 245000}",
+   "seconds": 12.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 13.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 21.3
+  },
+  "copy": {
+   "text": "Indenture of Absolute Conveyance\n\nThis Indenture is made on 07/11/2026 between Raghu Prasad (the Vendor) and Suresh Kumar (the Purchaser) in respect of House No. 18, Ward 4, Rampur. The Vendor declares that the said property is free from all encumbrances, liens and litigation.\n\nIn consideration of Rs. 24,50,000 (Rupees Twenty Four Lakh Fifty Thousand only), of which Rs. 2,45,000 has been received earlier as earnest money, the Vendor doth hereby convey, transfer and assign unto the Purchaser all right, title and interest in the said property for ever.\n\nStamp duty and registration expenses estimated at Rs. 24,500 shall be met by the Purchaser alone. Vacant possession is delivered at the time of registration, and neither the Vendor nor any heir shall raise a claim thereafter.\n\n<b>Earnest money received:</b> Rs. 2,45,000\n\n<b>Total consideration:</b> Rs. 24,50,000\n\n<b>Registration expenses:</b> Rs. 24,500\n\n<b>Date of indenture:</b> 07/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 95.1
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 10.5
+  }
+ },
+ "n22": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 39.1
+  },
+  "copy": {
+   "text": "House Rent Terms Between Owner and Tenant\n\nMohan Lal is taking the first floor portion at 22 Temple Street, Sitapur on rent from Vikram Rao. Before moving in, the tenant has given Rs. 28,500 as deposit, which the owner will give back when the house is vacated in good condition.\n\nRent is Rs. 9,500 every month (Nine Thousand Five Hundred rupees), to be paid by the 5th in cash or UPI. Water from the borewell and tanker is charged at Rs. 760 a month over and above the rent, and electricity goes by the sub-meter.\n\nThe arrangement is for 15 months. Whoever wants to end it early must tell the other one month before, and no part of the house may be sublet.\n\n<table><tr><td><b>Rent, monthly:</b></td><td>Rs. 9,500</td></tr><tr><td><b>Shifting date:</b></td><td>26/12/2026</td></tr><tr><td><b>Water, monthly:</b></td><td>Rs. 760</td></tr><tr><td><b>Deposit held by owner:</b></td><td>Rs. 28,500</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 59.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 17.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.0
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 17.7
+  },
+  "money": {
+   "text": "{\"label\": \"Rent, monthly\", \"money_rupees\": 9500}",
+   "seconds": 19.5
+  }
+ },
+ "n23": {
+  "copy": {
+   "text": "Family Protection Plan - Customer Enrolment\n\nThank you for choosing our plan, Raghu Prasad. You will be charged a joining fee of Rs. 350 only one time, today, for medical papers and set-up.\n\nTo keep your cover running you must pay Rs. 15,500 each year, that is Fifteen Thousand Five Hundred rupees yearly. The money will be debited from your savings account in the same month every year unless you write to us to stop.\n\nIf you pass away while the cover is active, your family member Rekha Singh will get Rs. 3,10,000. If you stop paying in between, the cover ends and earlier payments are not returned.\n\n<b>Enrolled on:</b> 20/11/2026\n\n<b>Yearly payment:</b> Rs. 15,500\n\n<b>Family gets on death:</b> Rs. 3,10,000\n\n<b>Joining fee:</b> Rs. 350\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 45.3
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": null}",
+   "seconds": 38.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 37.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 18.8
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.2
+  },
+  "money": {
+   "text": "{\"label\": \"Yearly payment\", \"money_rupees\": 15500}",
+   "seconds": 21.8
+  }
+ },
+ "n24": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 195000}",
+   "seconds": 20.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 18.2
+  },
+  "copy": {
+   "text": "Personal Credit Facility - Terms of Sanction\n\nWith reference to application no. 71680, the Bank is pleased to sanction to Raghu Prasad, residing at House 5, Ward 3, Kheda village, a term facility of Rs. 1,95,000 (Rupees One Lakh Ninety Five Thousand only). The Borrower acknowledges the debt and undertakes to discharge it in full together with interest.\n\nRepayment shall be made in 23 equated monthly instalments of Rs. 10,560 each, the first falling due on the fifth day of the month following disbursement. Any instalment remaining unpaid beyond its due date shall attract penal charges as per the schedule in force.\n\nA processing fee of Rs. 3,900 shall be deducted at the time of disbursement and is not refundable. The Bank may recall the entire outstanding upon three consecutive defaults.\n\n<table><tr><td><b>Monthly instalment:</b></td><td>Rs. 10,560</td></tr><tr><td><b>Sanctioned sum:</b></td><td>Rs. 1,95,000</td></tr><tr><td><b>Processing fee:</b></td><td>Rs. 3,900</td></tr><tr><td><b>Date of sanction:</b></td><td>20/11/2026</td></tr></table>\n\n<img alt=\"A rectangular box for signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 77.5
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 16.1
+  }
+ },
+ "n25": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": null}",
+   "seconds": 28.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.5
+  },
+  "copy": {
+   "text": "Deed of Surety\n\nWHEREAS the Lender has at the request of Anil Sharma (hereinafter the Principal Debtor) advanced certain monies under account no. 67775, and WHEREAS the Principal Debtor has agreed to repay the same by monthly payments of Rs. 12,000.\n\nNOW THIS DEED WITNESSETH that Raghu Prasad, of 7 Lake View Colony, Bhopal, hereby stands surety for the Principal Debtor and shall, on first written demand and without protest, make good to the Lender any sum in default up to Rs. 2,40,000 (Rupees Two Lakh Forty Thousand only). The liability of the Surety is joint and several with that of the Principal Debtor.\n\nThe cost of every legal notice, fixed at Rs. 500, shall be borne by the Surety where the notice is occasioned by default. This Deed shall remain in force until the account is closed and a written release is issued.\n\n<b>Limit of surety:</b> Rs. 2,40,000\n\n<b>Legal notice cost:</b> Rs. 500\n\n<b>Executed on:</b> 19/11/2026\n\n<b>Principal Debtor pays per month</b> Rs. 12,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 73.5
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.3
+  },
+  "money": {
+   "text": "{\"label\": \"Limit of surety\", \"money_rupees\": 240000}",
+   "seconds": 27.1
+  }
+ },
+ "n26": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 26.5
+  },
+  "copy": {
+   "text": "Flat Transfer Paper (Seller's Copy)\n\nThe owner, Raghu Prasad, is selling House No. 18, Ward 4, Rampur to Anil Sharma. After this paper is registered the flat, the share certificate and the parking slot will belong to the buyer and the seller must hand over all keys.\n\nBoth sides have settled the price at Rs. 17,20,000 (in words: Seventeen Lakh Twenty Thousand rupees). Out of this, the seller already has Rs. 1,72,000 by bank transfer, and the balance will come on the day of registration.\n\nThe housing society takes Rs. 17,200 for changing the name in its records, and the seller has agreed to pay this. Old electricity and water dues up to the handover day are also on the seller.\n\n<table><tr><td><b>Society name-change cost:</b></td><td>Rs. 17,200</td></tr><tr><td><b>Agreed on:</b></td><td>13/10/2026</td></tr><tr><td><b>Price of flat:</b></td><td>Rs. 17,20,000</td></tr><tr><td><b>Already with seller:</b></td><td>Rs. 1,72,000</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 40.7
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature or thumb impression\"]}",
+   "seconds": 24.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 21.5
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.7
+  },
+  "money": {
+   "text": "{\"label\": \"Society name-change cost\", \"money_rupees\": 17200}",
+   "seconds": 21.4
+  }
+ },
+ "n27": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 20.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.3
+  },
+  "copy": {
+   "text": "House Rent Terms Between Owner and Tenant\n\nJoseph Minj is taking the first floor portion at 22 Temple Street, Sitapur on rent from Vikram Rao. Before moving in, the tenant has given Rs. 49,500 as deposit, which the owner will give back when the house is vacated in good condition.\n\nRent is Rs. 16,500 every month (Sixteen Thousand Five Hundred rupees), to be paid by the 5th in cash or UPI. Water from the borewell and tanker is charged at Rs. 1,320 a month over and above the rent, and electricity goes by the sub-meter.\n\nThe arrangement is for 15 months. Whoever wants to end it early must tell the other one month before, and no part of the house may be sublet.\n\n<table><tr><td><b>Rent, monthly:</b></td><td>Rs. 16,500</td></tr><tr><td><b>Shifting date:</b></td><td>22/10/2026</td></tr><tr><td><b>Water, monthly:</b></td><td>Rs. 1,320</td></tr><tr><td><b>Deposit held by owner:</b></td><td>Rs. 49,500</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 101.0
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 17.1
+  },
+  "money": {
+   "text": "{\"label\": \"Rent, monthly\", \"money_rupees\": 16500}",
+   "seconds": 28.4
+  }
+ },
+ "n28": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 42000}",
+   "seconds": 12.4
+  },
+  "copy": {
+   "text": "Proposal for Endowment Life Assurance\n\nThe Proposer, Fatima Begum, hereby applies to the Company for a policy of assurance on own life under proposal no. 90808. In the event of the death of the Life Assured during the term, the Company shall pay Rs. 8,40,000 to the nominee, Rekha Singh.\n\nThe Proposer covenants to pay an annual premium of Rs. 42,000 (Rupees Forty Two Thousand only) on each policy anniversary throughout the premium paying term. Failure to remit within the days of grace shall cause the policy to lapse.\n\nA one-time policy issue fee of Rs. 350 is payable along with the first premium. Surrender before completion of three policy years carries no value.\n\n<b>Sum assured on death:</b> Rs. 8,40,000\n\n<b>Policy issue fee (once):</b> Rs. 350\n\n<b>Annual premium:</b> Rs. 42,000\n\n<b>Proposal date:</b> 10/10/2026\n\n<img alt=\"A rectangular box for signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 35.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 23.2
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 10.2
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 6.9
+  }
+ },
+ "n29": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 145000}",
+   "seconds": 24.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 19.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 23.4
+  },
+  "copy": {
+   "text": "Personal Credit Facility - Terms of Sanction\n\nWith reference to application no. 75107, the Bank is pleased to sanction to Kamla Devi, residing at 22 Temple Street, Sitapur, a term facility of Rs. 1,45,000 (Rupees One Lakh Forty Five Thousand only). The Borrower acknowledges the debt and undertakes to discharge it in full together with interest.\n\nRepayment shall be made in 18 equated monthly instalments of Rs. 7,850 each, the first falling due on the fifth day of the month following disbursement. Any instalment remaining unpaid beyond its due date shall attract penal charges as per the schedule in force.\n\nA processing fee of Rs. 2,900 shall be deducted at the time of disbursement and is not refundable. The Bank may recall the entire outstanding upon three consecutive defaults.\n\n<table><tr><td><b>Monthly instalment:</b></td><td>Rs. 7,850</td></tr><tr><td><b>Sanctioned sum:</b></td><td>Rs. 1,45,000</td></tr><tr><td><b>Processing fee:</b></td><td>Rs. 2,900</td></tr><tr><td><b>Date of sanction:</b></td><td>15/10/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 99.6
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 10.9
+  }
+ },
+ "n30": {
+  "copy": {
+   "text": "Co-signer's Promise to the Finance Company\n\nRekha Singh is buying a commercial vehicle on finance from us and will be paying Rs. 8,750 a month for 20 months. We need one more person to stand behind this payment, and Kamla Devi has agreed to be that person.\n\nShould Rekha Singh stop paying for any reason, including illness, loss of work or death, the company will collect the dues from Kamla Devi. The most that can be collected in this way is Rs. 1,75,000 (One Lakh Seventy Five Thousand rupees).\n\nIf our field staff have to visit for collection, a recovery charge of Rs. 500 is added per case. The co-signer cannot withdraw this promise while any instalment is pending.\n\n<b>Signed on:</b> 06/11/2026\n\n<b>Buyer's monthly payment:</b> Rs. 8,750\n\n<b>Co-signer can be asked to pay up to</b> Rs. 1,75,000\n\n<b>Recovery charge:</b> Rs. 500\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 55.6
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 175000}",
+   "seconds": 51.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature or thumb impression\"]}",
+   "seconds": 19.0
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 6.1
+  }
+ },
+ "n31": {
+  "copy": {
+   "text": "Counter Slip: New Cheque Book Wanted\n\nMy old cheque book is finished and I need a new one. I will collect it myself from the branch when I get the SMS.\n\nThe last used cheque leaf has been shown to the counter clerk. Unused leaves from the old book, if any, have been returned.\n\n<b>Date of slip:</b> 22/10/2026\n\n<b>Name of customer:</b> Kamla Devi\n\n<b>Number of leaves:</b> 16\n\n<b>Notes</b>\n\n1. Keep the stamped acknowledgement safely until the request is completed.\n2. Customers wishing to apply for a loan should visit the credit desk on the first floor; such requests are not taken on this slip.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 21.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 16.3
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 17.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 16.7
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 13.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 20.0
+  }
+ },
+ "n32": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 30.7
+  },
+  "copy": {
+   "text": "Annual Certificate of Existence for Pensioners\n\nCertified that Raghu Prasad, holder of Pension Payment Order no. 72420, appeared before the undersigned on 02/12/2026 and is living on this day.\n\nThe identity of the pensioner was verified from the photograph and signature available in the pension file. This certificate is issued for continued release of monthly pension.\n\n<b>Pensioner:</b> Raghu Prasad\n\n<b>P.P.O. number:</b> 72420\n\n<b>Seen on:</b> 02/12/2026\n\nNotes\n\n1. This form does not create any loan, guarantee or other money liability on the person signing it.\n2. No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 38.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 38.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.2
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 19.8
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 20.6
+  }
+ },
+ "n33": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 18.7
+  },
+  "copy": {
+   "text": "Request for Updation of Communication Address\n\nI, Kamla Devi, holder of account no. 22038, request the branch to record my new residential address as House 5, Ward 3, Kheda village. A self-attested copy of my address proof is enclosed.\n\nKindly send all future letters and statements to the above address and cancel the earlier one from your records.\n\n<b>Account no.:</b> 22038\n\n<b>New address:</b> House 5, Ward 3, Kheda village\n\n<b>Date:</b> 20/12/2026\n\nNotes\n\n1. No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\n2. Signing here has no effect on the ownership of any house, land or other property of the applicant.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 28.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 23.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.1
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 17.6
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 20.0
+  }
+ },
+ "n34": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 14.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 16.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 18.2
+  },
+  "copy": {
+   "text": "Counter Slip: New Cheque Book Wanted\n\nMy old cheque book is finished and I need a new one. I will collect it myself from the branch when I get the SMS.\n\nThe last used cheque leaf has been shown to the counter clerk. Unused leaves from the old book, if any, have been returned.\n\n<b>Date of slip:</b> 08/12/2026\n\n<b>Name of customer:</b> Savitri Bai\n\n<b>Number of leaves:</b> 16\n\nNotes\n\n1. Guarantors of existing borrowers who have changed their address should write separately to the loan section.\n2. Keep the stamped acknowledgement safely until the request is completed.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 51.4
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 17.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 19.9
+  }
+ },
+ "n35": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 25.9
+  },
+  "copy": {
+   "text": "<b>Pension Desk - Yearly Alive Proof</b>\n\nI am Fatima Begum and I draw my pension from this branch. I have come in person today to show that I am alive, as is needed every November.\n\nI live at House 5, Ward 3, Kheda village and my mobile number has not changed. Please mark my file so that my pension does not stop.\n\n<b>Date of visit:</b> 10/11/2026\n\n<b>Pension file no.:</b> 93610\n\n<b>Residence:</b> House 5, Ward 3, Kheda village\n\n<b>Notes</b>\n\n1. Keep the stamped acknowledgement safely until the request is completed.\n2. Customers wishing to apply for a loan should visit the credit desk on the first floor; such requests are not taken on this slip.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 38.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 25.0
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 26.7
+  }
+ },
+ "n36": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 18.1
+  },
+  "copy": {
+   "text": "Request for Updation of Communication Address\n\nI, Mohan Lal, holder of account no. 13014, request the branch to record my new residential address as House 5, Ward 3, Kheda village. A self-attested copy of my address proof is enclosed.\n\nKindly send all future letters and statements to the above address and cancel the earlier one from your records.\n\n<b>Account no.:</b> 13014\n\n<b>New address:</b> House 5, Ward 3, Kheda village\n\n<b>Date:</b> 20/12/2026\n\nNotes\n\n1. This form does not create any loan, guarantee or other money liability on the person signing it.\n2. No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 34.1
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 24.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.2
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 18.6
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 26.8
+  }
+ },
+ "n37": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 17.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.9
+  },
+  "copy": {
+   "text": "Cheque Leaves Requisition\n\nPlease issue one book of 18 cheque leaves against savings account no. 16908 standing in the name of Kamla Devi.\n\nThe book may be despatched by registered post to the address on record. I shall keep the leaves in safe custody and report any loss to the branch immediately.\n\n<b>Account holder:</b> Kamla Devi\n\n<b>Savings account:</b> 16908\n\n<b>Requested on:</b> 04/12/2026\n\n<b>Notes</b>\n\n1. No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\n2. Signing here has no effect on the ownership of any house, land or other property of the applicant.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 41.7
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 22.6
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 26.7
+  }
+ },
+ "n38": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 17.7
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 24.8
+  },
+  "copy": {
+   "text": "<b>Pension Desk - Yearly Alive Proof</b>\n\nI am Fatima Begum and I draw my pension from this branch. I have come in person today to show that I am alive, as is needed every November.\n\nI live at 22 Temple Street, Sitapur and my mobile number has not changed. Please mark my file so that my pension does not stop.\n\n<b>Date of visit:</b> 05/12/2026\n\n<b>Pension file no.:</b> 62362\n\n<b>Residence:</b> 22 Temple Street, Sitapur\n\n<b>Notes</b>\n\n1. Guarantors of existing borrowers who have changed their address should write separately to the loan section.\n2. Keep the stamped acknowledgement safely until the request is completed.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 33.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.3
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 25.2
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 25.2
+  }
+ },
+ "n39": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 20.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 21.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.6
+  },
+  "copy": {
+   "text": "Shifting Intimation Slip\n\nThis is to inform the office that the consumer named below has moved house. Bills and notices should now go to 7 Lake View Colony, Bhopal.\n\nThe consumer has shown the original electricity bill or Aadhaar at the counter for checking. The change will show in the system within seven working days.\n\n<b>Consumer name:</b> Raghu Prasad\n\n<b>Consumer number:</b> 36835\n\n<b>Moved on:</b> 27/10/2026\n\n<b>Notes</b>\n\n1. Keep the stamped acknowledgement safely until the request is completed.\n2. Customers wishing to apply for a loan should visit the credit desk on the first floor; such requests are not taken on this slip.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 51.2
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 28.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 26.4
+  }
+ },
+ "n40": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 28.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 22.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.7
+  },
+  "copy": {
+   "text": "Cheque Leaves Requisition\n\nPlease issue one book of 20 cheque leaves against savings account no. 20434 standing in the name of Kamla Devi.\n\nThe book may be despatched by registered post to the address on record. I shall keep the leaves in safe custody and report any loss to the branch immediately.\n\n<b>Account holder:</b> Kamla Devi\n\n<b>Savings account:</b> 20434\n\n<b>Requested on:</b> 04/12/2026\n\nNotes\n\n1. This form does not create any loan, guarantee or other money liability on the person signing it.\n2. No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 71.2
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 25.6
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 24.8
+  }
+ }
+}
