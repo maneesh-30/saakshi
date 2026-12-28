@@ -26,7 +26,8 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `evaluate.py` | Reads the papers and scores the results |
 | `kaggle/` | One block to run the evaluation on a free Kaggle GPU |
 | `samples/` | 16 practice papers and 40 final test papers |
-| `results/` | The reports printed by the Kaggle runs |
+| `results/` | The Kaggle reports and every raw answer Patram gave |
+| `score.py` | Recomputes the results from those answers |
 
 ## Run it
 
@@ -34,6 +35,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 pip install -r requirements.txt
 python papers.py             # draws the sample papers again
 python tests/test_rules.py   # checks the rules, no GPU needed
+python score.py              # recomputes our results from Patram's saved answers, no GPU needed
 ```
 
 Reading papers with Patram needs a GPU. On Kaggle, load Patram 1.5 into `readers` (one `ask(image, prompt, limit)` function per GPU), then run `kaggle/paste_final.py`.
@@ -49,7 +51,7 @@ Reading papers with Patram needs a GPU. On Kaggle, load Patram 1.5 into `readers
 
 Saakshi also got the kind of paper right on 40 of 40, the amount on 40 of 40, and found all 6 blank spaces with none wrongly reported. It takes about 25 seconds per paper on one T4, asking the questions one after another.
 
-**How to read this.** Patram alone already catches these lies. On this test our checks only removed two false alarms, which is too small a difference to prove much on 40 papers. The papers are also made by computer, so real photos will be harder.
+**How to read this.** Patram alone already catches these lies. Its two false alarms were both true rent agreements (t25, t26). Only 3 of the 20 lies were about the amount alone, so that harder kind of lie is barely tested yet. On this test our checks only removed two false alarms, which is too small a difference to prove much on 40 papers. The papers are also made by computer, so real photos will be harder.
 
 On the 16 practice papers, the first run caught 8 of 8 lies with 1 true paper marked "cannot tell". After two fixes it got all 16 right. Full reports are in `results/`.
 

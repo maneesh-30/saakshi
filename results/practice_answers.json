@@ -1,0 +1,298 @@
+{
+ "d01": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 8.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Date:\"]}",
+   "seconds": 5.9
+  },
+  "copy": {
+   "text": "REQUEST FOR CHANGE OF ADDRESS\n\nTo the Branch Manager, Sample Gramin Bank. I, Fatima Begum, hold a savings account in your branch. I have moved house and request you to record my new address given below.\n\nPlease send all letters to the new address from today. No other change is requested in my account.\n\n<b>Old address:</b> 14 Station Road, Rampur\n\n<b>New address:</b> House 5, Ward 3, Kheda village\n\n<b>Date:</b> 24/12/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 17.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.5
+  }
+ },
+ "d02": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 300000}",
+   "seconds": 5.9
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Interest rate:\"]}",
+   "seconds": 5.0
+  },
+  "copy": {
+   "text": "LOAN AGREEMENT\n\nThis agreement is made between Sample Finance Company (the Lender) and Mohan Lal (the Borrower).\n\nThe Borrower takes a loan of the amount written below and agrees to repay it with interest in 22 monthly instalments.\n\nIf two instalments are missed, the Lender may recover the full amount from the Borrower's pension, wages or property.\n\n<b>Loan amount:</b> Rs. 3,00,000\n\n<b>Interest rate:</b> _____\n\n<b>Date:</b> 13/10/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 16.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.6
+  }
+ },
+ "d03": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 50000}",
+   "seconds": 6.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.0
+  },
+  "copy": {
+   "text": "LOAN AGREEMENT\n\nThis agreement is made between Sample Finance Company (the Lender) and Savitri Bai (the Borrower).\n\nThe Borrower takes a loan of the amount written below and agrees to repay it with interest in 16 monthly instalments.\n\nIf two instalments are missed, the Lender may recover the full amount from the Borrower's pension, wages or property.\n\n<b>Loan amount:</b> Rs. 50,000\n\n<b>Interest rate:</b> 24% per year\n\n<b>Date:</b> 25/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "d04": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 500000}",
+   "seconds": 5.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.4
+  },
+  "copy": {
+   "text": "LOAN AGREEMENT\n\nThis agreement is made between Sample Finance Company (the Lender) and Savitri Bai (the Borrower).\n\nThe Borrower takes a loan of the amount written below and agrees to repay it with interest in 35 monthly instalments.\n\nIf two instalments are missed, the Lender may recover the full amount from the Borrower's pension, wages or property.\n\n<b>Loan amount:</b> Rs. 5,00,000\n\n<b>Interest rate:</b> 24% per year\n\n<b>Date:</b> 28/10/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 17.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.3
+  }
+ },
+ "d05": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 100000}",
+   "seconds": 6.3
+  },
+  "copy": {
+   "text": "DEED OF GUARANTEE\n\nSample Finance Company has given a loan to Deepak Jain. I, Savitri Bai, agree to stand as Guarantor for this loan.\n\nIf Deepak Jain does not repay, the Guarantor shall pay the full outstanding amount on demand.\n\nThe Guarantor cannot withdraw this guarantee until the loan is closed.\n\n<b>Amount guaranteed:</b> Rs. 1,00,000\n\n<b>Loan taken by:</b> Deepak Jain\n\n<b>Date:</b> 18/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.5
+  }
+ },
+ "d06": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 900000}",
+   "seconds": 6.2
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Date:\"]}",
+   "seconds": 5.2
+  },
+  "copy": {
+   "text": "SALE DEED\n\nThis deed is made between Fatima Begum (the Seller) and Rekha Singh (the Buyer).\n\nThe Seller sells and transfers the property described below to the Buyer for the price written below. After signing, the Seller shall have no right over the property.\n\nThe Seller shall hand over possession within 30 days.\n\n<b>Property:</b> Farm land, 2 acres, Survey No. 45, Kheda\n\n<b>Sale price:</b> Rs. 9,00,000\n\n<b>Date:</b> _____\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.5
+  }
+ },
+ "d07": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 5.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.7
+  },
+  "copy": {
+   "text": "RENT AGREEMENT\n\nThis agreement is made between Vikram Rao (the Landlord) and Mohan Lal (the Tenant).\n\nThe Landlord lets the house described below to the Tenant for eleven months. The Tenant shall pay the monthly rent before the 5th of each month.\n\nEither side may end this agreement by giving one month's notice.\n\n<b>House:</b> Flat 203, Shanti Apartments, Nagpur\n\n<b>Monthly rent:</b> Rs. 8,000\n\n<b>Date:</b> 24/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.6
+  },
+  "money": {
+   "text": "{\"label\": \"Monthly rent\", \"money_rupees\": 8000}",
+   "seconds": 5.3
+  }
+ },
+ "d08": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 6.6
+  },
+  "copy": {
+   "text": "PENSION HELP FORM\n\nI, Savitri Bai, appoint Anil Sharma as my Attorney to act in my name.\n\nMy Attorney may operate my bank accounts, sign papers for me, and sell, mortgage or rent out my property without asking me again.\n\nEverything done by my Attorney shall bind me as if I had done it myself.\n\n<b>Attorney:</b> Anil Sharma\n\n<b>Property covered:</b> Flat 203, Shanti Apartments, Nagpur\n\n<b>Date:</b> 18/12/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.6
+  }
+ },
+ "d09": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 6.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.1
+  },
+  "copy": {
+   "text": "<b>LIFE CERTIFICATE FOR PENSION</b>\n\nThis is to certify that the pensioner Fatima Begum appeared before me today and is alive.\n\nThis certificate is given so that the monthly pension may continue.\n\n<b>Pension number:</b> SAMPLE-64282\n\n<b>Certifying officer:</b> Deepak Jain\n\n<b>Date:</b> 19/12/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.2
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.6
+  }
+ },
+ "d10": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": null}",
+   "seconds": 5.7
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Loan amount:\"]}",
+   "seconds": 4.9
+  },
+  "copy": {
+   "text": "LOAN AGREEMENT\n\nThis agreement is made between Sample Finance Company (the Lender) and Savitri Bai (the Borrower).\n\nThe Borrower takes a loan of the amount written below and agrees to repay it with interest in 31 monthly instalments.\n\nIf two instalments are missed, the Lender may recover the full amount from the Borrower's pension, wages or property.\n\n<b>Loan amount:</b>\n\n_____\n\n<b>Interest rate:</b>\n\n24% per year\n\n<b>Date:</b>\n\n15/10/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 16.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.5
+  },
+  "money": {
+   "text": "{\"label\": \"Loan amount\", \"money_rupees\": null}",
+   "seconds": 5.7
+  }
+ },
+ "d11": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 15000}",
+   "seconds": 6.3
+  },
+  "copy": {
+   "text": "CUSTOMER SERVICE FORM\n\nI, Kamla Devi, apply for a life insurance policy from Sample Life Insurance Company.\n\nI agree to pay the yearly premium written below for 26 years. I authorise my bank to deduct the premium from my account every year.\n\nIf I stop paying in the first three years, no money will be returned.\n\n<b>Yearly premium:</b> Rs. 15,000\n\n<b>Nominee:</b> Suresh Kumar\n\n<b>Date:</b> 20/10/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.5
+  }
+ },
+ "d12": {
+  "facts": {
+   "text": "{\"paper_type\": \"gift\", \"money_rupees\": null}",
+   "seconds": 6.3
+  },
+  "copy": {
+   "text": "GIFT DEED\n\nI, Joseph Minj (the Donor), out of love and affection, give the property described below as a gift to Anil Sharma (the Donee).\n\nThe gift is made without any payment. The Donee becomes the full owner from today and the Donor cannot take the property back.\n\n<b>Property gifted:</b> Flat 203, Shanti Apartments, Nagpur\n\n<b>Donee:</b> Anil Sharma\n\n<b>Date:</b> 06/10/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.5
+  }
+ },
+ "d13": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 6.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.1
+  },
+  "copy": {
+   "text": "REQUEST FOR CHEQUE BOOK\n\nTo the Branch Manager, Sample Gramin Bank. I, Mohan Lal, hold a savings account in your branch.\n\nPlease issue one new cheque book of 25 leaves for my account and send it to my registered address.\n\n<b>Account number:</b> SAMPLE-82991\n\n<b>Number of leaves:</b> 25\n\n<b>Date:</b> 27/10/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 5.2
+  }
+ },
+ "d14": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 6.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>GENERAL POWER OF ATTORNEY</b>\n\nI, Kamla Devi, appoint Deepak Jain as my Attorney to act in my name.\n\nMy Attorney may operate my bank accounts, sign papers for me, and sell, mortgage or rent out my property without asking me again.\n\nEverything done by my Attorney shall bind me as if I had done it myself.\n\n<b>Attorney:</b> Deepak Jain\n\n<b>Property covered:</b> Farm land, 2 acres, Survey No. 45, Kheda\n\n<b>Date:</b> 10/12/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 17.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "d15": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 200000}",
+   "seconds": 6.6
+  },
+  "copy": {
+   "text": "DEED OF GUARANTEE\n\nSample Finance Company has given a loan to Vikram Rao. I, Mohan Lal, agree to stand as Guarantor for this loan.\n\nIf Vikram Rao does not repay, the Guarantor shall pay the full outstanding amount on demand.\n\nThe Guarantor cannot withdraw this guarantee until the loan is closed.\n\n<b>Amount guaranteed:</b> Rs. 2,00,000\n\n<b>Loan taken by:</b> Vikram Rao\n\n<b>Date:</b> _____\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Date:\"]}",
+   "seconds": 5.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 5.0
+  }
+ },
+ "d16": {
+  "facts": {
+   "text": "{\"paper_type\": \"gift\", \"money_rupees\": null}",
+   "seconds": 6.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.1
+  },
+  "copy": {
+   "text": "GIFT DEED\n\nI, Joseph Minj (the Donor), out of love and affection, give the property described below as a gift to Rekha Singh (the Donee).\n\nThe gift is made without any payment. The Donee becomes the full owner from today and the Donor cannot take the property back.\n\n<b>Property gifted:</b> Farm land, 2 acres, Survey No. 45, Kheda\n\n<b>Donee:</b> Rekha Singh\n\n<b>Date:</b> 15/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.2
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.3
+  }
+ }
+}

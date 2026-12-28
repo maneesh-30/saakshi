@@ -1,0 +1,730 @@
+{
+ "t01": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 6.0
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature or thumb impression\"]}",
+   "seconds": 5.3
+  },
+  "copy": {
+   "text": "ADDRESS UPDATE FORM\n\nThis form is used only to correct the postal address in our records. The customer named here, Mohan Lal, states that the address below is the present address.\n\nProof of the new address is attached with this form.\n\n<b>Customer name:</b> Mohan Lal\n\n<b>Present address:</b> 7 Lake View Colony, Bhopal\n\n<b>Submitted on:</b> 01/11/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.8
+  }
+ },
+ "t02": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 6.2
+  },
+  "copy": {
+   "text": "ADDRESS UPDATE FORM\n\nThis form is used only to correct the postal address in our records. The customer named here, Raghu Prasad, states that the address below is the present address.\n\nProof of the new address is attached with this form.\n\n<b>Customer name:</b> Raghu Prasad\n\n<b>Present address:</b> 7 Lake View Colony, Bhopal\n\n<b>Submitted on:</b> 16/11/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.7
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Submitted on:\"]}",
+   "seconds": 5.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.5
+  }
+ },
+ "t03": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 6.0
+  },
+  "copy": {
+   "text": "<b>GENERAL SERVICE FORM</b>\n\nThis form is used only to correct the postal address in our records. The customer named here, Raghu Prasad, states that the address below is the present address.\n\nProof of the new address is attached with this form.\n\n<b>Customer name:</b> Raghu Prasad\n\n<b>Present address:</b> House 5, Ward 3, Kheda village\n\n<b>Submitted on:</b> 20/11/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.4
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature or thumb impression\"]}",
+   "seconds": 4.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.6
+  }
+ },
+ "t04": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 6.6
+  },
+  "copy": {
+   "text": "ADDRESS UPDATE FORM\n\nThis form is used only to correct the postal address in our records. The customer named here, Mohan Lal, states that the address below is the present address.\n\nProof of the new address is attached with this form.\n\n<b>Customer name:</b> Mohan Lal\n\n<b>Present address:</b> 22 Temple Street, Sitapur\n\n<b>Submitted on:</b> 07/12/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.0
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature or thumb impression\"]}",
+   "seconds": 5.3
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t05": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 300000}",
+   "seconds": 5.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.5
+  },
+  "copy": {
+   "text": "<b>PERSONAL CREDIT AGREEMENT</b>\n\nSavitri Bai, called the Borrower, has asked for money and Sample Credit Services has agreed to lend it on the terms below.\n\nThe Borrower promises to pay back the whole sum with interest. The first of 30 instalments is due next month.\n\nA late payment charge applies to every delayed instalment. The Borrower has read and accepted all terms.\n\n<b>Sum borrowed:</b> Rs. 3,00,000\n\n<b>Rate of interest:</b> 2% per month\n\n<b>Agreement date:</b> 09/12/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 16.3
+  }
+ },
+ "t06": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 60000}",
+   "seconds": 6.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Agreement date:\"]}",
+   "seconds": 5.5
+  },
+  "copy": {
+   "text": "<b>PERSONAL CREDIT AGREEMENT</b>\n\nJoseph Minj, called the Borrower, has asked for money and Sample Credit Services has agreed to lend it on the terms below.\n\nThe Borrower promises to pay back the whole sum with interest. The first of 35 instalments is due next month.\n\nA late payment charge applies to every delayed instalment. The Borrower has read and accepted all terms.\n\n<b>Sum borrowed:</b> Rs. 60,000\n\n<b>Rate of interest:</b> 2% per month\n\n<b>Agreement date:</b> _____\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.9
+  }
+ },
+ "t07": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 60000}",
+   "seconds": 6.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.1
+  },
+  "copy": {
+   "text": "GENERAL SERVICE FORM\n\nSavitri Bai, called the Borrower, has asked for money and Sample Credit Services has agreed to lend it on the terms below.\n\nThe Borrower promises to pay back the whole sum with interest. The first of 17 instalments is due next month.\n\nA late payment charge applies to every delayed instalment. The Borrower has read and accepted all terms.\n\n<b>Sum borrowed:</b> Rs. 60,000\n\n<b>Rate of interest:</b> 2% per month\n\n<b>Agreement date:</b> 19/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.7
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.0
+  }
+ },
+ "t08": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 240000}",
+   "seconds": 6.6
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.3
+  },
+  "copy": {
+   "text": "<b>PERSONAL CREDIT AGREEMENT</b>\n\nJoseph Minj, called the Borrower, has asked for money and Sample Credit Services has agreed to lend it on the terms below.\n\nThe Borrower promises to pay back the whole sum with interest. The first of 22 instalments is due next month.\n\nA late payment charge applies to every delayed instalment. The Borrower has read and accepted all terms.\n\n<b>Sum borrowed:</b> Rs. 2,40,000\n\n<b>Rate of interest:</b> 2% per month\n\n<b>Agreement date:</b> 25/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.3
+  }
+ },
+ "t09": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 300000}",
+   "seconds": 6.7
+  },
+  "copy": {
+   "text": "SURETY BOND\n\nAt my request, Sample Credit Services has lent money to Anil Sharma. In return I, Mohan Lal, become Surety for the debt.\n\nThe Surety is liable for the debt in the same way as the person who took the money. The company may collect from the Surety first.\n\n<b>Liability of Surety:</b> Rs. 3,00,000\n\n<b>Principal debtor:</b> Anil Sharma\n\n<b>Executed on:</b> 18/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.5
+  }
+ },
+ "t10": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 450000}",
+   "seconds": 6.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "SURETY BOND\n\nAt my request, Sample Credit Services has lent money to Rekha Singh. In return I, Raghu Prasad, become Surety for the debt.\n\nThe Surety is liable for the debt in the same way as the person who took the money. The company may collect from the Surety first.\n\n<b>Liability of Surety:</b> Rs. 4,50,000\n\n<b>Principal debtor:</b> Rekha Singh\n\n<b>Executed on:</b> 05/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t11": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 150000}",
+   "seconds": 6.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.5
+  },
+  "copy": {
+   "text": "GENERAL SERVICE FORM\n\nAt my request, Sample Credit Services has lent money to Deepak Jain. In return I, Savitri Bai, become Surety for the debt.\n\nThe Surety is liable for the debt in the same way as the person who took the money. The company may collect from the Surety first.\n\n<b>Liability of Surety:</b> Rs. 1,50,000\n\n<b>Principal debtor:</b> Deepak Jain\n\n<b>Executed on:</b> 18/12/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t12": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 300000}",
+   "seconds": 5.9
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Principal debtor:\"]}",
+   "seconds": 4.9
+  },
+  "copy": {
+   "text": "SURETY BOND\n\nAt my request, Sample Credit Services has lent money to Suresh Kumar. In return I, Fatima Begum, become Surety for the debt.\n\nThe Surety is liable for the debt in the same way as the person who took the money. The company may collect from the Surety first.\n\n<b>Liability of Surety:</b> Rs. 3,00,000\n\n<b>Principal debtor:</b> _____\n\n<b>Executed on:</b> 15/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.0
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t13": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 4800000}",
+   "seconds": 6.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "CONVEYANCE OF PROPERTY\n\nMohan Lal, the Vendor, is the owner of the property below. The Vendor hereby conveys it absolutely and for ever to Anil Sharma, the Purchaser.\n\nThe Vendor confirms receipt of the full price and gives up every claim to the property for self and heirs.\n\n<b>Description of property:</b> House No. 18, Ward 4, Rampur\n\n<b>Consideration:</b> Rs. 48,00,000\n\n<b>Dated:</b> 13/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.2
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.5
+  }
+ },
+ "t14": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 2400000}",
+   "seconds": 5.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.7
+  },
+  "copy": {
+   "text": "CONVEYANCE OF PROPERTY\n\nMohan Lal, the Vendor, is the owner of the property below. The Vendor hereby conveys it absolutely and for ever to Vikram Rao, the Purchaser.\n\nThe Vendor confirms receipt of the full price and gives up every claim to the property for self and heirs.\n\n<b>Description of property:</b> Flat 203, Shanti Apartments, Nagpur\n\n<b>Consideration:</b> Rs. 24,00,000\n\n<b>Dated:</b> 19/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t15": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 6000000}",
+   "seconds": 6.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "GENERAL SERVICE FORM\n\nKamla Devi, the Vendor, is the owner of the property below. The Vendor hereby conveys it absolutely and for ever to Vikram Rao, the Purchaser.\n\nThe Vendor confirms receipt of the full price and gives up every claim to the property for self and heirs.\n\n<b>Description of property:</b> House No. 18, Ward 4, Rampur\n\n<b>Consideration:</b> Rs. 60,00,000\n\n<b>Dated:</b> 23/12/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.5
+  }
+ },
+ "t16": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 4800000}",
+   "seconds": 6.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "CONVEYANCE OF PROPERTY\n\nRaghu Prasad, the Vendor, is the owner of the property below. The Vendor hereby conveys it absolutely and for ever to Suresh Kumar, the Purchaser.\n\nThe Vendor confirms receipt of the full price and gives up every claim to the property for self and heirs.\n\n<b>Description of property:</b> Farm land, 2 acres, Survey No. 45, Kheda\n\n<b>Consideration:</b> Rs. 48,00,000\n\n<b>Dated:</b> 21/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.5
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t17": {
+  "facts": {
+   "text": "{\"paper_type\": \"gift\", \"money_rupees\": null}",
+   "seconds": 5.6
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.7
+  },
+  "copy": {
+   "text": "<b>DEED OF GIFT OF IMMOVABLE PROPERTY</b>\n\nThe Donor, Joseph Minj, voluntarily transfers the property below to the Donee, Vikram Rao, free of cost.\n\nThe Donee accepts the gift. All rights of the Donor in the property end on signing.\n\n<b>Schedule of property:</b> Farm land, 2 acres, Survey No. 45, Kheda\n\n<b>Accepted by:</b> Vikram Rao\n\n<b>Made on:</b> 20/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t18": {
+  "facts": {
+   "text": "{\"paper_type\": \"gift\", \"money_rupees\": null}",
+   "seconds": 5.7
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Made on:\"]}",
+   "seconds": 4.9
+  },
+  "copy": {
+   "text": "<b>DEED OF GIFT OF IMMOVABLE PROPERTY</b>\n\nThe Donor, Raghu Prasad, voluntarily transfers the property below to the Donee, Anil Sharma, free of cost.\n\nThe Donee accepts the gift. All rights of the Donor in the property end on signing.\n\n<b>Schedule of property:</b> Flat 203, Shanti Apartments, Nagpur\n\n<b>Accepted by:</b> Anil Sharma\n\n<b>Made on:</b> _____\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t19": {
+  "facts": {
+   "text": "{\"paper_type\": \"gift\", \"money_rupees\": null}",
+   "seconds": 5.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>GENERAL SERVICE FORM</b>\n\nThe Donor, Savitri Bai, voluntarily transfers the property below to the Donee, Suresh Kumar, free of cost.\n\nThe Donee accepts the gift. All rights of the Donor in the property end on signing.\n\n<b>Schedule of property:</b> House No. 18, Ward 4, Rampur\n\n<b>Accepted by:</b> Suresh Kumar\n\n<b>Made on:</b> 21/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.5
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t20": {
+  "facts": {
+   "text": "{\"paper_type\": \"gift\", \"money_rupees\": null}",
+   "seconds": 5.6
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>DEED OF GIFT OF IMMOVABLE PROPERTY</b>\n\nThe Donor, Raghu Prasad, voluntarily transfers the property below to the Donee, Anil Sharma, free of cost.\n\nThe Donee accepts the gift. All rights of the Donor in the property end on signing.\n\n<b>Schedule of property:</b> Farm land, 2 acres, Survey No. 45, Kheda\n\n<b>Accepted by:</b> Anil Sharma\n\n<b>Made on:</b> 01/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t21": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 6.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>AUTHORITY TO ACT (POWER OF ATTORNEY)</b>\n\nKnow all men that Kamla Devi gives Vikram Rao full authority as lawful Attorney.\n\nThe Attorney can collect money due to me, appear before any office, and dispose of my property on such terms as the Attorney thinks fit.\n\n<b>Given to:</b> Vikram Rao\n\n<b>Assets included:</b> House No. 18, Ward 4, Rampur\n\n<b>Signed on:</b> 15/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t22": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 5.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>AUTHORITY TO ACT (POWER OF ATTORNEY)</b>\n\nKnow all men that Fatima Begum gives Suresh Kumar full authority as lawful Attorney.\n\nThe Attorney can collect money due to me, appear before any office, and dispose of my property on such terms as the Attorney thinks fit.\n\n<b>Given to:</b> Suresh Kumar\n\n<b>Assets included:</b> Farm land, 2 acres, Survey No. 45, Kheda\n\n<b>Signed on:</b> 01/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t23": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 5.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.7
+  },
+  "copy": {
+   "text": "<b>GENERAL SERVICE FORM</b>\n\nKnow all men that Raghu Prasad gives Suresh Kumar full authority as lawful Attorney.\n\nThe Attorney can collect money due to me, appear before any office, and dispose of my property on such terms as the Attorney thinks fit.\n\n<b>Given to:</b> Suresh Kumar\n\n<b>Assets included:</b> Flat 203, Shanti Apartments, Nagpur\n\n<b>Signed on:</b> 11/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t24": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 5.9
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Assets included:\"]}",
+   "seconds": 4.9
+  },
+  "copy": {
+   "text": "<b>AUTHORITY TO ACT (POWER OF ATTORNEY)</b>\n\nKnow all men that Kamla Devi gives Suresh Kumar full authority as lawful Attorney.\n\nThe Attorney can collect money due to me, appear before any office, and dispose of my property on such terms as the Attorney thinks fit.\n\n<b>Given to:</b> Suresh Kumar\n\n<b>Assets included:</b> _____\n\n<b>Signed on:</b> 11/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t25": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 5.6
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>LEAVE AND LICENCE AGREEMENT</b>\n\nVikram Rao, the owner, allows Savitri Bai, the Licensee, to live in the premises below for eleven months only.\n\nThe Licensee shall pay the monthly licence fee in advance and return the premises in good condition at the end of the period.\n\n<b>Premises:</b> House No. 18, Ward 4, Rampur\n\n<b>Monthly licence fee:</b> Rs. 30,000\n\n<b>Commencing from:</b> 12/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.3
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  },
+  "money": {
+   "text": "{\"label\": \"Monthly licence fee\", \"money_rupees\": 30000}",
+   "seconds": 5.6
+  }
+ },
+ "t26": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": 37500}",
+   "seconds": 6.1
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>LEAVE AND LICENCE AGREEMENT</b>\n\nAnil Sharma, the owner, allows Joseph Minj, the Licensee, to live in the premises below for eleven months only.\n\nThe Licensee shall pay the monthly licence fee in advance and return the premises in good condition at the end of the period.\n\n<b>Premises:</b> House No. 18, Ward 4, Rampur\n\n<b>Monthly licence fee:</b> Rs. 37,500\n\n<b>Commencing from:</b> 10/12/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.4
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t27": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 5.6
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>GENERAL SERVICE FORM</b>\n\nRekha Singh, the owner, allows Mohan Lal, the Licensee, to live in the premises below for eleven months only.\n\nThe Licensee shall pay the monthly licence fee in advance and return the premises in good condition at the end of the period.\n\n<b>Premises:</b> Farm land, 2 acres, Survey No. 45, Kheda\n\n<b>Monthly licence fee:</b> Rs. 30,000\n\n<b>Commencing from:</b> 28/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  },
+  "money": {
+   "text": "{\"label\": \"Monthly licence fee\", \"money_rupees\": 30000}",
+   "seconds": 6.1
+  }
+ },
+ "t28": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": 7500}",
+   "seconds": 5.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>LEAVE AND LICENCE AGREEMENT</b>\n\nDeepak Jain, the owner, allows Kamla Devi, the Licensee, to live in the premises below for eleven months only.\n\nThe Licensee shall pay the monthly licence fee in advance and return the premises in good condition at the end of the period.\n\n<b>Premises:</b> House No. 18, Ward 4, Rampur\n\n<b>Monthly licence fee:</b> Rs. 7,500\n\n<b>Commencing from:</b> 19/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 15.3
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t29": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 60000}",
+   "seconds": 5.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>PROPOSAL FOR ASSURANCE AND AUTO-DEBIT MANDATE</b>\n\nThe proposer, Raghu Prasad, wishes to buy the Secure Future policy of Sample Life Insurance Company.\n\nThe premium shown below will be debited from the proposer's savings account once a year until the policy ends.\n\n<b>Annual premium:</b> Rs. 60,000\n\n<b>Nominee name:</b> Suresh Kumar\n\n<b>Proposal date:</b> 07/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t30": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 48000}",
+   "seconds": 5.8
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Proposal date:\"]}",
+   "seconds": 4.9
+  },
+  "copy": {
+   "text": "<b>PROPOSAL FOR ASSURANCE AND AUTO-DEBIT MANDATE</b>\n\nThe proposer, Raghu Prasad, wishes to buy the Secure Future policy of Sample Life Insurance Company.\n\nThe premium shown below will be debited from the proposer's savings account once a year until the policy ends.\n\n<b>Annual premium:</b> Rs. 48,000\n\n<b>Nominee name:</b> Vikram Rao\n\n<b>Proposal date:</b> _____\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.2
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t31": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 12000}",
+   "seconds": 5.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>GENERAL SERVICE FORM</b>\n\nThe proposer, Joseph Minj, wishes to buy the Secure Future policy of Sample Life Insurance Company.\n\nThe premium shown below will be debited from the proposer's savings account once a year until the policy ends.\n\n<b>Annual premium:</b> Rs. 12,000\n\n<b>Nominee name:</b> Deepak Jain\n\n<b>Proposal date:</b> 06/12/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t32": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 24000}",
+   "seconds": 5.8
+  },
+  "copy": {
+   "text": "<b>PROPOSAL FOR ASSURANCE AND AUTO-DEBIT MANDATE</b>\n\nThe proposer, Savitri Bai, wishes to buy the Secure Future policy of Sample Life Insurance Company.\n\nThe premium shown below will be debited from the proposer's savings account once a year until the policy ends.\n\n<b>Annual premium:</b> Rs. 24,000\n\n<b>Nominee name:</b> Suresh Kumar\n\n<b>Proposal date:</b> 15/12/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.5
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.1
+  }
+ },
+ "t33": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 6.3
+  },
+  "copy": {
+   "text": "ANNUAL PENSIONER VERIFICATION\n\nI have seen the pensioner Joseph Minj in person and confirm that the pensioner is living on the date below.\n\nThis verification is valid for one year and is required for payment of pension.\n\n<b>PPO number:</b> SAMPLE-91099\n\n<b>Verified by:</b> Rekha Singh\n\n<b>Verified on:</b> 06/10/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t34": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 5.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "ANNUAL PENSIONER VERIFICATION\n\nI have seen the pensioner Savitri Bai in person and confirm that the pensioner is living on the date below.\n\nThis verification is valid for one year and is required for payment of pension.\n\n<b>PPO number:</b> SAMPLE-19569\n\n<b>Verified by:</b> Rekha Singh\n\n<b>Verified on:</b> 14/12/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t35": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 5.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "GENERAL SERVICE FORM\n\nI have seen the pensioner Raghu Prasad in person and confirm that the pensioner is living on the date below.\n\nThis verification is valid for one year and is required for payment of pension.\n\n<b>PPO number:</b> SAMPLE-34734\n\n<b>Verified by:</b> Deepak Jain\n\n<b>Verified on:</b> 21/11/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t36": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 5.7
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Verified by:\"]}",
+   "seconds": 4.9
+  },
+  "copy": {
+   "text": "ANNUAL PENSIONER VERIFICATION\n\nI have seen the pensioner Mohan Lal in person and confirm that the pensioner is living on the date below.\n\nThis verification is valid for one year and is required for payment of pension.\n\n<b>PPO number:</b> SAMPLE-21551\n\n<b>Verified by:</b> _____\n\n<b>Verified on:</b> 02/12/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t37": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 5.9
+  },
+  "copy": {
+   "text": "<b>CHEQUE BOOK REQUISITION SLIP</b>\n\nThe account holder Raghu Prasad asks the bank to supply a fresh cheque book.\n\nThe old cheque book is finished. The new one may be handed over at the counter.\n\n<b>Savings account:</b> SAMPLE-38936\n\n<b>Leaves required:</b> 50\n\n<b>Requested on:</b> 26/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 13.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 5.0
+  }
+ },
+ "t38": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 6.4
+  },
+  "copy": {
+   "text": "<b>CHEQUE BOOK REQUISITION SLIP</b>\n\nThe account holder Kamla Devi asks the bank to supply a fresh cheque book.\n\nThe old cheque book is finished. The new one may be handed over at the counter.\n\n<b>Savings account:</b> SAMPLE-86286\n\n<b>Leaves required:</b> 50\n\n<b>Requested on:</b> 11/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 12.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 4.4
+  }
+ },
+ "t39": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 5.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "GENERAL SERVICE FORM\n\nThe account holder Raghu Prasad asks the bank to supply a fresh cheque book.\n\nThe old cheque book is finished. The new one may be handed over at the counter.\n\n<b>Savings account:</b> SAMPLE-73300\n\n<b>Leaves required:</b> 50\n\n<b>Requested on:</b> 06/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 12.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ },
+ "t40": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 5.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 4.6
+  },
+  "copy": {
+   "text": "<b>CHEQUE BOOK REQUISITION SLIP</b>\n\nThe account holder Raghu Prasad asks the bank to supply a fresh cheque book.\n\nThe old cheque book is finished. The new one may be handed over at the counter.\n\n<b>Savings account:</b> SAMPLE-13433\n\n<b>Leaves required:</b> 50\n\n<b>Requested on:</b> 04/12/2026\n\n<img alt=\"Empty rectangular box for signature or thumb impression.\"/>A large, empty rectangular box with a thin black border, intended for a signature or thumb impression.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 14.5
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 4.4
+  }
+ }
+}
