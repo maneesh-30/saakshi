@@ -5,10 +5,11 @@ from queue import Empty, Queue
 from papers import DEV, TEST, make  # local
 from hard import make_hard  # local
 from reader import ASK, EXTRA_ASK, LIMIT, MONEY_ASK, careful_ask, plain_ask  # local
+from each import ask_each  # local
 from rules import SIMPLE, check, first_json, needs_money, story  # local
 
 def draw(case): return make(case) if case[0][0] in "dt" else make_hard(case)
-SAVED = dict(d="dev", t="test", h="hard_dev", k="hard_test", p="print", n="fresh")
+SAVED = dict(d="dev", t="test", h="hard_dev", k="hard_test", p="print", n="fresh", q="fresh_2")
 @functools.lru_cache
 def saved(name):
     f = pathlib.Path(__file__).parent / "samples" / f"{name}_answers.json"; return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
@@ -16,7 +17,7 @@ def truth_of(case):
     """The right answers saved when the paper was drawn, so scoring need not draw it again. tests/test_truth.py checks they are the same."""
     return saved(SAVED[case[0][0]]).get(case[0]) or draw(case)[1]
 
-def read_all(cases, readers, file, photos=None):
+def read_all(cases, readers, file, photos=None, each=False):
     """readers: one ask(image, prompt, limit) per GPU. photos: real photos by paper id, used in place of the drawn page. Rerun to retry anything that failed."""
     file = pathlib.Path(file); reads = json.loads(file.read_text(encoding="utf-8")) if file.exists() else {}
     made = {c[0]: draw(c) for c in cases}; todo = Queue(); failed = {}; start = time.time()
@@ -28,7 +29,7 @@ def read_all(cases, readers, file, photos=None):
             try: n, q = todo.get_nowait()
             except Empty: return
             t = time.time()
-            try: reads[n][q] = dict(text=ask(made[n][0], plain_ask(told(n)) if q == "plain" else careful_ask(told(n)) if q == "careful" else prompts[q], LIMIT[q]), seconds=round(time.time() - t, 1))
+            try: reads[n][q] = dict(text=ask_each(ask, reads[n]["copy"]["text"]) if q == "sentences" else ask(made[n][0], plain_ask(told(n)) if q == "plain" else careful_ask(told(n)) if q == "careful" else prompts[q], LIMIT[q]), seconds=round(time.time() - t, 1))
             except Exception as e: failed[f"{n} {q}"] = repr(e)[:200]; continue
             print(n, q, reads[n][q]["seconds"], "s", flush=True)
     def run(wanted):
@@ -37,17 +38,19 @@ def read_all(cases, readers, file, photos=None):
         print(todo.qsize(), "questions to ask", flush=True)
         with ThreadPoolExecutor(len(readers)) as ex: list(ex.map(work, readers))
     run([(n, q) for n in made for q in (*ASK, "plain")] + ([(n, "careful") for n in made] + [(n, "extra") for n, (_, t) in made.items() if t["told"]["kind"] in SIMPLE] if hard else []))
+    if each: run([(n, "sentences") for n, (_, t) in made.items() if t["told"]["kind"] in SIMPLE])
     run([(n, "money") for n in made if needs_money(reads[n].get("facts", {}).get("text", ""))])
     file.write_text(json.dumps(reads, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"finished in {(time.time() - start) / 60:.1f} minutes")
     if failed: print("FAILED, run again to retry:", failed)
     return reads
 
+check_now = check   # the older rules kept for comparison do not know the question about each sentence
 def score(cases, reads, check=check):
     rows = []
     for c in cases:
         truth = truth_of(c); r = reads.get(c[0], {}); g = lambda q: r.get(q, {}).get("text", "")
-        rows.append(dict(id=c[0], truth=truth, got=check(truth["told"], g("copy"), g("facts"), g("empty"), g("money"), g("extra"), g("careful")), facts=g("facts"), empty=g("empty"), plain=first_json(g("plain")).get("matches"), careful=first_json(g("careful")).get("matches"), extra=g("extra"), seconds=sum(x["seconds"] for q, x in r.items() if q not in ("plain", "careful"))))
+        rows.append(dict(id=c[0], truth=truth, got=check(truth["told"], g("copy"), g("facts"), g("empty"), g("money"), g("extra"), g("careful"), *([g("sentences")] if g("sentences") and check is check_now else [])), facts=g("facts"), empty=g("empty"), plain=first_json(g("plain")).get("matches"), careful=first_json(g("careful")).get("matches"), extra=g("extra"), seconds=sum(x["seconds"] for q, x in r.items() if q not in ("plain", "careful"))))
     lies = [r for r in rows if r["truth"]["expect"] == "MISMATCH"]; true = [r for r in rows if r["truth"]["expect"] != "MISMATCH"]
     n = lambda a, v: sum(r["got"]["verdict"] == v for r in a); norm = lambda s: s.lower().strip(" :")
     planted = [(r, e) for r in rows for e in r["truth"]["empty"]]; found = sum(norm(e) in map(norm, r["got"]["empty"]) for r, e in planted)

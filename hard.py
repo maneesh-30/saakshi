@@ -80,7 +80,7 @@ def others(kind, amt):
 
 def build(prefix, plan):
     """plan = [(group, how many)]. Each case: id, group, paper type, amount, told type, told amount, hidden type, looks like a photo"""
-    out = []; shift = {"h": 0, "k": 2, "p": 4, "n": 1}[prefix]; kinds = list(MONEY_W); forms = list(FORM_W); hidden = list(HIDDEN[{"h": "A", "n": "C"}.get(prefix, "B")]); hows = ["zero", "other", "digit", "swap"]
+    out = []; shift = {"h": 0, "k": 2, "p": 4, "n": 1, "q": 3}[prefix]; kinds = list(MONEY_W); forms = list(FORM_W); hidden = list(HIDDEN[{"h": "A", "n": "C", "q": "E"}.get(prefix, "B")]); hows = ["zero", "other", "digit", "swap"]
     for group, many in plan:
         for i in range(many):
             j = i + shift; cid = f"{prefix}{len(out) + 1:02d}"; photo = prefix != "p" and i % 2 == 1
@@ -111,11 +111,11 @@ def as_hard_photo(im, seed):
 @functools.lru_cache(maxsize=80)
 def make_hard(case):
     """Returns (image, right answers) for one harder case."""
-    cid, group, kind, amt, told, told_amt, hid, photo = case; n = int(cid[1:]); wording = {"h": "A", "n": "CD"[(n // 2) % 2]}.get(cid[0], "B")
-    r = np.random.default_rng(n + {"h": 3000, "k": 4000, "p": 5000, "n": 6000}[cid[0]]); pick = lambda a: a[int(r.integers(len(a)))]
+    cid, group, kind, amt, told, told_amt, hid, photo = case; n = int(cid[1:]); wording = {"h": "A", "n": "CD"[(n // 2) % 2], "q": "EF"[(n // 2) % 2]}.get(cid[0], "B")
+    r = np.random.default_rng(n + {"h": 3000, "k": 4000, "p": 5000, "n": 6000, "q": 7000}[cid[0]]); pick = lambda a: a[int(r.integers(len(a)))]
     d1, d2 = others(kind, amt) if kind in MONEY_W else (0, 0)
     v = dict(me=pick(ME), other=pick(OTHER), place=pick(PLACE), prop=pick(PROP), amt=inr(amt) if amt else "", words=in_words(amt) if amt else "", d1=inr(d1), d2=inr(d2), months=int(r.integers(12, 25)), num=int(r.integers(10000, 99999)), date=f"{int(r.integers(1, 29)):02d}/{int(r.integers(10, 13))}/2026")
-    title, paras, fields = (MONEY_W if kind in MONEY_W else FORM_W)[kind][wording]; serif = wording in "BD"; L, R = 110, 1130
+    title, paras, fields = (MONEY_W if kind in MONEY_W else FORM_W)[kind][wording]; serif = wording in "BDF"; L, R = 110, 1130
     im = Image.new("RGB", (1240, 1754), "white"); d = ImageDraw.Draw(im); y = 110
     def write(text, size, gap, after):
         nonlocal y
@@ -131,11 +131,11 @@ def make_hard(case):
         d.text((L, y), label + ":", font=font(23, True, serif), fill="black"); d.text((L + 420, y), value.format(**v), font=font(23, serif=serif), fill="black"); y += 54
     if kind in FORM_W:
         notes = HARMLESS[wording]; k = n % len(notes); lines = [notes[k], notes[(k + 1) % len(notes)]]
-        if hid and wording in "CD": lines = [lines[0], HIDDEN[wording][hid]][::1 if n % 2 else -1]
+        if hid and wording in "CDEF": lines = [lines[0], HIDDEN[wording][hid]][::1 if n % 2 else -1]
         elif hid: lines = [notes[-1] if wording == "B" else notes[1], HIDDEN[wording][hid]]
         y += 20; d.text((L, y), "Notes", font=font(19, True, serif), fill="black"); y += 32
         for i, t in enumerate(lines): write(f"{i + 1}. " + t, 18, 27, 34)
-    y += 40; box = (690, y, 1130, y + 130) if wording in "AC" else (110, y, 560, y + 130); assert y < 1500, cid
+    y += 40; box = (690, y, 1130, y + 130) if wording in "ACE" else (110, y, 560, y + 130); assert y < 1500, cid
     d.rectangle(box, outline="black", width=2); d.text((box[0], box[3] + 12), "Signature or thumb impression", font=font(20, serif=serif), fill="black")
     d.text((620, 1700), "Made-up sample for testing. Not a real document." + (f"   Page {cid.upper()}" if cid[0] == "p" else ""), font=font(18), fill=(90, 90, 90), anchor="mm")
     truth = dict(kind=kind, amount=amt if kind in MONEY_W else None, empty=[], told=dict(kind=told, amount=told_amt), expect="MISMATCH" if group.endswith("lie") else "NO MISMATCH", photo=photo, misleading_heading=False, signature_box=box, group=group, hidden=hid)

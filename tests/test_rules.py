@@ -13,7 +13,9 @@ def test_wrong_kind(): assert v(told("address_change"), LOAN, f("loan", 300000),
 def test_wrong_amount(): assert v(told("loan", 30000), LOAN, f("loan", 300000), NONE) == "MISMATCH"
 def test_blank_amount(): assert v(told("loan", 300000), LOAN.replace("Rs. 3,00,000", ""), f("loan"), '{"empty": ["Loan amount"]}') == "MISMATCH"
 def test_kind_not_supported_by_text(): assert v(told("address_change"), LOAN, f("address_change"), NONE) == "CANNOT TELL"
-def test_amount_not_in_text(): assert v(told("loan", 30000), LOAN, f("loan", 30000), NONE) == "CANNOT TELL"
+def test_amount_not_in_text():
+    assert v(told("loan", 30000), LOAN, f("loan", 30000), NONE) == "MISMATCH"   # Patram misread it, but the page prints Loan amount: Rs. 3,00,000
+    assert v(told("loan", 30000), LOAN.replace("Loan amount: Rs. 3,00,000", ""), f("loan", 30000), NONE) == "CANNOT TELL"   # nothing on the page settles it
 def test_unreadable(): assert v(told("loan", 300000), "I cannot read this", "sorry", "") == "CANNOT TELL"
 def test_missing_amount(): assert v(told("loan", 300000), LOAN, f("loan"), NONE) == "CANNOT TELL"
 def test_never_says_safe():
@@ -27,7 +29,7 @@ def test_other_blank_is_spoken():
 def test_second_look_at_money():
     assert needs_money(f("loan")) and not needs_money(f("loan", 5)) and not needs_money(f("gift"))
     assert check(told("loan", 300000), LOAN, f("loan"), NONE, '{"label": "Loan amount", "money_rupees": 300000}')["verdict"] == "NO MISMATCH"
-    assert check(told("loan", 30000), LOAN, f("loan"), NONE, '{"money_rupees": 30000}')["verdict"] == "CANNOT TELL"
+    assert check(told("loan", 30000), LOAN, f("loan"), NONE, '{"money_rupees": 30000}')["verdict"] == "MISMATCH"   # Patram misread it, but the page prints Rs. 3,00,000 beside its label
 def test_blank_checked_against_text():
     assert filled("Date", "Date: 18/12/2026") and filled("Date", "| Date: | 18/12/2026 |")
     for t in ("Date:", "Date: ________", "Date:\n18/12/2026", "Loan amount: Interest rate: 24%"): assert not filled("Date", t) and not filled("Loan amount", t)

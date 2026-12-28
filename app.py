@@ -3,12 +3,13 @@
 New photos wait at the Desk until the computer running Patram (live.py) collects them and sends back its answers.
 Sample papers use answers saved from a real Patram run (results/practice_answers.json).
 """
-import base64, datetime, html, json, os, pathlib, queue, re, secrets, threading, time
+import base64, datetime, html, io, json, os, pathlib, queue, re, secrets, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from answers import NO_ADVICE, NOT_FOUND, checked, wants_advice
+from each import EACH, EACH_LIMIT, SURE, lines, slip, yes
 from reader import LIMIT, careful_ask
 from other import judge_other, opinion, opinion_ask, said
-from rules import MONEY, TYPES, check, inr_words, needs_money, story
+from rules import MONEY, SIMPLE, TYPES, check, inr_words, needs_money, story
 from told import understand
 HERE = pathlib.Path(__file__).parent; PORT = int(os.environ.get("PORT", 8000)); MAX = 12_000_000
 READS = pathlib.Path(os.environ.get("READS", HERE / "results" / "practice_answers.json"))
@@ -44,7 +45,7 @@ class Desk:
     def add(self, **job):
         with self.lock:
             for i in [i for i, j in self.jobs.items() if time.time() - j["made"] > 600]: del self.jobs[i]
-            if self.todo.qsize() >= 6: raise OSError("busy")
+            if sum(not j["taken"] and not j["out"] and j["kind"] not in ("part", "each") for j in self.jobs.values()) >= 6: raise OSError("busy")
             i = secrets.token_urlsafe(12); self.jobs[i] = dict(job, made=time.time(), taken=0, out=None); self.put(i); return i
     def take(self, wait=20):
         self.seen = time.time(); end = self.seen + wait
@@ -52,7 +53,7 @@ class Desk:
             try: i = self.todo.get(timeout=max(0.05, end - time.time()))[2]
             except queue.Empty: break
             j = self.jobs.get(i)
-            if j and time.time() - j["made"] < 150: j["taken"] = time.time(); return dict(id=i, kind="raw" if j["kind"] == "careful" else j["kind"], image=j["image"], told=j.get("told"), question=j.get("question"), prompt=j.get("prompt"), limit=j.get("limit"))
+            if j and time.time() - j["made"] < 150: j["taken"] = time.time(); return dict(id=i, kind="raw" if j["kind"] in ("careful", "part") else j["kind"], image=j["image"], told=j.get("told"), question=j.get("question"), prompt=j.get("prompt"), limit=j.get("limit"))
         self.seen = time.time(); return {}
     def done(self, i, out):
         self.seen = time.time(); j = self.jobs.get(i)
@@ -61,6 +62,24 @@ class Desk:
             j.update(kind="about", question=opinion_ask(j["told"]["words"]), answers=out["answers"], taken=0, first=out.get("seconds") or 0); return self.put(i)
         if j["kind"] == "read" and isinstance(out.get("answers"), dict):   # a second witness: one careful, direct question
             j.update(kind="careful", prompt=careful_ask(story(j["told"])), limit=LIMIT["careful"], answers=out["answers"], taken=0, first=out.get("seconds") or 0); return self.put(i)
+        if j["kind"] == "careful" and j["told"]["kind"] in SIMPLE:   # a simple form: also ask about each sentence on its own
+            found = lines(j["answers"].get("copy", "")); j["answers"]["careful"] = str(out.get("answer", "")); j["first"] += out.get("seconds") or 0
+            if found:
+                j.update(kind="each", image=None, rows=[dict(sentence=s) for s in found], left=len(found) * len(EACH), began=time.time())
+                for n, s in enumerate(found):
+                    b = io.BytesIO(); slip(s).save(b, "PNG"); picture = base64.b64encode(b.getvalue()).decode()
+                    for q, ask in EACH.items():
+                        k = secrets.token_urlsafe(12); self.jobs[k] = dict(kind="part", parent=i, row=n, q=q, image=picture, prompt=ask, limit=EACH_LIMIT, made=time.time(), taken=0, out=None); self.put(k)
+                return
+        if j["kind"] == "part":
+            if j["q"] in SURE and j["prompt"] != SURE[j["q"]] and yes(out.get("answer")): j.update(prompt=SURE[j["q"]], taken=0, made=time.time()); return self.put(i)
+            self.jobs.pop(i, None); p = self.jobs.get(j["parent"])
+            if p:
+                with self.lock:
+                    if "answer" in out: p["rows"][j["row"]][j["q"]] = yes(out["answer"])
+                    p["left"] -= 1; last = p["left"] == 0
+                if last: p["out"] = dict(sentences=[r for r in p["rows"] if len(r) > 1], whole=all(len(r) == 1 + len(EACH) for r in p["rows"]), seconds=round(time.time() - p["began"], 1))
+            return
         j["image"] = None; j["out"] = out
     def result(self, i):
         j = self.jobs.get(i)
@@ -69,6 +88,9 @@ class Desk:
         o = j["out"]
         if j["kind"] == "read" and isinstance(o.get("answers"), dict): return 200, dict(whole(judge(j["told"], o["answers"])), source="live", seconds=o.get("seconds"))
         if j["kind"] == "careful": return 200, dict(whole(judge(j["told"], dict(j["answers"], careful=str(o.get("answer", ""))))), source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
+        if j["kind"] == "each":
+            rows = o["sentences"] if o["whole"] else [r for r in o["sentences"] if any(r.get(q) for q in EACH)]   # if an answer is missing, only a warning counts
+            return 200, dict(whole(judge(j["told"], dict(j["answers"], each=json.dumps(rows)))), source="live", seconds=round(j["first"] + o["seconds"], 1))
         if j["kind"] == "about":
             text = plain(j["answers"].get("copy", "")); honest, about = opinion(o.get("answer")); s = checked(about, text)
             return 200, dict(whole(judge_other(j["told"], j["answers"], text, honest, "" if s == NOT_FOUND else s), text), text=text, source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
@@ -86,7 +108,7 @@ def whole(r, text=None):
     why = f"What I can see matches what you were told, but {more}"; return dict(r, verdict="CANNOT TELL", why=why, say=f"I am not sure. {why} Take the photo again with the whole page in it.")
 
 def judge(told, a):
-    r = check(told, a.get("copy", ""), a.get("facts", ""), a.get("empty", ""), a.get("money", ""), a.get("extra", ""), a.get("careful", ""))
+    r = check(told, a.get("copy", ""), a.get("facts", ""), a.get("empty", ""), a.get("money", ""), a.get("extra", ""), a.get("careful", ""), a.get("each", ""))
     if r["verdict"] == "NO MISMATCH" and r["kind"] in MONEY and not told.get("amount"):
         r["verdict"] = "MISMATCH"; r["why"] = f"You were not told an amount. The paper says {inr_words(r['amount'])}."; r["say"] = "Stop. " + r["why"]
     kind = r.get("hidden") or r["kind"]; paper = story(dict(kind=kind, amount=r["amount"] if kind in MONEY else None)) if kind in TYPES else None
