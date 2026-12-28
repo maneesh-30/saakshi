@@ -63,7 +63,7 @@ def one_form(copy, answer):
     assert len(d.jobs) == 1; return asked, d.result(i)
 def test_each_sentence_is_asked_about():
     n, (s, r) = one_form(FORM, lambda n, p: dict(answer="NO")); assert n == 3 * len(lines(FORM)) and s == 200 and r["verdict"] == "CANNOT TELL" and "14,000" in r["why"], r   # a simple form should not mention money
-    n, (s, r) = one_form(FORM, lambda n, p: dict(answer="YES" if n == 1 else "NO")); assert r["verdict"] == "MISMATCH" and r["say"].startswith("Stop."), r
+    n, (s, r) = one_form(FORM, lambda n, p: dict(answer="YES" if n == 1 else "NO")); assert r["verdict"] == "MISMATCH" and r["say"].startswith("Stop.") and r["paper"] == "It has a sentence that could make you pay money." != r["told"], r
     n, (s, r) = one_form(FORM.replace("Rs. 14,000", "paid"), lambda n, p: dict(answer="NO")); assert r["verdict"] == "NO MISMATCH", r
     n, (s, r) = one_form(FORM, lambda n, p: dict(failed="x")); assert s == 200 and r["verdict"] != "MISMATCH", r
 def test_a_gift_is_asked_about_twice():

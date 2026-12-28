@@ -112,6 +112,7 @@ def judge(told, a):
     if r["verdict"] == "NO MISMATCH" and r["kind"] in MONEY and not told.get("amount"):
         r["verdict"] = "MISMATCH"; r["why"] = f"You were not told an amount. The paper says {inr_words(r['amount'])}."; r["say"] = "Stop. " + r["why"]
     kind = r.get("hidden") or r["kind"]; paper = story(dict(kind=kind, amount=r["amount"] if kind in MONEY else None)) if kind in TYPES else None
+    if r["verdict"] == "MISMATCH" and paper == story(told) and '" That ' in r["why"]: paper = f"It has a sentence that {r['why'].rsplit(chr(34) + ' That ', 1)[1]}"   # the right kind of paper, with something added
     return dict(r, told=story(told), paper=paper, text=plain(a.get("copy", "")))
 
 def plain(copied):
