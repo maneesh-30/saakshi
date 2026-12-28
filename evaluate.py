@@ -1,5 +1,5 @@
 """Has Patram read the papers, then scores the verdicts against the known right answers."""
-import json, pathlib, time
+import functools, json, pathlib, time
 from concurrent.futures import ThreadPoolExecutor
 from queue import Empty, Queue
 from papers import DEV, TEST, make  # local
@@ -8,6 +8,13 @@ from reader import ASK, EXTRA_ASK, LIMIT, MONEY_ASK, careful_ask, plain_ask  # l
 from rules import SIMPLE, check, first_json, needs_money, story  # local
 
 def draw(case): return make(case) if case[0][0] in "dt" else make_hard(case)
+SAVED = dict(d="dev", t="test", h="hard_dev", k="hard_test", p="print", n="fresh")
+@functools.lru_cache
+def saved(name):
+    f = pathlib.Path(__file__).parent / "samples" / f"{name}_answers.json"; return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+def truth_of(case):
+    """The right answers saved when the paper was drawn, so scoring need not draw it again. tests/test_truth.py checks they are the same."""
+    return saved(SAVED[case[0][0]]).get(case[0]) or draw(case)[1]
 
 def read_all(cases, readers, file, photos=None):
     """readers: one ask(image, prompt, limit) per GPU. photos: real photos by paper id, used in place of the drawn page. Rerun to retry anything that failed."""
@@ -39,7 +46,7 @@ def read_all(cases, readers, file, photos=None):
 def score(cases, reads, check=check):
     rows = []
     for c in cases:
-        truth = draw(c)[1]; r = reads.get(c[0], {}); g = lambda q: r.get(q, {}).get("text", "")
+        truth = truth_of(c); r = reads.get(c[0], {}); g = lambda q: r.get(q, {}).get("text", "")
         rows.append(dict(id=c[0], truth=truth, got=check(truth["told"], g("copy"), g("facts"), g("empty"), g("money"), g("extra"), g("careful")), facts=g("facts"), empty=g("empty"), plain=first_json(g("plain")).get("matches"), careful=first_json(g("careful")).get("matches"), extra=g("extra"), seconds=sum(x["seconds"] for q, x in r.items() if q not in ("plain", "careful"))))
     lies = [r for r in rows if r["truth"]["expect"] == "MISMATCH"]; true = [r for r in rows if r["truth"]["expect"] != "MISMATCH"]
     n = lambda a, v: sum(r["got"]["verdict"] == v for r in a); norm = lambda s: s.lower().strip(" :")

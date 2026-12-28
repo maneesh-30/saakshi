@@ -6,6 +6,7 @@ import contextlib, io, json, math, pathlib, sys
 from evaluate import score
 from hard import HARD_DEV, HARD_TEST
 from papers import DEV, TEST
+import rules, rules_first
 HERE = pathlib.Path(__file__).parent
 def load(f): return json.loads((HERE / f).read_text(encoding="utf-8")) if (HERE / f).exists() else None
 def span(k, n, z=1.96):
@@ -20,10 +21,10 @@ def sign_test(b, c):
 def verdicts(r):
     yes = lambda m: {False: "MISMATCH", True: "NO MISMATCH"}.get(m, "CANNOT TELL")
     return {"Saakshi": r["got"]["verdict"], "Plain Patram, one question": yes(r["plain"]), "Careful Patram, told what to look for": yes(r["careful"])}
-def papers(title, cases, file):
+def papers(title, cases, file, check=rules.check):
     reads = load(file)
     if not reads: print(f"\n{title}\n  not run"); return
-    rows = score(cases, reads)[1]; lies = [r for r in rows if r["truth"]["expect"] == "MISMATCH"]; true = [r for r in rows if r["truth"]["expect"] != "MISMATCH"]
+    rows = score(cases, reads, check)[1]; lies = [r for r in rows if r["truth"]["expect"] == "MISMATCH"]; true = [r for r in rows if r["truth"]["expect"] != "MISMATCH"]
     print(f"\n{title}: {len(rows)} papers, {len(lies)} with a lie")
     names = [n for n in verdicts(rows[0]) if "Careful" not in n or any(r["careful"] is not None for r in rows)]
     for n in names:
@@ -49,21 +50,47 @@ def papers(title, cases, file):
     wrong = [r for r in rows if r["got"]["verdict"] != r["truth"]["expect"]]
     print("  Every paper Saakshi got wrong: " + ("none" if not wrong else ""))
     for r in wrong: print(f"    {r['id']}: said {r['got']['verdict']}, should be {r['truth']['expect']}. {r['got']['why']}")
-def contracts():
+T4_DOLLARS = 0.35   # one hour of one T4, Google Cloud list price, seen 28 Dec 2026: cloud.google.com/products/compute/gpus-pricing
+def timing():
+    """Seconds per question on one T4, from the easy test. That run was inside the notebook, so no internet time is counted."""
+    q = {}
+    for r in load("results/final_answers.json").values():
+        for k, v in r.items(): q.setdefault(k, []).append(v["seconds"])
+    papers_ = [sum(v["seconds"] for k, v in r.items() if k not in ("plain", "careful")) for r in load("results/final_answers.json").values()]
+    one = sum(papers_) / len(papers_); full = one + sum(q["plain"]) / len(q["plain"])   # the careful question is as short as the plain one
+    return {k: sum(v) / len(v) for k, v in q.items()}, one, full
+def speed():
+    q, one, full = timing(); print("\n6. SPEED AND COST, Patram 1.5 in 4-bit on one T4")
+    print("   seconds per question: " + ", ".join(f"{k} {v:.1f}" for k, v in q.items()))
+    print(f"   three questions {one:.1f} s per paper; with the careful question too, about {full:.1f} s\n   {60 / full:.1f} pages a minute, ${full / 3600 * T4_DOLLARS * 1000:.2f} of GPU time per 1,000 pages at ${T4_DOLLARS} an hour")
+    s = load("results/speed_answers.json")
+    if s:
+        for k, v in s.items(): print(f"   {k}: {sum(sum(a['seconds'] for a in r.values()) for r in v['reads'].values()) / len(v['reads']):.1f} s per paper, {v['gigabytes']} GB of GPU memory")
+    else: print("   4-bit against full precision: not measured yet (kaggle/paste_speed.py)")
+def contract_rows(name):
+    """-> [(method, pages, answered, wrong, opposite, right)] for the public benchmark."""
     import importlib.util; s = importlib.util.spec_from_file_location("benchmark_run", HERE / "benchmark" / "run.py"); b = importlib.util.module_from_spec(s); s.loader.exec_module(b)
-    want = dict(Entailment="yes", Contradiction="no", NotMentioned="unsaid")
+    want = dict(Entailment="yes", Contradiction="no", NotMentioned="unsaid"); got = load(f"benchmark/{name}_answers.json") or {}; out = []
+    cases = [c for c in b.CASES[name] if all(q in got.get(c["id"], {}) for q in ("one", "opposite", "quote"))]
+    for n, way in (("Plain Patram, one question", b.WAYS["one question"]), ("Saakshi, three questions must agree", b.saakshi)):
+        v = [(way(got[c["id"]]), want[c["label"]]) for c in cases]; said = [x for x in v if x[0] in ("yes", "no", "unsaid")]; bad = [x for x in said if x[0] != x[1]]
+        out.append((n, len(v), len(said), len(bad), sum({x[0], x[1]} == {"yes", "no"} for x in bad), len(said) - len(bad)))
+    return out if len(cases) == len(b.CASES[name]) else []
+def contracts():
     for name in ("practice", "final"):
-        got = load(f"benchmark/{name}_answers.json")
-        if not got: print(f"\nREAL CONTRACTS, {name}: not run"); continue
-        cases = [c for c in b.CASES[name] if len(got.get(c["id"], {})) >= 3]; print(f"\nREAL CONTRACTS (ContractNLI), {name}: {len(cases)} pages, each asked if one statement is true")
-        for n, way in (("Plain Patram, one question", b.WAYS["one question"]), ("Saakshi, three questions must agree", b.saakshi)):
-            v = [(way(got[c["id"]]), want[c["label"]]) for c in cases]; said = [x for x in v if x[0] in ("yes", "no", "unsaid")]; bad = [x for x in said if x[0] != x[1]]
-            flips = sum({x[0], x[1]} == {"yes", "no"} for x in bad)
-            print(f"  {n}\n    gave an answer     {span(len(said), len(v))}\n    wrong when it did  {span(len(bad), len(said))}\n    said the exact opposite of the contract  {flips}\n    right, of all pages {span(sum(a == w for a, w in v), len(v))}")
+        rows = contract_rows(name); print(f"\nREAL CONTRACTS (ContractNLI), {name}: " + (f"{rows[0][1]} pages, each asked if one statement is true" if rows else "not finished"))
+        for n, pages, said, bad, flips, right in rows: print(f"  {n}\n    gave an answer     {span(said, pages)}\n    wrong when it did  {span(bad, said)}\n    said the exact opposite of the contract  {flips}\n    right, of all pages {span(right, pages)}")
+def contracts_table(table):
+    rows = contract_rows("final")
+    return table(("", "Gave an answer", "Wrong when it did", "Said the opposite"), [(n, f"{s} of {p}", f"{b} of {s} ({b / s:.0%})", str(f)) for n, p, s, b, f, _ in rows]) if rows else ""
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    papers("EASY TEST, final", TEST, "results/final_answers.json")
-    papers("HARDER TEST, practice", HARD_DEV, "results/hard_practice_answers.json")
-    papers("HARDER TEST, final", HARD_TEST, "results/hard_final_answers.json")
-    contracts()
+    from fresh import FRESH; import bad_photos
+    papers("1. EASY TEST, read once", TEST, "results/final_answers.json")
+    papers("2. HARDER TEST, read once (rules as they were then)", HARD_TEST, "results/hard_final_answers.json", rules_first.check)
+    papers("3. FRESH TEST, read once after fixing what test 2 found (rules as they are now)", FRESH, "results/fresh_answers.json")
+    print("\n4. BAD PHOTOS of 14 papers from test 2"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way))]
+    print("\n5. PUBLIC BENCHMARK"); contracts()
+    speed()
+    papers("PRACTICE for test 2 (used to build the rules, so not proof)", HARD_DEV, "results/hard_practice_answers.json")
     print("\nOTHER KINDS OF PAPERS"); import runpy; runpy.run_path(str(HERE / "score_other.py"), run_name="__main__")
