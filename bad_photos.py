@@ -23,12 +23,13 @@ def file(way): return OUT / f"bad_{way.replace(' ', '_')}_answers.json"
 def rows(way):
     import json
     return score(CASES, json.loads(file(way).read_text(encoding="utf-8")), first_check)[1] if file(way).exists() else []
+def line(way):
+    r = rows(way); lies = [x for x in r if x["truth"]["expect"] == "MISMATCH"]; true = [x for x in r if x["truth"]["expect"] != "MISMATCH"]; n = lambda a, v: sum(x["got"]["verdict"] == v for x in a)
+    return r and f"{way:15} lies: caught {n(lies, 'MISMATCH')} of {len(lies)}, not sure {n(lies, 'CANNOT TELL')}, missed {n(lies, 'NO MISMATCH')} | true papers: passed {n(true, 'NO MISMATCH')} of {len(true)}, not sure {n(true, 'CANNOT TELL')}, false alarms {n(true, 'MISMATCH')} | plain Patram missed {sum(x['plain'] is True for x in lies)}, false alarms {sum(x['plain'] is False for x in true)}"
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if "read" in sys.argv:
         import remote, time
         while not remote.ready(): time.sleep(2)
         for way, spoil in WAYS.items(): read_all(CASES, [remote.ask] * 3, file(way), {c[0]: spoil(draw(c)[0].convert("RGB")) for c in CASES})
-    for way in WAYS:
-        r = rows(way); lies = [x for x in r if x["truth"]["expect"] == "MISMATCH"]; true = [x for x in r if x["truth"]["expect"] != "MISMATCH"]; n = lambda a, v: sum(x["got"]["verdict"] == v for x in a)
-        if r: print(f"{way:15} lies: caught {n(lies, 'MISMATCH')} of {len(lies)}, not sure {n(lies, 'CANNOT TELL')}, missed {n(lies, 'NO MISMATCH')} | true papers: passed {n(true, 'NO MISMATCH')} of {len(true)}, not sure {n(true, 'CANNOT TELL')}, false alarms {n(true, 'MISMATCH')} | plain Patram missed {sum(x['plain'] is True for x in lies)}, false alarms {sum(x['plain'] is False for x in true)}")
+    for way in WAYS: print(line(way) or f"{way}: not run")
