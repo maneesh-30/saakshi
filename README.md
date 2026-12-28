@@ -2,11 +2,20 @@
 
 **Your witness before you sign.**
 
-Blind people are often asked to sign papers they cannot read, and have to trust whoever is holding the pen. Saakshi compares **what a person was told** about a paper with **what the paper really says**, and warns them when the two do not match.
+A blind person who is asked to sign a paper usually has to trust whoever is holding the pen. Saakshi compares **what a person was told** about a paper with **what the paper really says**, and warns them when the two do not match.
 
 > "Stop. You were told this is a form to change your address. The paper says it is a loan that you must pay back, for Rs. 3,00,000."
 
 Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bharat.
+
+[![The film: a phone on a table says Stop above a paper titled Waiver of Claim](docs/film.jpg)](docs/film.mp4)
+
+**For judges**
+
+- [Watch the film](docs/film.mp4), under two minutes, narrated and captioned
+- [Read the write-up](docs/saakshi-writeup.pdf), two pages
+- Open `docs/index.html` in a browser to try eight test papers. It needs no Patram and no server
+- Run `python run_all.py` to work out every result again from Patram's saved answers. It takes a few seconds and needs no GPU
 
 ## How it works
 
