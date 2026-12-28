@@ -31,6 +31,16 @@ We fixed the questions and rules before each test and read each set once. Lies a
 | Patram, told exactly what to look for | 18 of 20 | 5 of 20 | 0 |
 | Plain Patram, one question | 11 of 20 | 3 of 20 | 0 |
 
+**What each question adds**, on the same 40 harder papers
+
+|  | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| All questions | 20 of 20 | 3 of 20 | 3 |
+| Without the hidden promise question | 19 of 20 | 3 of 20 | 4 |
+| Without the whole-paper question | 17 of 20 | 3 of 20 | 3 |
+| Without either | 12 of 20 | 3 of 20 | 8 |
+| Only kind and amount, checked against the copied text | 9 of 20 | 3 of 20 | 13 |
+
 **40 easier papers**, read once
 
 |  | Lies caught | False alarms | Not sure |
@@ -52,6 +62,7 @@ Staying silent has a price. Saakshi is wrong less often when it speaks, but it s
 | Photo | Lies caught | False alarms | Not sure |
 | --- | --- | --- | --- |
 | Tilted | 5 of 7 / 6 of 7 | 4 of 7 / 0 of 7 | 4 / 2 |
+| Dim | 7 of 7 / 7 of 7 | 2 of 7 / 0 of 7 | 2 / 1 |
 
 **Speed and cost.** On one T4 GPU, Saakshi takes about 26 to 30 seconds a page. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
