@@ -6,7 +6,7 @@ Blind people are often asked to sign papers they cannot read, and have to trust 
 
 > "Stop. You were told this is a form to change your address. The paper says it is a loan that you must pay back, for Rs. 3,00,000."
 
-Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bharat. Work in progress.
+Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bharat.
 
 ## How it works
 
@@ -31,10 +31,14 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `web/` | The phone screens. `app.js` moves between them, `voice.js` speaks and listens, `camera.js` guides the camera, `find.js` finds the paper in the picture |
 | `evaluate.py` | Reads the papers and scores the results |
 | `kaggle/` | One block to run the evaluation on a free Kaggle GPU |
-| `samples/` | 16 practice and 40 final papers, the same again for the harder test, and 10 papers to print |
+| `samples/` | 16 practice and 40 final papers, the same again for the harder test, 40 fresh papers, and 10 papers to print |
 | `print_these.pdf` | The 10 papers to print and photograph with a real phone |
 | `results/` | The Kaggle reports and every raw answer Patram gave |
-| `score.py` | Recomputes the results from those answers |
+| `run_all.py` | Recomputes every result from those answers |
+| `fresh.py`, `bad_photos.py`, `benchmark/` | The fresh papers, the spoiled photos and the public contract benchmark |
+| `rules_first.py` | The rules as they were when the harder test was read |
+| `make_page.py`, `docs/` | Builds the judges' page from the saved answers |
+| `WRITEUP.md` | The two-page write-up |
 
 ## Run it
 
@@ -42,7 +46,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 pip install -r requirements.txt
 python papers.py             # draws the sample papers again
 python tests/test_rules.py   # checks the rules, no GPU needed
-python score.py              # recomputes our results from Patram's saved answers, no GPU needed
+python run_all.py            # recomputes every result from Patram's saved answers, no GPU needed
 ```
 
 To open the website, run `python app.py` and open the link it prints in Chrome on an Android phone. A phone needs a secure (https) link to use its camera and microphone, for example `cloudflared tunnel --url http://127.0.0.1:8000`.
@@ -61,24 +65,34 @@ Reading papers with Patram needs a GPU. On Kaggle, run `kaggle/load_patram.py`, 
 
 ## Results
 
-40 final papers, read once after the questions and rules were fixed (version `6b57d51f7530`, commit `5e3c7f8`). Their wording differs from the practice papers. Patram 1.5 ran in 4-bit on Kaggle T4 GPUs.
+<!--RESULTS-->
+**40 harder papers**, read once, with the rules as they were then
 
-| | Saakshi | Plain Patram, one question |
-|---|---|---|
-| Lies caught | 20 of 20 | 20 of 20 |
-| False alarms on true papers | 0 of 20 | 2 of 20 |
+|  | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| Saakshi | 20 of 20 | 3 of 20 | 3 |
+| Patram, told exactly what to look for | 18 of 20 | 5 of 20 | 0 |
+| Plain Patram, one question | 11 of 20 | 3 of 20 | 0 |
 
-Saakshi also got the kind of paper right on 40 of 40, the amount on 40 of 40, and found all 6 blank spaces with none wrongly reported. It takes about 25 seconds per paper on one T4, asking the questions one after another.
+**40 easier papers**, read once
 
-**How to read this.** Patram alone already catches these lies. Its two false alarms were both true rent agreements (t25, t26). Only 3 of the 20 lies were about the amount alone, so that harder kind of lie is barely tested yet. On this test our checks only removed two false alarms, which is too small a difference to prove much on 40 papers. The papers are also made by computer, so real photos will be harder.
+|  | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| Saakshi | 20 of 20 | 0 of 20 | 0 |
+| Plain Patram, one question | 20 of 20 | 2 of 20 | 0 |
 
-On the 16 practice papers, the first run caught 8 of 8 lies with 1 true paper marked "cannot tell". After two fixes it got all 16 right. Full reports are in `results/`.
+**Bad photos** of 14 of the harder papers. First number: the rules as they were. Second: the rules now, changed before we saw these results
 
-**Harder test: not run yet.** It adds small changes to the amount, several amounts on one page and promises hidden in small print. It also compares Saakshi with a stronger Patram prompt that is told exactly what to look for.
+| Photo | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| Tilted | 5 of 7 / 6 of 7 | 4 of 7 / 0 of 7 | 4 / 2 |
+
+**Speed and cost.** On one T4 GPU, Saakshi takes about 26 to 30 seconds a page. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
+<!--/RESULTS-->
 
 ## Limits
 
-- We wrote both the papers and the rules, so papers made by other people may be harder.
+- We wrote both the rules and most of the papers, so papers made by other people may be harder.
 - Tested only on made-up papers in English, drawn by computer. Some are made to look like phone photos.
 - Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter, get a lighter check. Patram says if the description is honest, the rules compare the words, and both must agree before Saakshi says "Stop" or "no mismatch found". On 12 made-up descriptions of 6 pages, read once after this was fixed (commit `59fcfec`): 9 right, 3 "not sure", 0 wrong. That is a very small trial, on clean pages we wrote ourselves. Run `python score_other.py` to recompute it.
 - Not yet tested with blind users.
