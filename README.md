@@ -25,7 +25,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `reader.py` | The questions we ask Patram |
 | `rules.py` | Compares the answers and decides |
 | `app.py`, `told.py` | The website's server, and how it understands what a person says they were told |
-| `web/` | The phone screens. `find.js` finds the paper in the camera picture |
+| `web/` | The phone screens. `app.js` moves between them, `voice.js` speaks and listens, `camera.js` guides the camera, `find.js` finds the paper in the picture |
 | `evaluate.py` | Reads the papers and scores the results |
 | `kaggle/` | One block to run the evaluation on a free Kaggle GPU |
 | `samples/` | 16 practice and 40 final papers, the same again for the harder test, and 10 papers to print |
@@ -42,7 +42,7 @@ python tests/test_rules.py   # checks the rules, no GPU needed
 python score.py              # recomputes our results from Patram's saved answers, no GPU needed
 ```
 
-To try the guided camera, run `python app.py` and open the link it prints. A phone needs a secure (https) link to use its camera, for example `cloudflared tunnel --url http://127.0.0.1:8000`. Test photos are kept in `photos/` on your computer and are never added to this repo.
+To open the website, run `python app.py` and open the link it prints. Say or choose what you were told, confirm it, then show the paper. Speaking works in Chrome on Android; there is also a list. The made-up samples work without a GPU, using answers Patram gave earlier. New photos need a computer running Patram (`PATRAM_URL`), which is not included yet. A phone needs a secure (https) link to use its camera, for example `cloudflared tunnel --url http://127.0.0.1:8000`. If you open the link with its key, test photos are kept in `photos/` on your computer. They are never added to this repo.
 
 ```bash
 python tests/test_app.py                                         # checks the website
