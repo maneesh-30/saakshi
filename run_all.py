@@ -67,6 +67,19 @@ def speed():
     if s:
         for k, v in s.items(): print(f"   {k}: {sum(sum(a['seconds'] for a in r.values()) for r in v['reads'].values()) / len(v['reads']):.1f} s per paper, {v['gigabytes']} GB of GPU memory")
     else: print("   4-bit against full precision: not measured yet (kaggle/paste_speed.py)")
+PARTS = (("all questions", ()), ("without the hidden promise question", ("extra",)), ("without the whole-paper question", ("careful",)), ("without either", ("extra", "careful")), ("only kind and amount, checked against the copied text", ("extra", "careful", "money", "empty")))
+def parts_rows(cases, reads, check):
+    """-> [(name, lies caught, lies, false alarms, true papers, not sure)] with some of Patram's answers taken away"""
+    out = []
+    for name, gone in PARTS:
+        rows = score(cases, {k: {q: v for q, v in r.items() if q not in gone} for k, r in reads.items()}, check)[1]; n = lambda want, v: sum(r["got"]["verdict"] == v for r in rows if (r["truth"]["expect"] == "MISMATCH") == want)
+        lies = sum(r["truth"]["expect"] == "MISMATCH" for r in rows); out.append((name, n(True, "MISMATCH"), lies, n(False, "MISMATCH"), len(rows) - lies, n(True, "CANNOT TELL") + n(False, "CANNOT TELL")))
+    return out
+def parts(title, cases, file, check):
+    reads = load(file)
+    if not reads: return
+    print("\n" + title)
+    for n, c, l, f, t, u in parts_rows(cases, reads, check): print(f"   {n:55} lies caught {c} of {l}, false alarms {f} of {t}, not sure {u}")
 def contract_rows(name):
     """-> [(method, pages, answered, wrong, opposite, right)] for the public benchmark."""
     import importlib.util; s = importlib.util.spec_from_file_location("benchmark_run", HERE / "benchmark" / "run.py"); b = importlib.util.module_from_spec(s); s.loader.exec_module(b)
@@ -89,6 +102,7 @@ if __name__ == "__main__":
     papers("1. EASY TEST, read once", TEST, "results/final_answers.json")
     papers("2. HARDER TEST, read once (rules as they were then)", HARD_TEST, "results/hard_final_answers.json", rules_first.check)
     papers("3. FRESH TEST, read once after fixing what test 2 found (rules as they are now)", FRESH, "results/fresh_answers.json")
+    parts("   WHAT EACH QUESTION ADDS, test 2", HARD_TEST, "results/hard_final_answers.json", rules_first.check); parts("   WHAT EACH QUESTION ADDS, test 3", FRESH, "results/fresh_answers.json", rules.check)
     print("\n4. BAD PHOTOS of 14 papers from test 2"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way))]
     print("   the same answers with the rules as they are now. We had seen these papers, but not these photos, when we changed the rules"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way, rules.check))]
     print("\n5. PUBLIC BENCHMARK"); contracts()
