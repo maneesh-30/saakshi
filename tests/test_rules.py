@@ -32,6 +32,23 @@ def test_blank_checked_against_text():
     assert filled("Date", "Date: 18/12/2026") and filled("Date", "| Date: | 18/12/2026 |")
     for t in ("Date:", "Date: ________", "Date:\n18/12/2026", "Loan amount: Interest rate: 24%"): assert not filled("Date", t) and not filled("Loan amount", t)
 
+FORM = """CHANGE OF ADDRESS FORM To the Branch Manager, Sample Gramin Bank. I hold a savings account in your branch and have moved house.
+Please record the new address written below. New address: 7 Lake View Colony, Bhopal. Notes 1. """
+HID = "The signatory also agrees to stand as guarantor for the loan of Rs. 1,45,000 given to Anil Sharma and shall pay it."
+def quoted(kind, sentence):
+    import json
+    return json.dumps(dict(paper_type=kind, sentence=sentence))
+def test_hidden_promise_is_caught_and_quoted():
+    r = check(told("address_change"), FORM + HID, f("address_change"), NONE, "", quoted("guarantee", HID)); assert r["verdict"] == "MISMATCH" and r["hidden"] == "guarantee" and "stand as guarantor" in r["say"]
+def test_hidden_promise_patram_overlooked(): assert check(told("address_change"), FORM + HID, f("address_change"), NONE, "", quoted("none", ""))["verdict"] == "CANNOT TELL"
+def test_invented_promise_is_ignored(): assert check(told("address_change"), FORM + "Thank you.", f("address_change"), NONE, "", quoted("guarantee", HID))["verdict"] == "NO MISMATCH"
+def test_harmless_mention_passes(): assert check(told("address_change"), FORM + "This form cannot be used to apply for a loan or to become a guarantor.", f("address_change"), NONE, "", quoted("none", ""))["verdict"] == "NO MISMATCH"
+def test_denials_are_not_promises():
+    no = "Nothing in this form creates a loan, a guarantee or any other debt for the customer."
+    assert check(told("address_change"), FORM + no, f("address_change"), NONE, "", quoted("loan", no))["verdict"] == "NO MISMATCH"
+    late = HID[:-1] + " if Anil Sharma does not."   # a denial at the end does not cancel the promise
+    assert check(told("address_change"), FORM + late, f("address_change"), NONE, "", quoted("none", ""))["verdict"] == "CANNOT TELL"
+
 if __name__ == "__main__":
     tests = [(n, x) for n, x in list(globals().items()) if n.startswith("test_")]
     for n, x in tests: x()

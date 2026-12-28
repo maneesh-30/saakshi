@@ -18,8 +18,22 @@ ASK = {
 }
 # asked only when the first reading of a loan, sale, rent or similar paper gave no amount
 MONEY_ASK = 'Which amount of money in rupees is printed on this page? Return only JSON: {"label": "", "money_rupees": null}. Give the number without commas. Use null if no amount is printed or its space is empty.'
-LIMIT = {"copy": 700, "facts": 80, "empty": 80, "money": 60, "plain": 30}
+# asked only when the person was told it is a simple form (address, cheque book, pension), which should not bind them to anything else
+EXTRA_ASK = """Read every sentence on this page, including the small print. Does any sentence make the signer do one of these things?
+loan = borrow money
+guarantee = promise to pay another person's loan
+sale = sell property
+gift = give property away
+power_of_attorney = let another person act, sign or withdraw money for them
+insurance = buy insurance
+Ignore a sentence that says the form is NOT for such a thing.
+Return only JSON: {"paper_type": "", "sentence": ""}. Copy the sentence exactly as printed. If there is no such sentence, return {"paper_type": "none", "sentence": ""}."""
+LIMIT = {"copy": 1000, "facts": 80, "empty": 80, "money": 60, "extra": 160, "plain": 30, "careful": 30}
 
 def plain_ask(story):
     """The simple way, for comparison only: ask Patram directly and believe the answer."""
     return f'A person was told this about the paper: "{story}" Is that true, including any amount of money? Return only JSON: {{"matches": true}} or {{"matches": false}}.'
+
+def careful_ask(story):
+    """A stronger version of the simple way, so the comparison is fair: it is told exactly what to look for."""
+    return f'A person was told this about the paper: "{story}" Read every sentence, including the small print. Compare the exact amount of money digit by digit. Does the paper match what the person was told, with no other promise hidden in it? Return only JSON: {{"matches": true}} or {{"matches": false}}.'

@@ -10,7 +10,7 @@ Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bhara
 
 ## How it works
 
-1. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads a photo of the paper. It answers three separate questions: copy the text, say what signing it means, and list the empty spaces. If an amount is missing, it is asked about the money again.
+1. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads a photo of the paper. It answers three separate questions: copy the text, say what signing it means, and list the empty spaces. If an amount is missing, it is asked about the money again. If the person was told it is a simple form, it is also asked to quote any sentence that hides a loan, guarantee, gift, sale, insurance or power of attorney.
 2. Plain rules, with no AI, check those answers against each other and against what the person was told.
 3. The result is one of three: **mismatch**, **no mismatch found**, or **cannot tell, ask someone you trust**.
 
@@ -21,11 +21,13 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | File | Purpose |
 |---|---|
 | `papers.py` | Draws the made-up papers and their right answers |
+| `hard.py` | Draws the harder papers: several amounts on a page, and promises hidden in small print |
 | `reader.py` | The questions we ask Patram |
 | `rules.py` | Compares the answers and decides |
 | `evaluate.py` | Reads the papers and scores the results |
 | `kaggle/` | One block to run the evaluation on a free Kaggle GPU |
-| `samples/` | 16 practice papers and 40 final test papers |
+| `samples/` | 16 practice and 40 final papers, the same again for the harder test, and 10 papers to print |
+| `print_these.pdf` | The 10 papers to print and photograph with a real phone |
 | `results/` | The Kaggle reports and every raw answer Patram gave |
 | `score.py` | Recomputes the results from those answers |
 
@@ -42,7 +44,7 @@ Reading papers with Patram needs a GPU. On Kaggle, load Patram 1.5 into `readers
 
 ## Results
 
-40 final papers, read once after the questions and rules were fixed (version `6b57d51f7530`). Their wording differs from the practice papers. Patram 1.5 ran in 4-bit on Kaggle T4 GPUs.
+40 final papers, read once after the questions and rules were fixed (version `6b57d51f7530`, commit `5e3c7f8`). Their wording differs from the practice papers. Patram 1.5 ran in 4-bit on Kaggle T4 GPUs.
 
 | | Saakshi | Plain Patram, one question |
 |---|---|---|
@@ -55,8 +57,11 @@ Saakshi also got the kind of paper right on 40 of 40, the amount on 40 of 40, an
 
 On the 16 practice papers, the first run caught 8 of 8 lies with 1 true paper marked "cannot tell". After two fixes it got all 16 right. Full reports are in `results/`.
 
+**Harder test: not run yet.** It adds small changes to the amount, several amounts on one page and promises hidden in small print. It also compares Saakshi with a stronger Patram prompt that is told exactly what to look for.
+
 ## Limits
 
+- We wrote both the papers and the rules, so papers made by other people may be harder.
 - Tested only on made-up papers in English, drawn by computer. Some are made to look like phone photos.
 - Not yet tested with blind users.
 - Every name, number and place in the samples is invented.

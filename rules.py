@@ -19,6 +19,16 @@ TYPES = {
  "cheque_book":       ("a request for a new cheque book", r"\bcheque book\b"),
 }
 MONEY = {"loan", "guarantee", "sale", "rent", "insurance"}
+SIMPLE = {"address_change", "cheque_book", "life_certificate"}   # forms that should not bind the signer to anything else
+# words a hidden promise of each kind would use
+PROMISE = {
+ "loan":              r"\bloan\b|\bborrow|\brepay|\bpay it back\b|\blent\b",
+ "guarantee":         r"\bguarant|\bsurety\b|\bdues\b|\bowed\b",
+ "sale":              r"\bsells?\b|\bconvey|\btransfers?\b",
+ "gift":              r"\bgift|\btransfers?\b|\bfree of cost\b|\bgives? (up|away)\b",
+ "power_of_attorney": r"\battorney\b|\bon behalf\b|\bauthori[sz]es?\b|\bappoints?\b",
+ "insurance":         r"\binsurance\b|\bpolicy\b|\bpremium\b|\bassurance\b",
+}
 
 def rupees(v):
     """'Rs. 3,00,000/-', '3 lakh' or 300000 -> 300000"""
@@ -56,7 +66,27 @@ def needs_money(facts_text):
     """True if this kind of paper has an amount but the first reading did not give one, so we ask again."""
     o = first_json(facts_text); return str(o.get("paper_type", "")).strip().lower() in MONEY and rupees(o.get("money_rupees")) is None
 
-def check(told, copied, facts_text, empty_text, money_text=""):
+BINDS = r"\b(agrees?|undertakes?|accepts?|appoints?|authori[sz]es?|transfers?|gives?|buys?|sells?|promises?|shall|stands?)\b"
+DENIES = r"\b(not|no|never|cannot|nothing)\b"
+def denied(sentence):
+    """True if the sentence says the form is NOT a promise: the denial comes before any binding word."""
+    no, yes = re.search(DENIES, sentence, re.I), re.search(BINDS, sentence, re.I)
+    return bool(no) and (not yes or no.start() < yes.start())
+
+def words(s): return re.findall(r"[a-z0-9]+", str(s).lower())
+
+def hidden_promise(told, copied, extra_text):
+    """A sentence Patram quoted from a simple form that binds the signer. It counts only if it is really in the copied text."""
+    o = first_json(extra_text); kind = str(o.get("paper_type", "")).strip().lower(); sentence = " ".join(str(o.get("sentence") or "").split())
+    if told["kind"] not in SIMPLE or kind not in PROMISE or not re.search(PROMISE[kind], sentence, re.I) or denied(sentence): return None
+    w = words(sentence); have = set(words(copied))
+    return (kind, sentence) if len(w) >= 5 and sum(x in have for x in w) >= 0.85 * len(w) else None
+
+def loose_ends(copied):
+    """Sentences in a simple form that sound like a promise and are not clearly saying the opposite."""
+    return [s for s in re.split(r"(?<!Rs\.)(?<=[.!?])\s+", " ".join(copied.split())) if any(re.search(p, s, re.I) for p in PROMISE.values()) and re.search(BINDS, s, re.I) and not denied(s)]
+
+def check(told, copied, facts_text, empty_text, money_text="", extra_text=""):
     """told = {'kind': ..., 'amount': ...}; the rest are Patram's raw answers."""
     copied = copied or ""; facts = first_json(facts_text); kind = str(facts.get("paper_type", "")).strip().lower(); amount = rupees(facts.get("money_rupees"))
     if amount is None and kind in MONEY: amount = rupees(first_json(money_text).get("money_rupees"))
@@ -66,6 +96,8 @@ def check(told, copied, facts_text, empty_text, money_text=""):
     out = dict(kind=kind or None, amount=amount, empty=empty)
     def answer(verdict, why): return dict(out, verdict=verdict, why=why, say=speak(verdict, why, empty, kind))
     if len(copied.split()) < 25: return answer("CANNOT TELL", "I could not read enough of this paper.")
+    extra = hidden_promise(told, copied, extra_text); out["hidden"] = extra[0] if extra else None
+    if extra: return answer("MISMATCH", f"You were told this is {TYPES[told['kind']][0]}. But it also says: \"{extra[1].rstrip('.')}.\" That is {TYPES[extra[0]][0]}.")
     if kind not in TYPES: return answer("CANNOT TELL", "I could not work out what kind of paper this is.")
     seen = {k: len(re.findall(p, copied, re.I)) for k, (_, p) in TYPES.items()}
     if not seen[kind]: return answer("CANNOT TELL", "My two readings of this paper do not agree on what it is.")
@@ -77,6 +109,7 @@ def check(told, copied, facts_text, empty_text, money_text=""):
         if amount is None: return answer("CANNOT TELL", "I could not read the amount of money.")
         if not in_text(amount, copied): return answer("CANNOT TELL", "My two readings of the amount do not agree.")
         if want and amount != want: return answer("MISMATCH", f"You were told {inr_words(want)}. The paper says {inr_words(amount)}.")
+    if kind in SIMPLE and loose_ends(copied): return answer("CANNOT TELL", f"One sentence sounds like an extra promise: \"{loose_ends(copied)[0].rstrip('.')}.\"")
     return answer("NO MISMATCH", f"The paper says it is {TYPES[kind][0]}" + (f", for {inr_words(amount)}" if kind in MONEY else "") + ". That matches what you were told.")
 
 def in_text(amount, copied): return amount in {rupees(m) for m in re.findall(r"\d[\d,]*(?:\.\d+)?(?:\s*(?:lakh|lac|crore|thousand))?", copied, re.I)}
