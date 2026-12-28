@@ -22,7 +22,7 @@ function say(text, cut = true) {   // finishes when the speaking ends. Says one 
     const parts = spoken(text).split(/(?<=[.!?])\s+|\n+/).filter(s => /\w/.test(s)); if (!parts.length) return done();
     const phone = parts => { if (over) return; if (!SYNTH) return done(); parts.forEach((p, i) => { const u = new SpeechSynthesisUtterance(p); u.lang = "en-IN"; kept.push(u); if (i === parts.length - 1) u.onend = u.onerror = done; SYNTH.speak(u); }); };
     const mine = ++speech; if (!nice) return phone(parts);
-    const runs = []; for (const p of parts) { const l = runs.length - 1; if (l >= 0 && (runs[l].join(" ") + p).length < 220) runs[l].push(p); else runs.push([p]); }   // a few sentences at a time
+    const runs = []; for (const p of parts) { if (p.length > 390) return phone(parts); runs.push([p.trim()]); }   // one sentence at a time, so the lines it always says are ready at once
     (async () => {
       let next = fetchVoice(runs[0].join(" "));
       for (let i = 0; i < runs.length; i++) {

@@ -179,5 +179,6 @@ class Site(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     print(f"Saakshi is at http://localhost:{PORT}/?k={KEY}", flush=True)
+    threading.Thread(target=voice.warm, daemon=True).start()   # makes the sound of any fixed sentence that is missing
     ThreadingHTTPServer.request_queue_size = 128   # the usual 5 turned phones away when several requests came at once
     ThreadingHTTPServer(("127.0.0.1", PORT), Site).serve_forever()

@@ -1,7 +1,8 @@
 """The optional Gnani voice, with a pretend Gnani:  python tests/test_voice.py"""
 import os, pathlib, sys, time
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1])); os.environ["GNANI_API_KEY"] = "test"
-import voice
+import tempfile, voice
+voice.LINES = pathlib.Path(tempfile.mkdtemp())
 asked = []; voice.fetch = lambda t: asked.append(t) or b"x" * 500
 assert voice.speak("Hold  still.") == voice.speak("Hold still.") and asked == ["Hold still."]             # the same words are paid for once
 t = time.time(); voice.speak("Got it."); assert time.time() - t > 0.9                                      # one request a second
