@@ -96,7 +96,7 @@ def needs_money(facts_text):
     o = first_json(facts_text); return str(o.get("paper_type", "")).strip().lower() in MONEY and rupees(o.get("money_rupees")) is None
 
 BINDS = r"\b(agrees?|undertakes?|accepts?|appoints?|authori[sz]es?|transfers?|gives?|buys?|sells?|promises?|shall|stands?)\b"
-DENIES = r"\b(not|no|never|cannot|nothing)\b"
+DENIES = r"\b(not|no|never|cannot|nothing|nobody|none|neither)\b"
 def denied(sentence):
     """True if the sentence says the form is NOT a promise: the denial comes before any binding word."""
     no, yes = re.search(DENIES, sentence, re.I), re.search(BINDS, sentence, re.I)
@@ -145,6 +145,7 @@ def check(told, copied, facts_text, empty_text, money_text="", extra_text="", ca
     out = dict(kind=kind or None, amount=amount, empty=empty)
     def answer(verdict, why): return dict(out, verdict=verdict, why=why, say=speak(verdict, why, empty, kind))
     if len(copied.split()) < 25: return answer("CANNOT TELL", "I could not read enough of this paper.")
+    if added(each_text)[0]: extra_text = ""   # the look at each sentence replaces the whole-page question, which was fooled by honest notes
     extra = hidden_promise(told, copied, extra_text); out["hidden"] = extra[0] if extra else None
     if extra: return answer("MISMATCH", f"You were told this is {TYPES[told['kind']][0]}. But it also says: \"{extra[1].rstrip('.')}.\" That is {TYPES[extra[0]][0]}.")
     ends = loose_ends(copied) if told["kind"] in SIMPLE else []

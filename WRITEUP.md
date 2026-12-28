@@ -23,51 +23,29 @@ So Patram reads, and rules anyone can inspect decide. Every warning comes with i
 We fixed the questions and rules before each test and read each set once. Lies and true stories are half each, so always warning would score badly. We compare with Patram asked one plain question, and with Patram told exactly what to look for.
 
 <!--RESULTS-->
-**40 fresh papers, before the redesign**, read once. This is the test that made us redesign it
+Four tests of 40 papers, 20 with a lie, each read once. Each cell shows lies caught, false alarms, and how many of the 40 it was not sure about.
+
+| Test | Saakshi | Patram, told exactly what to look for | Plain Patram, one question |
+| --- | --- | --- | --- |
+| 1. Easier papers, first version | 20/20, 0/20, 0 | not asked | 20/20, 2/20, 0 |
+| 2. Harder papers | 20/20, 3/20, 3 | 18/20, 5/20, 0 | 11/20, 3/20, 0 |
+| 3. Fresh papers, before the redesign | 10/20, 0/20, 17 | 17/20, 3/20, 0 | 10/20, 0/20, 0 |
+| 4. New papers, after the redesign | 17/20, 4/20, 8 | 19/20, 9/20, 0 | 10/20, 4/20, 0 |
+
+**Test 4 is the one to judge us by.** Saakshi missed 0 lies outright: the ones it did not catch, it was not sure about. On all 40 papers it is right on 28, plain Patram on 26, and Patram told what to look for on 30. Gaps that small could be luck. Three of the four false alarms came from one honest note, that nobody signing becomes a guarantor. We then removed the question that was fooled by it. On these same answers that gives 17 of 20 lies caught, 1 of 20 false alarms and 8 not sure, but we had already seen them, so it is not a fair test.
+
+**What each question adds, test 4**
 
 |  | Lies caught | False alarms | Not sure |
 | --- | --- | --- | --- |
-| Saakshi | 10 of 20 | 0 of 20 | 17 |
-| Patram, told exactly what to look for | 17 of 20 | 3 of 20 | 0 |
-| Plain Patram, one question | 10 of 20 | 0 of 20 | 0 |
+| All questions | 17 of 20 | 4 of 20 | 8 |
+| Without asking about each sentence | 15 of 20 | 4 of 20 | 9 |
+| Without the hidden promise question | 17 of 20 | 1 of 20 | 8 |
+| Without the whole-paper question | 13 of 20 | 3 of 20 | 11 |
+| Without either | 13 of 20 | 0 of 20 | 11 |
+| Only kind and amount, checked against the copied text | 7 of 20 | 0 of 20 | 14 |
 
-**40 harder papers**, read once, with the rules as they were then
-
-|  | Lies caught | False alarms | Not sure |
-| --- | --- | --- | --- |
-| Saakshi | 20 of 20 | 3 of 20 | 3 |
-| Patram, told exactly what to look for | 18 of 20 | 5 of 20 | 0 |
-| Plain Patram, one question | 11 of 20 | 3 of 20 | 0 |
-
-Saakshi also uses the second row's answer as one of its inputs, so the rows are not independent. On all 40 papers Saakshi is right on 34, that question alone on 33, and plain Patram on 28. A gap that small could be luck. Saakshi's gain is on lies hidden in small print, where plain Patram caught 2 of 10.
-
-**What each question adds**, on the same 40 harder papers
-
-|  | Lies caught | False alarms | Not sure |
-| --- | --- | --- | --- |
-| All questions | 20 of 20 | 3 of 20 | 3 |
-| Without the hidden promise question | 19 of 20 | 3 of 20 | 4 |
-| Without the whole-paper question | 17 of 20 | 3 of 20 | 3 |
-| Without either | 12 of 20 | 3 of 20 | 8 |
-| Only kind and amount, checked against the copied text | 9 of 20 | 3 of 20 | 13 |
-
-**40 easier papers**, read once, with the first version, which asked fewer questions
-
-|  | Lies caught | False alarms | Not sure |
-| --- | --- | --- | --- |
-| Saakshi | 20 of 20 | 0 of 20 | 0 |
-| Plain Patram, one question | 20 of 20 | 2 of 20 | 0 |
-
-**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. These are real American contracts, read once
-
-|  | Gave an answer | Wrong when it did | False statements found | Called a false one true | Right, of all pages |
-| --- | --- | --- | --- | --- | --- |
-| Plain Patram, one question | 120 of 120 | 41 of 120 (34%) | 35 of 40 | 2 | 79 of 120 |
-| Three questions must agree | 51 of 120 | 11 of 51 (22%) | 4 of 40 | 2 | 40 of 120 |
-
-An idea we tried and did not keep: answer only when three questions agree. It stayed silent on more than half the pages and missed most of the false statements, so on this benchmark one plain question was better. The app does not use it. Each case uses one page we chose, not the whole contract, so the scores can't be compared with published ones.
-
-**Bad photos** of 14 of the harder papers. The first number uses the rules as they were. The second uses the rules of the fresh test. We changed them after seeing these same papers unspoiled, so the second number is not a fair test. When the bottom was cut off, the lie was often out of sight and Saakshi missed 3. Afterwards we made the app say it is not sure when it sees no place to sign. On these saved answers that changes all 6 cut-off papers it had passed, and none of 66 whole ones.
+**Bad photos.** Fourteen of the harder papers, spoiled. Each cell shows the rules as they were, then the rules of test 3. We had seen these papers unspoiled, so the second number is not a fair test. When the bottom was cut off, Saakshi missed 3 lies, so the app now says it is not sure if it sees no place to sign.
 
 | Photo | Lies caught | False alarms | Not sure |
 | --- | --- | --- | --- |
@@ -76,7 +54,9 @@ An idea we tried and did not keep: answer only when three questions agree. It st
 | Blurry | 5 of 7 / 6 of 7 | 2 of 7 / 0 of 7 | 4 / 1 |
 | Bottom cut off | 3 of 7 / 3 of 7 | 2 of 7 / 1 of 7 | 4 / 4 |
 
-**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and a simple form takes longer. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
+**Real contracts.** On 120 pages from the public ContractNLI benchmark we tried answering only when three questions agree. It was right on 40 of 120 pages and one plain question on 79 of 120, so we did not keep it.
+
+**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and a simple form takes longer, about 25 seconds more, because each sentence is asked about too. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
 
 ## What went wrong, and what we changed

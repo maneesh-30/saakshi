@@ -45,12 +45,11 @@ def read_all(cases, readers, file, photos=None, each=False):
     if failed: print("FAILED, run again to retry:", failed)
     return reads
 
-check_now = check   # the older rules kept for comparison do not know the question about each sentence
 def score(cases, reads, check=check):
     rows = []
     for c in cases:
         truth = truth_of(c); r = reads.get(c[0], {}); g = lambda q: r.get(q, {}).get("text", "")
-        rows.append(dict(id=c[0], truth=truth, got=check(truth["told"], g("copy"), g("facts"), g("empty"), g("money"), g("extra"), g("careful"), *([g("sentences")] if g("sentences") and check is check_now else [])), facts=g("facts"), empty=g("empty"), plain=first_json(g("plain")).get("matches"), careful=first_json(g("careful")).get("matches"), extra=g("extra"), seconds=sum(x["seconds"] for q, x in r.items() if q not in ("plain", "careful"))))
+        rows.append(dict(id=c[0], truth=truth, got=check(truth["told"], g("copy"), g("facts"), g("empty"), g("money"), g("extra"), g("careful"), *([g("sentences")] if g("sentences") and "each_text" in check.__code__.co_varnames[:check.__code__.co_argcount] else [])), facts=g("facts"), empty=g("empty"), plain=first_json(g("plain")).get("matches"), careful=first_json(g("careful")).get("matches"), extra=g("extra"), seconds=sum(x["seconds"] for q, x in r.items() if q not in ("plain", "careful"))))
     lies = [r for r in rows if r["truth"]["expect"] == "MISMATCH"]; true = [r for r in rows if r["truth"]["expect"] != "MISMATCH"]
     n = lambda a, v: sum(r["got"]["verdict"] == v for r in a); norm = lambda s: s.lower().strip(" :")
     planted = [(r, e) for r in rows for e in r["truth"]["empty"]]; found = sum(norm(e) in map(norm, r["got"]["empty"]) for r, e in planted)

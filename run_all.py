@@ -6,7 +6,7 @@ import contextlib, io, json, math, pathlib, sys
 from evaluate import score
 from hard import HARD_DEV, HARD_TEST
 from papers import DEV, TEST
-import rules, rules_first, rules_second
+import rules, rules_first, rules_second, rules_third
 HERE = pathlib.Path(__file__).parent
 def load(f): return json.loads((HERE / f).read_text(encoding="utf-8")) if (HERE / f).exists() else None
 def span(k, n, z=1.96):
@@ -76,7 +76,7 @@ def parts_rows(cases, reads, check):
     """-> [(name, lies caught, lies, false alarms, true papers, not sure)] with some of Patram's answers taken away"""
     out = []
     for name, gone in PARTS:
-        if gone and not any(g in r for g in gone for r in reads.values()): continue
+        if gone == ("sentences",) and "each_text" not in check.__code__.co_varnames[:check.__code__.co_argcount]: continue   # these rules did not ask it
         rows = score(cases, {k: {q: v for q, v in r.items() if q not in gone} for k, r in reads.items()}, check)[1]; n = lambda want, v: sum(r["got"]["verdict"] == v for r in rows if (r["truth"]["expect"] == "MISMATCH") == want)
         lies = sum(r["truth"]["expect"] == "MISMATCH" for r in rows); out.append((name, n(True, "MISMATCH"), lies, n(False, "MISMATCH"), len(rows) - lies, n(True, "CANNOT TELL") + n(False, "CANNOT TELL")))
     return out
@@ -85,6 +85,11 @@ def parts(title, cases, file, check):
     if not reads: return
     print("\n" + title)
     for n, c, l, f, t, u in parts_rows(cases, reads, check): print(f"   {n:55} lies caught {c} of {l}, false alarms {f} of {t}, not sure {u}")
+def later_counts():
+    """Test 4's saved answers with the rules as they are now. Not a fair test: the rules were changed after seeing them."""
+    from fresh import FINAL
+    r = score(FINAL, load("results/fresh_2_answers.json"), rules.check)[1]; n = lambda lie, v: sum(x["got"]["verdict"] == v for x in r if (x["truth"]["expect"] == "MISMATCH") == lie); lies = sum(x["truth"]["expect"] == "MISMATCH" for x in r)
+    return n(True, "MISMATCH"), lies, n(False, "MISMATCH"), len(r) - lies, n(True, "CANNOT TELL") + n(False, "CANNOT TELL")
 def contract_rows(name):
     """Scores on the public benchmark, for each way of asking."""
     import importlib.util; s = importlib.util.spec_from_file_location("benchmark_run", HERE / "benchmark" / "run.py"); b = importlib.util.module_from_spec(s); s.loader.exec_module(b)
@@ -106,8 +111,9 @@ if __name__ == "__main__":
     papers("1. EASY TEST, read once", TEST, "results/final_answers.json")
     papers("2. HARDER TEST, read once (rules as they were then)", HARD_TEST, "results/hard_final_answers.json", rules_first.check)
     papers("3. FRESH TEST, read once after fixing what test 2 found (rules as they were then)", FRESH, "results/fresh_answers.json", rules_second.check)
-    papers("4. SECOND FRESH TEST, read once after the redesign that test 3 led to (rules as they are now)", FINAL, "results/fresh_2_answers.json")
-    parts("   WHAT EACH QUESTION ADDS, test 2", HARD_TEST, "results/hard_final_answers.json", rules_first.check); parts("   WHAT EACH QUESTION ADDS, test 3", FRESH, "results/fresh_answers.json", rules_second.check); parts("   WHAT EACH QUESTION ADDS, test 4", FINAL, "results/fresh_2_answers.json", rules.check)
+    papers("4. SECOND FRESH TEST, read once after the redesign that test 3 led to (rules as they were then)", FINAL, "results/fresh_2_answers.json", rules_third.check)
+    parts("   WHAT EACH QUESTION ADDS, test 2", HARD_TEST, "results/hard_final_answers.json", rules_first.check); parts("   WHAT EACH QUESTION ADDS, test 3", FRESH, "results/fresh_answers.json", rules_second.check); parts("   WHAT EACH QUESTION ADDS, test 4", FINAL, "results/fresh_2_answers.json", rules_third.check)
+    n = later_counts(); print(f"\n   After test 4 we stopped using the whole-page question for hidden promises, which was fooled by honest notes. On the same saved answers, which is not a fair test:\n   lies caught {n[0]} of {n[1]}, false alarms {n[2]} of {n[3]}, not sure {n[4]}")
     print("\n5. BAD PHOTOS of 14 papers from test 2"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way))]
     print("   the same answers with the rules of test 3. We had seen these papers, but not these photos, when we changed the rules"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way, rules_second.check))]
     import app; cut, full = [0, 0], [0, 0]

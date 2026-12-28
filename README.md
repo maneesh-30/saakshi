@@ -46,7 +46,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `results/` | The Kaggle reports and every raw answer Patram gave |
 | `run_all.py` | Recomputes every result from those answers |
 | `fresh.py`, `bad_photos.py`, `real_papers.py`, `benchmark/` | The fresh papers, the spoiled photos, 30 real contracts and the public contract benchmark |
-| `rules_first.py`, `rules_second.py` | The rules as they were when the harder test and the first fresh test were read |
+| `rules_first.py`, `rules_second.py`, `rules_third.py` | The rules as they were when the harder test and the two fresh tests were read |
 | `make_page.py`, `docs/` | Builds the judges' page from the saved answers |
 | `WRITEUP.md` | The two-page write-up |
 
@@ -76,6 +76,27 @@ Reading papers with Patram needs a GPU. On Kaggle, run `kaggle/load_patram.py`, 
 ## Results
 
 <!--RESULTS-->
+**40 new papers, after the redesign**, read once, with the rules fixed beforehand
+
+|  | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| Saakshi | 17 of 20 | 4 of 20 | 8 |
+| Patram, told exactly what to look for | 19 of 20 | 9 of 20 | 0 |
+| Plain Patram, one question | 10 of 20 | 4 of 20 | 0 |
+
+Saakshi missed 0 lies outright: the ones it did not catch, it was not sure about. On all 40 papers it is right on 28, plain Patram on 26, and Patram told what to look for on 30. Gaps that small could be luck. Three of the four false alarms came from one honest note, that nobody signing becomes a guarantor. We then removed the question that was fooled by it. On these same answers that gives 17 of 20 lies caught, 1 of 20 false alarms and 8 not sure, but we had already seen them, so it is not a fair test.
+
+**What each question adds**, on the same 40 papers
+
+|  | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| All questions | 17 of 20 | 4 of 20 | 8 |
+| Without asking about each sentence | 15 of 20 | 4 of 20 | 9 |
+| Without the hidden promise question | 17 of 20 | 1 of 20 | 8 |
+| Without the whole-paper question | 13 of 20 | 3 of 20 | 11 |
+| Without either | 13 of 20 | 0 of 20 | 11 |
+| Only kind and amount, checked against the copied text | 7 of 20 | 0 of 20 | 14 |
+
 **40 fresh papers, before the redesign**, read once. This is the test that made us redesign it
 
 |  | Lies caught | False alarms | Not sure |
@@ -129,7 +150,7 @@ An idea we tried and did not keep: answer only when three questions agree. It st
 | Blurry | 5 of 7 / 6 of 7 | 2 of 7 / 0 of 7 | 4 / 1 |
 | Bottom cut off | 3 of 7 / 3 of 7 | 2 of 7 / 1 of 7 | 4 / 4 |
 
-**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and a simple form takes longer. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
+**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and a simple form takes longer, about 25 seconds more, because each sentence is asked about too. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
 
 ## Limits

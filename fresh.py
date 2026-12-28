@@ -23,7 +23,7 @@ learn("new_wordings.json", "CD"); learn("new_wordings_2.json", "EF")
 FRESH = hard.build("n", [(g, 10) for g in hard.G]); FINAL = hard.build("q", [(g, 10) for g in hard.G])
 SETS = {"3": (FRESH, "fresh"), "4": (FINAL, "fresh_2")}
 if __name__ == "__main__":
-    import rules, rules_second
+    import rules_second, rules_third
     sys.stdout.reconfigure(encoding="utf-8")
     for n, (cases, name) in SETS.items():
         file = HERE / "results" / f"{name}_answers.json"
@@ -35,4 +35,4 @@ if __name__ == "__main__":
             import remote, time
             while not remote.ready(): time.sleep(2)
             read_all(cases, [remote.ask] * 4, file, each=n == "4")
-        if file.exists(): print(f"TEST {n}"); print(score(cases, json.loads(file.read_text(encoding="utf-8")), rules_second.check if n == "3" else rules.check)[0])
+        if file.exists(): print(f"TEST {n}"); print(score(cases, json.loads(file.read_text(encoding="utf-8")), rules_second.check if n == "3" else rules_third.check)[0])
