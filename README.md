@@ -45,7 +45,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `print_these.pdf` | The 10 papers to print and photograph with a real phone |
 | `results/` | The Kaggle reports and every raw answer Patram gave |
 | `run_all.py` | Recomputes every result from those answers |
-| `fresh.py`, `bad_photos.py`, `real_papers.py`, `benchmark/` | The fresh papers, the spoiled photos, 30 real contracts (this test is locked but not finished, so no result is given yet) and the public contract benchmark |
+| `fresh.py`, `bad_photos.py`, `real_papers.py`, `benchmark/` | The fresh papers, the spoiled photos, 30 real contracts and the public contract benchmark |
 | `rules_first.py`, `rules_second.py`, `rules_third.py` | The rules as they were when the harder test and the two fresh tests were read |
 | `make_page.py`, `docs/` | Builds the judges' page from the saved answers |
 | `WRITEUP.md` | The two-page write-up |
@@ -107,6 +107,15 @@ Saakshi missed 0 lies outright: the ones it did not catch, it was not sure about
 | Patram, told exactly what to look for | 17 of 20 | 3 of 20 | 0 |
 | Plain Patram, one question | 10 of 20 | 0 of 20 | 0 |
 
+**30 real contracts through the app's own check.** The first page of each, half told truly and half with a lie. All are non-disclosure agreements, so this is one kind of paper, and the lies are about the kind of paper only
+
+|  | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| Saakshi | 9 of 15 | 0 of 15 | 8 |
+| Plain Patram, one question | 15 of 15 | 2 of 15 | 0 |
+
+Plain Patram did better here: it was right on 28 of 30 pages. Saakshi gave 0 false alarms, but it was not sure on 8 pages, often because it could not work out the kind of paper, and it warned about only 9 of the 15 lies. We have not changed the rules since. Email addresses are removed from the saved answers.
+
 **40 harder papers**, read once, with the rules as they were then
 
 |  | Lies caught | False alarms | Not sure |
@@ -134,7 +143,7 @@ Saakshi also uses the second row's answer as one of its inputs, so the rows are 
 | Saakshi | 20 of 20 | 0 of 20 | 0 |
 | Plain Patram, one question | 20 of 20 | 2 of 20 | 0 |
 
-**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. These are real American contracts, read once
+**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. These are real business contracts, read once
 
 |  | Gave an answer | Wrong when it did | False statements found | Called a false one true | Right, of all pages |
 | --- | --- | --- | --- | --- | --- |

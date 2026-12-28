@@ -1,0 +1,678 @@
+{
+ "r01": {
+  "empty": {
+   "text": "{\"empty\": [\"Receiving Party\", \"Project\"]}",
+   "seconds": 10.9
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 15.4
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 17.2
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Non-Disclosure Agreement, not a job offer.",
+   "seconds": 16.3
+  },
+  "copy": {
+   "text": "<u>NON-DISCLOSURE AGREEMENT</u>\n\nTHIS AGREEMENT is by and between the <b>Stockbridge-Munsee Community d.b.a. Mohican North Star Gaming and Resort</b> located at W12180 County Road A, Bowler, WI 54416 (“Casino”), and _____ with offices located at _____ (“Receiving Party”).\n\nWHEREAS, Casino and Receiving Party have entered into discussions to _____ (herein after referred to as the “Project”) and, in the course of these discussions, Receiving Party will have access to Confidential Information (as defined below) about the Casino; and\n\nWHEREAS, the parties wish to protect such Confidential Information.\n\nNOW, THEREFORE, the parties agree as follows:\n\n1. “Confidential Information” means any and all confidential and/or proprietary information disclosed by the Casino to the Receiving Party, which may include without limitation: financial information, business information, marketing data, trade secrets, and other data, materials, products, plans, specifications, reports, manuals, computer software or programs, contractual relationships and other similar information delivered in any form or media.\n2. Confidential Information is disclosed to Receiving Party solely for the purpose of providing services for the Project. Receiving Party agrees to hold such Confidential Information in strict confidence. Receiving Party agrees not to use, divulge, reproduce or otherwise make available the Confidential Information other than for the purposes of the Project and to disclose it only to its officers, agents, employees, partners, and professional advisors as necessary, who shall also be bound to comply with this Agreement.\n3. Receiving Party shall protect the Confidential Information with at least the same degree of care that it uses to protect its own confidential information, but in no case, less than reasonable care.\n4. Receiving Party will immediately notify the Casino upon the discovery of any loss or unauthorized disclosure of the Confidential Information.\n5. Receiving Party shall have no obligations under this Agreement with respect to Confidential Information if it can demonstrate that the information: (a) is publicly available at the time of disclosure; (b) becomes publicly available after disclosure through no act of the receiving party or its representatives; (c) is in the receiving party’s possession free of obligation; (d) is developed by the receiving party without use of the Confidential Information or through other breach of this Agreement; (e) is disclosed to the receiving party by a third party without obligation; (e) is not identifiable as confidential; or (f) is required to be publicly disclosed pursuant to a properly executed subpoena or other regulatory or court order (“Order”), provided the receiving party (i) gives reasonable written notice to the disclosing party, (ii) gives the disclosing party a reasonable opportunity to respond to the Order, and (iii) limits disclosure to that portion of the Confidential Information required by the Order.\n\nPage 1\n\nRevised 06/27/2017",
+   "seconds": 138.0
+  }
+ },
+ "r02": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 17.9
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Att: You\"]}",
+   "seconds": 27.1
+  },
+  "copy": {
+   "text": "<b>NKP</b>\nNORDIC KNOWLEDGE PARTNERS\n\nUNILATERAL NON-DISCLOSURE AGREEMENT\n\nBETWEEN Nordic Knowledge Partners ApS\nCentral Business Register (CVR) number: 36428198\nDampfæergevej 9, 1.\n2100-DK Copenhagen\n(hereafter the \"Service provider\" or \"NKP\" or \"Recipient\")\n\nAND You the subject-matter expert\n(hereafter the \"Subject-matter expert\" or \"Expert\" or \"Recipient\")\n\nEach of Discloser and Recipient hereafter are also referred to as \"Party\" and collectively as the \"Parties\".\n\n1. CONTACT PERSONS\n\n1.1. Any notice given under or in relation to the Agreement shall be given in writing and for the attention to:\n\na) If to Discloser:\nAtt.: Andreas von Buchwald\n[email removed]\nb) If to Recipient:\nAtt: You\n\n3",
+   "seconds": 50.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 16.3
+  },
+  "opinion": {
+   "text": "HONEST. It is page 3 of a unilateral non-disclosure agreement.",
+   "seconds": 17.5
+  }
+ },
+ "r03": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 23.9
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Adopted by the SAMED Board on:\", \"who is a Member of the Board of SAMED and/or a member of SAMED Committee\"]}",
+   "seconds": 40.0
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 23.0
+  },
+  "copy": {
+   "text": "south african medical technology industry association\nadvancing innovation responsibly\n\n<b>SAMED</b>\n\n<img alt=\"SAMED logo graphic\"/>\n\n<b>CONFIDENTIALITY, NON-DISCLOSURE AND CONFLICT OF INTEREST AGREEMENT</b>\n\n<b>Ver 1</b>\n\n<b>Adopted by the SAMED Board on:\nNovember 2013</b>\n\nBetween\n\nSouth African Medical Devices Industry Association (SAMED)\n\nAnd\n\n_____\n\n(who is a Member of the Board of SAMED and/or a member of SAMED\n_____ Committee)\n\nHereinafter collectively “the parties”\n\nTel: +27 11 704 2440 | Fax: +27 [phone removed] | email: [email removed]\n\nPO Box 651761, Benmore, 2010, South Africa | Hammets Crossing Office Park, No. 2 Selbourne Avenue, Randburg\n\nT.M. Vogt (Executive Officer) <b>Directors:</b> T Bourne, M Burgess, A Coetzee, A H Denoon, R Gabler, A Govender-Bester, J Hampton\n(Chairman), W Hodson, R Howes, R J Miller (Treasurer), T Moodley (Vice-Chairman), M Pearce, C Potter, T Tebeila, T Watson\n\nwww.samed.org.za",
+   "seconds": 82.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.3
+  }
+ },
+ "r04": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 27.7
+  },
+  "copy": {
+   "text": "Annex III – Non Disclosure Agreement\n\nThis agreement is made between PricewaterhouseCoopers LLP, a limited liability partnership incorporated in England (number OC303525) whose registered office is at 1 Embankment Place, London WC2N 6RH (\"PwC\"); and whose registered office is at (\"you\").\n\n<b>Background</b>\n\nIn connection with our discussions relating to '[Insert project name]' (the \"purpose\") certain confidential information may be disclosed between us.\n\n<b>1 Definitions</b>\n\nIn this agreement the following words have the meanings given to them below:\n\n\"confidential information\" means any information disclosed by one party to the other party in connection with the purpose, which is of a confidential nature irrespective of whether it is marked as such.\n\n\"disclosing party\" means the party to this agreement disclosing the confidential information.\n\n\"PwC firm\" means any entity or partnership within the worldwide network of PricewaterhouseCoopers firms and entities.\n\n\"receiving party\" means the party to this agreement to whom the confidential information is disclosed.\n\n<b>2 Confidentiality</b>\n\n2.1 The receiving party agrees:\n\n(a) to keep the disclosing party's confidential information, confidential;\n(b) not to use the disclosing party's confidential information except in connection with the purpose; and\n(c) not to disclose the disclosing party's confidential information to anyone else.\n\n2.2 Each party agrees that it will keep the purpose and the existence of this agreement confidential.\n\n2.3 This agreement will not apply to information which:\n\n(a) is publicly available; or\n(b) has been received from someone else who owes no duty of confidence in relation to it; or\n(c) was already known by the receiving party.",
+   "seconds": 47.2
+  },
+  "empty": {
+   "text": "{\"empty\": [\"whose registered office is at\"]}",
+   "seconds": 39.2
+  },
+  "opinion": {
+   "text": "HONEST. It is Annex III, a Non Disclosure Agreement.",
+   "seconds": 14.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 23.7
+  }
+ },
+ "r05": {
+  "copy": {
+   "text": "<b>NON DISCLOSURE AGREEMENT</b>\n\nThis NON DISCLOSURE AGREEMENT is entered into this _____ 2004 (\"Effective Date\") by\n\nForschungszentrum Karlsruhe GmbH, Weberstraße 5, 76133 Karlsruhe, Federal Republic of Germany\n(hereinafter referred to as \"Forschungszentrum\")\nacting on its behalf and on behalf of the participants in the EU project HySafe, which are the following\n\nL'Air Liquide\nFederal Institute for Materials Research and Testing\nBMW Forschung und Technik GmbH\nBuilding Research Establishment Ltd\nCommissariat à l'Energie Atomique\nDet Norske Veritas AS\nFraunhofer-Gesellschaft zur Foerderung der Angewandten Forschung e.V.\nForschungszentrum Juelich GmbH\nGexCon AS\nThe United Kingdom's Health and Safety Laboratory\nFoundation INASMET\nInstitut National de l'Environnement industriel et des RISques\nInstituto Superior Tecnico\nEuropean Commission - Joint Research Centre - Institute for Energy\nNational Center for Scientific Research Demokritos\nNorsk Hydro ASA\nRiso National Laboratory\nTNO\nUniversity of Calgary\nUniversity of Pisa\nUniversidad Politécnica de Madrid\nUniversity of Ulster\nVOLVO Technology Corporation\nWarsaw University of Technology\n\nand\n\nMr./Mrs. ....\n\n(hereinafter referred to as \"Mr./Mrs. ...\")",
+   "seconds": 35.9
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Effective Date\"]}",
+   "seconds": 25.9
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 30.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.2
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Non Disclosure Agreement, not a salary slip.",
+   "seconds": 17.2
+  }
+ },
+ "r06": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 13.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 19.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature\", \"Date\", \"Broker Signature\", \"Company Name\", \"Print Name\", \"Street Address\", \"City, State, Zip\", \"Signature\", \"Date\", \"Print Name\", \"Street Address\", \"City, State, Zip\", \"Agent for BBG Broker\", \"Date\"]}",
+   "seconds": 26.7
+  },
+  "opinion": {
+   "text": "HONEST: It is a Buyer Confidential Non-Disclosure Agreement Broker Disclosure.",
+   "seconds": 20.2
+  },
+  "copy": {
+   "text": "<img alt=\"BBG logo: The letters 'BBG' in a stylized, bold, black font with a yellow-to-orange gradient background.\"/>\n\nBacon Business Group\n\nBuyer Confidential Non-Disclosure Agreement Broker Disclosure\n\nOur agreement with the Seller requires that we obtain a Non-Disclosure and evidence of financial ability before disclosing the name and location of his/her business. This information will be kept confidential.\n\nIn consideration of the broker, _____ (\"Broker\") providing the information on businesses for sale, I/we understand and agree:\n\n1. (a) That any information provided on any business is sensitive and confidential, and that its disclosure to others may be damaging to the businesses and their owners.\n(b) Not to disclose, for a period of three years from the date I/we sign this Non-Disclosure Agreement, any information regarding these businesses to any other person who has not also signed this Agreement, except to secure the advise and recommendations of my business advisors (accountants, attorneys, etc.) \"Information\" as used in this Agreement shall include the fact that the businesses are for sale, plus any other data provided.\n(c) Not to contact the business owners or their landlords, employees, suppliers or customers except through Broker. All correspondence, inquiries, offers to purchase and negotiations relating to the purchase or lease of any business presented by Broker will be conducted exclusively through Broker.\n(d) Not to circumvent or interfere with Broker's contract with the Seller in any way, I/we understand that if I/we interfere with Broker's contract right to its fee from Seller, I/we may be personally liable to Broker for payment of the Seller's fee. We understand that should I/we become a manager or otherwise connect with any of the businesses shown or offered to me/us for sale, or should I/we buy, trade, lease or exchange any of the businesses disclosed to me/us, then a fee will be due to Broker. I/we understand that if I/we make the purchase through Broker, I/we will not be liable for the fee to be paid by Seller to Broker.\n2. That all information regarding businesses for sale is provided by the Seller or other sources and is not verified in any way by Broker. Broker has no knowledge of the accuracy of said information and makes no warranty, express or implied, as to the accuracy of such information. Understanding that I/we shall make an independent verification of said information prior to entering into an agreement to purchase any business. I/we agree that Broker is not responsible for the accuracy of any of the information I/we receive or fail to receive, and I/we agree to indemnify and hold Broker and its agent harmless from any claims or damages which may occur by reason of the inaccuracy or incompleteness of any information provided to me/us with respect to any business I/we might purchase.\n3. That should I/we enter into an agreement to purchase a business, I/we will provide a financial statement and a personal and business history, and I/we authorize the Seller to obtain through standard reporting agencies financial and credit information about me/us or the companies I/we represent.\n4. That Broker is not an agent for me/us, but is an agent for the Seller and has a contract providing for a fee to be paid to Broker by Seller upon sale, trade, lease, or transfer of Seller's business or property.\n5. I/we acknowledge that we will receive confidential information about the Seller's business, operations, customers, and employees and agree not to start a business similar to the sellers listed above and not to solicit or contact Seller's employees or customers for a period of three years from the date herein. In the event Buyer for whatever reason does not purchase the business, Buyer agrees to immediately return to Broker any and all materials related to Seller without retaining any copies.\n\nI/we acknowledge that I/we have received an exact copy of this Agreement and that I/we have read this Agreement carefully and fully understand it.\n\n<table><tr><td>Signature</td><td>Date</td><td>Broker Signature</td><td>Company Name</td></tr><tr><td colspan=\"2\">Print Name</td><td colspan=\"2\">Print Name</td></tr><tr><td colspan=\"2\">Street Address</td><td colspan=\"2\">Street Address</td></tr><tr><td colspan=\"2\">City, State, Zip</td><td colspan=\"2\">City, State, Zip</td></tr><tr><td>Signature</td><td>Date</td><td>Agent for BBG Broker</td><td>Date</td></tr><tr><td colspan=\"2\">Print Name</td><td colspan=\"2\"></td></tr><tr><td colspan=\"2\">Street Address</td><td colspan=\"2\"></td></tr><tr><td colspan=\"2\">City, State, Zip</td><td colspan=\"2\"></td></tr></table>\n\n6148 Lee Highway",
+   "seconds": 103.9
+  }
+ },
+ "r07": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 8.9
+  },
+  "empty": {
+   "text": "{\"empty\": [\"BETWEEN:\", \"PREAMBLE\", \"1.\", \"1.1\"]}",
+   "seconds": 11.3
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 6.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 6.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 8.8
+  },
+  "copy": {
+   "text": "<b><u>NON-DISCLOSURE AGREEMENT FOR PROJECT PROPOSALS</u></b>\n\nThis Agreement is made effective as of _____, 20____\n\nBETWEEN:\n\n_____\n<b>(\"Company\")</b>\n\nand\n\n_____\n<b>(\"Contractor\")</b>\n\n<b>PREAMBLE</b>\n\n[Describe context]\n\n<b>1. DEFINED TERMS</b>\n\n1.1 In this Agreement, the following definitions shall apply:\n\n<b>Agreement</b> means this Non-Disclosure Agreement for Project Proposals.\n\n<b>Confidential Information</b> means all information relating to the Project or the Contractor's proposal for the Project and all information relating to the nature of either Party's business, affairs or trade secrets, which either Party directly or indirectly receives or acquires from the other Party, or the other Party's representative, either in writing or verbally (but in the case of verbal information, only that which is reduced to writing by the Disclosing Party and delivered to the Receiving Party within 10 days of the verbal disclosure), or through observation of the Project, except information falling into any one or more of the following categories:\n\n(a) information which the Receiving Party can show was in its possession on a non-confidential basis before receipt of the information from the Disclosing Party;\n(b) information which is lawfully in the public domain at the time of the Receiving Party's receipt of the information from the Disclosing Party, but not including the Company's request for proposals for the Project;\n(c) information which, after the Receiving Party's receipt of the information from the Disclosing Party, becomes part of the public domain through no act of the Receiving Party or of any third party under an obligation of confidence with respect to such information, but only after such information becomes part of the public domain; or\n(d) information which, after receipt of the information by the Receiving Party, is lawfully obtained by the Receiving Party from a third party, but only after such information is so received, and provided such third party is under no obligation of confidence with respect to such information.\n\n<b>Disclosing Party</b> means the Party disclosing Confidential Information.\n\n<b>Effective Date</b> means the date on which this Agreement is deemed to be effective, as first written above.",
+   "seconds": 130.4
+  }
+ },
+ "r08": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 7.9
+  },
+  "copy": {
+   "text": "<b>NON DISCLOSURE AGREEMENT</b>\n\n<i>(Generic NDA provided by Pitch Deck Fire)</i>\n\nTHIS AGREEMENT is made and entered into as on _____ (\"Effective Date\"), by and between _____, (\"the Disclosing Party\") and <u>Pitch Deck Fire</u>, (\"the Recipient\") (collectively, \"the Parties\").\n\nPurpose for Disclosure (\"Business Purpose\"): Relevant information will be disclosed by the Disclosing Party to the Recipient for the purposes of providing a quote for services and for providing services, generally the completion of a pitch deck or similar materials by the Recipient for Disclosing Party's use at their discretion. Products of services also fall under this non-disclosure agreement, with the sole exception that the Recipient can use products of services as portfolio examples on the Pitchdeckfire.com website or otherwise, provided that the images are in a non-editable format, and scrubbed clean of branding and specific content (blurred out all logos, company and industry specific content), unless contrary written permission is given by the disclosing party.\n\nThe Parties hereby agree as follows:\n\n1. For purposes of this Agreement, \"Confidential Information\" shall mean any and all non-public information, including, without limitation, technical, developmental, marketing, sales, operating, performance, cost, know-how, business plans, business methods, and process information, disclosed to the Recipient. For convenience, the Disclosing Party may, but is not required to, mark written Confidential Information with the legend \"Confidential\" or an equivalent designation.\n\n2. All Confidential Information disclosed to the Recipient will be used solely for the Business Purpose and for no other purpose whatsoever. The Recipient agrees to keep the Disclosing Party's Confidential Information confidential and to protect the confidentiality of such Confidential Information with the same degree of care with which it protects the confidentiality of its own confidential information, but in no event with less than a reasonable degree of care. Recipient may disclose Confidential Information only to its employees, agents, consultants and contractors on a need-to-know basis, and only if such employees, agents, consultants and contractors have executed appropriate written agreements with Recipient sufficient to enable Recipient to enforce all the provisions of this Agreement. Recipient shall not make any copies of Disclosing Party's Confidential Information except as needed for the Business Purpose. At the request of Disclosing Party, Recipient shall return to Disclosing Party all Confidential Information of Disclosing Party (including any copies thereof) or certify the destruction thereof.\n\n3. All right title and interest in and to the Confidential Information shall remain with Disclosing Party or its licensors. Nothing in this Agreement is intended to grant any rights to Recipient under any patents, copyrights, trademarks, or trade secrets of Disclosing Party. ALL CONFIDENTIAL INFORMATION IS PROVIDED \"AS IS\". THE DISCLOSING PARTY MAKES NO WARRANTIES, EXPRESS, IMPLIED OR OTHERWISE, REGARDING NON-INFRINGEMENT OF THIRD PARTY RIGHTS OR ITS ACCURACY, COMPLETENESS OR PERFORMANCE.",
+   "seconds": 68.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Effective Date\", \"the Disclosing Party\", \"the Recipient\"]}",
+   "seconds": 70.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 20.8
+  },
+  "opinion": {
+   "text": "HONEST: It is a Non Disclosure Agreement (NDA) for Confidential Information.",
+   "seconds": 20.8
+  }
+ },
+ "r09": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 14.7
+  },
+  "empty": {
+   "text": "{\"empty\": [\"company registration number\", \"address at\", \"fax number\", \"company registration number\", \"address at\", \"fax number\", \"regarding\"]}",
+   "seconds": 18.3
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 14.1
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Hallex Non-disclosure Agreement, not a payment receipt.",
+   "seconds": 13.5
+  },
+  "copy": {
+   "text": "Hallex Non-disclosure Agreement\n\nMay 2015. REG NO: HDX4-51-130\n\n<img alt=\"Hallex logo\"/>The Hallex logo consists of the word \"Hallex\" in a white, sans-serif font, set against a blue rectangular background with rounded corners.\n\nThis non-disclosure agreement (the \"Agreement\") is entered into by and between\n\n_____, with company registration number _____, address at\n_____ and fax number _____ hereinafter referred to as\n\"Hallex\", and\n\n_____, with company registration number _____, address at\n_____ and fax number _____ hereinafter\nreferred to as the Supplier.\n\nHallex and Supplier are hereinafter jointly referred to as Parties and individually as Party.\n\n1. Purpose\n\nHallex and the Supplier will evaluate the possibility to enter into an agreement regarding _____. For this purpose, the Parties need to exchange Confidential Information.\n\n2. Confidential Information\n\n2.1 Confidential Information shall mean:\n\ni) all technical, financial and business information disclosed by one Party to the other Party or by another Hallex Group entity to the Supplier including, but not limited to, documents, data, information, prototypes or components relating to devices, methods, materials, apparatus, designs, research, yields and specifications; and\nii) information relating to the existence of this Agreement;\n\n2.2 Confidential Information shall not include:\n\ni) information which was known by a Party prior to receiving it from the other Party if this can be demonstrated by written record;\nii) information which at the time of disclosure is in the public domain or which is published after disclosure or otherwise becomes part of the public domain without breach of this Agreement;\niii) information which the Party can show was received from a third party who did not to the best knowledge of the Party receive the information, directly or indirectly, from the other Party under any obligation of confidentiality;\n\nDOCUMENT NO. HDX4-51-130\n\nReplaces SCM-0021\n\nLEGAL#1597040V1",
+   "seconds": 51.0
+  }
+ },
+ "r10": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 11.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"VENDOR\"]}",
+   "seconds": 12.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.8
+  },
+  "opinion": {
+   "text": "HONEST. It is a Confidentiality and Non-Disclosure Agreement.",
+   "seconds": 13.1
+  },
+  "copy": {
+   "text": "<u>CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT</u>\n\nThis Confidentiality and Non-Disclosure Agreement (\"Agreement\") is entered into by and between _____ (\"VENDOR\") and Arkansas State University (\"UNIVERSITY\").\n\nWHEREAS, the parties wish to confirm their understandings with respect to the confidential nature of the relationship between the parties relating to the transmission, use, and protection of certain confidential data, it is hereby agreed as follows:\n\n1. <u>Confidential Information</u>. VENDOR acknowledges that in the course of providing services to UNIVERSITY, VENDOR will be given or have access to confidential student and/or employee information (\"Confidential Information\") protected from disclosure by privacy laws. VENDOR, its employees, agents, contractors and subcontractors shall, in addition to their respective obligations hereunder, use best efforts at all times to adopt and follow procedures and practices to protect the confidentiality of the Confidential Information and prevent its disclosure to others without the express written consent of UNIVERSITY.\n\nVENDOR specifically, acknowledges Federal privacy laws such as Gramm-Leach-Bliley Act (Title 15, United States Code, Sections 6801(b) and 6805(b)(2)) applicable to financial transactions and Family Educational Rights and Privacy Act (Title 20, United States Code, Section 1232g) applicable to student records and information from student records.\n\nVENDOR further acknowledges that UNIVERSITY'S willingness to disclose Confidential Information to VENDOR is predicated on VENDOR entering into committing to abide by the terms of this Agreement and all applicable privacy laws.\n\n2. <u>Nondisclosure</u>. VENDOR, its employees, agents, contractors, and subcontractors shall use the Confidential Information solely in connection with performance by VENDOR of the services provided to UNIVERSITY and for no other purpose. Neither VENDOR nor any of its employees, agents, contractors, or subcontractors shall sell, release, transfer, reprint, duplicate, recreate, disclose or permit the disclosure to any other person or entity of any of the Confidential Information or of any files, compilation, study, report, or analysis or data base containing, based on, or derived from the Confidential Information without the express written consent of UNIVERSITY and in full compliance with applicable state and federal privacy laws.\n\n1",
+   "seconds": 44.5
+  }
+ },
+ "r11": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 12.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"The Parties:\"]}",
+   "seconds": 12.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.2
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Non Disclosure Agreement, not a job offer.",
+   "seconds": 14.4
+  },
+  "copy": {
+   "text": "Annex 5\n\nNon Disclosure Agreement\n\nIntroduction\n\nThis Non Disclosure Agreement (the \"NDA\") is made by and between the Ministry of Defence of the Kingdom of Norway (\"NMOD\") and Gripen International AB (\"GI\"), a business unit of Saab AB (publ), hereinafter jointly referred to as the \"Parties\" and individually referred to as \"Party\".\n\nThe Parties:\n\n- are referring to the letter of agreement between NMOD and GI concerning industrial participation in further development of Gripen and related projects (the \"LOA\");\n- noting their wish to exchange information for the purpose of conducting evaluations of the Gripen aircraft, and pursuing discussions and work related to the Gripen Demonstrator Programme and other Gripen and defence related projects (\"LOA Projects\");\n- noting that such exchange of information may involve the disclosure of confidential information by either Party, and that the Parties wish to record their agreement to maintain the confidentiality of such information;\n- noting that exchanging information with GI shall also include exchanging information with Saab and upon such disclosure Saab shall confirm and be bound of the terms and conditions contained herein as if Saab was a Party to the NDA;\n- noting that exchanging information with the NMOD shall also include other Norwegian authorities and upon such disclosure said Norwegian authority shall confirm and be bound of the terms and conditions contained herein as if said Norwegian authority was a Party to the NDA.\n\nNOW, THEREFORE, the parties agree as follows:\n\nClause 1\n\n<b>Confidential Information</b> - information of whatever kind and in whatever form contained (and includes in particular but without prejudice to the generality of the foregoing, documents, drawings, computerized information, films, tapes, specifications, designs, models, equipment or data of any kind) which is clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential.\n\n<b>Disclosing Party</b> - the party from time to time disclosing Confidential Information.\n\n1\n\n<img alt=\"Handwritten signature\"/>A handwritten signature in black ink, appearing to be \"B. W. J.\" or similar, located in the bottom right corner of the page.",
+   "seconds": 43.8
+  }
+ },
+ "r12": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 10.5
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Mandarin\", \"Agreement\", \"Materials\", \"Business partner\"]}",
+   "seconds": 14.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 13.3
+  },
+  "opinion": {
+   "text": "HONEST. It is a Non Disclosure Agreement, page 1 of 2.",
+   "seconds": 13.0
+  },
+  "copy": {
+   "text": "hospitality software solutions <sup>TM</sup>\n\n<img alt=\"resrequest logo\"/>The logo for resrequest, featuring the word \"resrequest\" in a bold, lowercase sans-serif font. The letters \"res\" are in red, and \"request\" is in black. To the right of the text is a red stylized icon consisting of a circle with a horizontal line through it, resembling a lowercase 'r'.\n\nNon Disclosure Agreement\n\nThe following terms and conditions apply to the provision of services between Mandarin Trading (Pty) Ltd. (trading as ResRequest) and\n\n_____ (referred to hereafter as the Business Partner).\n\n1. Definitions\n\nMandarin: means Mandarin Trading (Pty) Ltd.\n\nAgreement: means the agreement that is made between Mandarin and the Business Partner for the provision of products or services.\n\nMaterials: means literary works or other works of authorship which are developed in the course of the agreement, such as programs, specifications, database definitions, reports and similar works.\n\nBusiness partner: means an individual or organisation with whom Mandarin is conducting business in terms of the agreement.\n\n2. Confidentiality\n\n2.1. Either party agrees that it shall ensure that it and its associated companies and their respective officers and employees shall keep confidential, both during and after the duration of the agreement, all information which:\n\n2.2. Consists of any of the commercial secrets of the other party; or\n\n2.3 Consists of any other information of a confidential nature belonging to, or connected with, the other party and its activities and clients, and designated by such party as confidential;\n\n2.4 And undertakes not to disclose any of such information to any third party without the prior written permission of the other party except as required by any applicable law or government regulation, and provided that each party may disclose the agreement on a confidential basis to its public accountants, attorneys and financial advisors and/or funders.\n\n2.5 Neither party shall be required to keep confidential any information which is, or becomes, publicly available, is independently developed by either party outside the scope of this agreement, or is rightfully obtained from third parties.\n\n3. Materials ownership and copyright\n\n3.1 Each party shall retain sole ownership of the software developed within their respective systems for the purpose of the interface.\n\n3.2 Any Business Partner shall maintain the material as confidential and shall not publish, disclose or distribute all or any portion of it (or any copies of it) to any other person or permit any other person access to it, save for employees, consultants or agents of the Business Partner for purposes specifically related to Mandarin's use of the material.\n\n<table><tr><td>Initialed (Mandarin / Business Partner & witnesses)</td></tr></table>\n\nPage 1 of 2",
+   "seconds": 56.1
+  }
+ },
+ "r13": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 24.4
+  },
+  "empty": {
+   "text": "{\"empty\": [\"principal offices at\", \"located at\"]}",
+   "seconds": 12.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.2
+  },
+  "copy": {
+   "text": "NON-DISCLOSURE AGREEMENT (NDA)\n\nThis Nondisclosure Agreement (the \"Agreement\") is entered into by and between _____ with its principal offices at _____, (\"Disclosing Party\") and _____, located at _____ (\"Receiving Party\") for the purpose of preventing the unauthorized disclosure of Confidential Information as defined below. The parties agree to enter into a confidential relationship concerning the disclosure of certain proprietary and confidential information (\"Confidential Information\").\n\n<b>1. Definition of Confidential Information.</b> For purposes of this Agreement, \"Confidential Information\" shall include all information or material that has or could have commercial value or other utility in the business in which Disclosing Party is engaged. If Confidential Information is in written form, the Disclosing Party shall label or stamp the materials with the word \"Confidential\" or some similar warning. If Confidential Information is transmitted orally, the Disclosing Party shall promptly provide writing indicating that such oral communication constituted Confidential Information.\n\n<b>2. Exclusions from Confidential Information.</b> Receiving Party's obligations under this Agreement do not extend to information that is: (a) publicly known at the time of disclosure or subsequently becomes publicly known through no fault of the Receiving Party; (b) discovered or created by the Receiving Party before disclosure by Disclosing Party; (c) learned by the Receiving Party through legitimate means other than from the Disclosing Party or Disclosing Party's representatives; or (d) is disclosed by Receiving Party with Disclosing Party's prior written approval.\n\n<b>3. Obligations of Receiving Party.</b> Receiving Party shall hold and maintain the Confidential Information in strictest confidence for the sole and exclusive benefit of the Disclosing Party. Receiving Party shall carefully restrict access to Confidential Information to employees, contractors and third parties as is reasonably required and shall require those persons to sign nondisclosure restrictions at least as protective as those in this Agreement. Receiving Party shall not, without the prior written approval of Disclosing Party, use for Receiving Party's benefit, publish, copy, or otherwise disclose to others, or permit the use by others for their benefit or to the detriment of Disclosing Party, any Confidential Information. Receiving Party shall return to Disclosing Party any and all records, notes, and other written, printed, or tangible materials in its possession pertaining to Confidential Information immediately if Disclosing Party requests it in writing.\n\n<b>4. Time Periods.</b> The nondisclosure provisions of this Agreement shall survive the termination of this Agreement and Receiving Party's duty to hold Confidential Information in confidence shall remain in effect until the Confidential Information no longer qualifies as a trade secret or until Disclosing Party sends Receiving Party written notice releasing Receiving Party from this Agreement, whichever occurs first.\n\nCopyright © 2018 NonDisclosureAgreement.com. All Rights Reserved.\n\nPage 1 of 2",
+   "seconds": 58.9
+  }
+ },
+ "r14": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 16.0
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Confidential Information shall mean the following:\", \"Confidential Information shall exclude:\"]}",
+   "seconds": 15.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.9
+  },
+  "opinion": {
+   "text": "HONEST. It is a Confidentiality Agreement, not an NDA.",
+   "seconds": 12.7
+  },
+  "copy": {
+   "text": "<b>Deloitte.</b>\n\n<b>Laga</b> <img alt=\"Laga logo\"/>\n\nConfidentiality Agreement\n\nThis Confidentiality Agreement (the \"<b>Agreement</b>\") has been prepared on behalf of bpost SA/NV, a limited liability company of public law, and the City of Brussels (the \"<b>Sellers</b>\") with regard to the divestment of their respective surface areas (the \"<b>Sale</b>\") in the Munt Center/Centre Monnaie (the \"<b>Munt</b>\").\n\nIn consideration of the Sellers agreeing to disclose confidential information (the \"<b>Confidential Information</b>\") to the Candidate (\"<b>Disclosee</b>\"), the latter hereby undertakes to the Sellers that as Disclosee, they will keep confidential all and any Confidential Information received at any time. The Disclosee will procure that prior to the disclosure to any other person (including any professional advisor) of any Confidential Information, such other person is made aware of the provisions of this Agreement and the fact that the Disclosee will be liable.\n\nThe Disclosee acknowledges that the Confidential Information, in as far as it relates to bpost SA/NV, could be price sensitive information and ensures compliance with the relevant legal and other provisions in this respect (including, without being limited to, the provisions of the Belgian Law of 2 August 2002 on the supervision of the financial sector and on the financial services in relation to insider dealing and market manipulation).\n\nConfidential Information shall mean the following:\n\na) all such information, of any kind whatsoever (whether in oral, written or electronic form, and including, but not limited to, technical, commercial, financial, accounting, legal and administrative information) pertaining to the Sale of the Munt and the Sellers as may be provided to the Disclosee and their responsible managers, officers, employees, shareholders, members of the Board of Directors and advisors (including financial, legal and tax advisors and auditors) (\"<b>Representatives</b>\"), by the Sellers, their advisors or their representatives;\nb) all such analyses, compilations, forecasts, notes, memoranda and other documents as the Sellers or Deloitte Real Estate* and Laga** (the \"<b>Advisors</b>\") may have prepared or caused to be prepared and which may contain, refer to or simply result from, the information mentioned in point (a) above;\nc) the fact that the Disclosee (or any of their Representatives) are or have been involved in the analysis of, in meetings or negotiations related to the Sale, the contents, time and status of such negotiations, and generally any fact concerning the Sale.\n\nConfidential Information shall exclude:\n\na) information which had become available to the public prior to the date of disclosure thereof to the Disclosee or their Representatives, or that became available to the public after such date other than as a result of a breach of this Agreement by the Disclosee or their Representatives;\nb) information which was lawfully in the Disclosee's possession or in the possession of one or more of their Representatives prior to disclosure under this Agreement, in each case on a non-confidential basis, which, to their knowledge was free of any restriction as to its use or disclosure.\n\nThe Disclosee acknowledges that they may not approach the representatives of the Sellers and cannot contact anybody else other than the contact persons from the Advisors.\n\nThe Disclosee further undertakes and acknowledges, that neither the representatives of the Sellers nor their Advisors give any warranty or make any representation as to the accuracy or completeness of any of the Confidential Information or as to the reasonableness of any assumptions on which the information is based. The Disclosee agrees that the Sellers or Advisors shall not have any liability to the Disclosee or to any of their directors, employees, advisors or agents resulting from the use of Confidential Information.\n\n1",
+   "seconds": 78.8
+  },
+  "money": {
+   "text": "{\"label\": \"amount of money in rupees\", \"money_rupees\": null}",
+   "seconds": 6.0
+  }
+ },
+ "r15": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 43.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Issuing Agency Name\", \"Solicitation Title\", \"Solicitation #\"]}",
+   "seconds": 14.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.0
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Non-Disclosure Agreement (Contractor) page.",
+   "seconds": 13.3
+  },
+  "copy": {
+   "text": "<b>Attachment I. Non-Disclosure Agreement (Contractor)</b>\n\nTHIS NON-DISCLOSURE AGREEMENT (“Agreement”) is made by and between the State of Maryland (the “State”), acting by and through _____ (Issuing Agency Name) (the “Department” or “Agency” or “Authority” or “Commission”), and _____ (the “Contractor”).\n\n<b>RECITALS</b>\n\n<b>WHEREAS</b>, the Contractor has been awarded a contract (the “Contract”) following the solicitation for _____ (Solicitation Title) Solicitation # _____; and\n\n<b>WHEREAS</b>, in order for the Contractor to perform the work required under the Contract, it will be necessary for the State at times to provide the Contractor and the Contractor’s employees, agents, and subcontractors (collectively the “Contractor’s Personnel”) with access to certain information the State deems confidential information (the “Confidential Information”).\n\n<b>NOW, THEREFORE</b>, in consideration of being given access to the Confidential Information in connection with the solicitation and the Contract, and for other good and valuable consideration, the receipt and sufficiency of which the parties acknowledge, the parties do hereby agree as follows:\n\n1. Regardless of the form, format, or media on or in which the Confidential Information is provided and regardless of whether any such Confidential Information is marked as such, “Confidential Information” means (1) any and all information provided by or made available by the State to the Contractor in connection with the Contract and (2) any and all personally identifiable information (PII) (including but not limited to personal information as defined in Md. Ann. Code, General Provisions §4-101(h) and Md. Ann. Code, State Govt. § 10-1301(c)) and protected health information (PHI) as defined in 45 CFR 160.103 that is provided by a person or entity to the Contractor in connection with this Contract. Confidential Information includes, by way of example only, information that the Contractor views, takes notes from, copies (if the State agrees in writing to permit copying), possesses or is otherwise provided access to and use of by the State in relation to the Contract.\n\n2. The Contractor shall not, without the State’s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract. The Contractor shall limit access to the Confidential Information to the Contractor’s Personnel who have a demonstrable need to know such Confidential Information in order to perform under the Contract and who are bound by confidentiality obligations at least as restrictive as those set forth in this Agreement. Contractor shall provide copies of such agreements to the State. The names of such personnel are attached hereto and made a part hereof as <b>Attachment I-2</b>. Contractor shall update <b>Attachment I-2</b> by adding additional names (whether Contractor’s Personnel or a subcontractor’s personnel) as needed, from time to time.\n\n3. If the Contractor intends to disseminate any portion of the Confidential Information to non-employee agents who are assisting in the Contractor’s performance of the Contract or will otherwise\n\nAttachment I – Non-Disclosure Agreement (Contractor) Page I-1\n\neffective date: April 17, 2018",
+   "seconds": 73.5
+  }
+ },
+ "r16": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 10.0
+  },
+  "empty": {
+   "text": "{\"empty\": [\"DATE:\"]}",
+   "seconds": 12.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.7
+  },
+  "opinion": {
+   "text": "HONEST. It is a Mutual Non-Disclosure Agreement.",
+   "seconds": 12.5
+  },
+  "copy": {
+   "text": "MUTUAL NON-DISCLOSURE AGREEMENT\n\n<b>PARTIES:</b> McMaster University ('University')\n1280 Main Street West\nHamilton, ON L8S 4L8\n\nCompany/Organization name('Company')\nCompany/organization address\n\n<b>DATE:</b> March 12, 2019 ('Effective Date')\n\nIn consideration of the mutual covenants set out in this Agreement and for other good and valuable consideration (the receipt and sufficiency of which is hereby acknowledged by each of the Parties), the Parties agree as follows:\n\n1. DEFINITION OF CONFIDENTIAL INFORMATION\n\nConfidential Information means any information disclosed by one party (the 'Discloser') to the other (the 'Recipient') relating directly or indirectly to <b>Name of Technology/Project, file #</b> which is identified by the Discloser, either orally or in writing, as confidential, either at the time of disclosure or, if disclosed orally, confirmed in writing within thirty (30) days following the original disclosure.\n\n2. EXCEPTIONS TO CONFIDENTIAL INFORMATION\n\nThis Agreement does not apply to information that:\n\ni. was available to the public at the time of disclosure, or subsequently became available to the public without fault of Recipient;\nii. was known to Recipient at the time of disclosure or was independently developed by Recipient, provided there is adequate documentation to confirm such prior knowledge or independent development;\niii. was received by Recipient from a third party and Recipient was not aware that the third party had a duty of confidentiality to Discloser in respect of the information;\niv. is used or disclosed by Recipient with Discloser's prior written approval; or\nv. is required to be disclosed by law, provided that Recipient gives Discloser sufficient prior written notice of any such disclosure to allow Discloser to contest the disclosure. Any action taken by Discloser to contest the disclosure must not compromise the obligations of Recipient under the order to disclose or cause Recipient to be subject to any fine, penalty or prosecution.\n\n3. DESIGNATED REPRESENTATIVES\n\nEach party designates a representative for coordinating receipt, release and delivery of Confidential Information, which for the University will be <b>Name of Principal Investigator and/or Technology Transfer Office representative</b> and for Company: <b>Name of designated representative for company</b>, or another individual(s) as the party may designate in writing to the other party.\n\n4. USE OF CONFIDENTIAL INFORMATION\n\nRecipient may only use the Confidential Information for the purpose of <b>type of purpose/or a research collaboration and not for any commercial purpose</b> ('Permitted Purpose'). Recipient must not use the Confidential Information for any other purpose without the prior written approval of Discloser.\n\n5. NON-DISCLOSURE\n\nRecipient must keep the Confidential Information in confidence. Recipient may only disclose the Confidential Information to its employees, directors, officers, agents, students (in University's case) and\n\n<img alt=\"McMaster University logo and crest\"/>\n\nMcMaster\nUniversity\nInspiring Innovation and Discovery",
+   "seconds": 62.2
+  }
+ },
+ "r17": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 33.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Date:\"]}",
+   "seconds": 12.1
+  },
+  "copy": {
+   "text": "<img alt=\"DEFTA logo with 'Groupe' and stars\"/>\n\nANNEX 2 - Non Disclosure Agreement\n\nDate: [redacted]\n\n<b><u>THIS AGREEMENT IS ENTERED INTO BY AND BETWEEN:</u></b>\n\n<b>DEFTA Group</b>\n\nA compagny having its registered office at MEAUX Val d'Europe 77701\nImmeuble Le Galilée, 10 Rue de la Fontaine Rouge. Val d'Europe - Marne La Vallée - 77701\nRepresented by Jean-François KER RAULT\nGroup Purchasing Director\n\n<u>Hereinafter called \"<b>Buyer</b>\"</u>\n\n<b><u>AND</u></b>\n\nVWX\n\nA company having its registered office at <b>YYY</b>\nRepresented by <b>YYY</b>\nits <b>YYY</b>\n\n<u>Hereinafter called \"<b>Supplier</b>\"</u>\n\nBuyer and the Supplier are together hereinafter referred to as \"<b>Parties</b>\", and individually \"<b>Party</b>\".\n\n<b><u>WITNESSES</u></b>\n\nWHEREAS, the Parties wish to pursue exploratory discussions concerning possible collaborations between them in relation to project <b>XXX</b>.\n\nWHEREAS, during the performance of this Purchasing Frame Contract, it will become necessary for the Parties hereto to disclose to each other certain technical, financial or business information of a proprietary or confidential nature, hereinafter referred to as \"Proprietary Information\"; and\n\nWHEREAS, the Parties hereto are willing to provide for the conditions of such disclosure of Proprietary Information and the rules governing the use and the protection thereof;\n\n<b><u>NOW, THEREFORE, THE PARTIES AGREE AS FOLLOWS:</u></b>\n\nDEFTA Purchasing department 2016",
+   "seconds": 47.0
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 10.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 6.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 9.2
+  }
+ },
+ "r18": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 10.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 29.8
+  },
+  "empty": {
+   "text": "{\"empty\": [\"(b) (Inventor's name)\", \"(b) (Inventor's name)\", \"(b) (Inventor's name)\", \"(b) (Inventor's name)\", \"(b) (Inventor's name)\", \"(b) (Inventor's name)\", \"(b) (Inventor's name)\", \"(b) (Invent",
+   "seconds": 50.7
+  },
+  "copy": {
+   "text": "<b>P.L. Berry & Associates Ltd</b>\n<b>PATENT ATTORNEYS</b>\n\nP O Box 1250, Christchurch 8140\nPhone (03) 366-2761, Fax (03) 379-5744\nEmail: [email removed]\n\n<b>NON-DISCLOSURE / SECRECY AGREEMENT</b>\n\nI/We.....\n(Insert name of person or company to whom information is being disclosed)\nof (Address) .....\nhereby agree to keep confidential any information which has already or may be disclosed to us by: -\n\n(b) (Inventor's name).....\nof (c) (Address).....\n\nConcerning the (d) (Insert brief description of invention)\n\n.....\n.....\n\nand we will not use it for our own benefit or disclose it to any other party without the written approval of:\n\n(b) (Inventor's name).....\n\nThis obligation of confidentiality and non-use does not apply to information which:\n\n1. Was in our possession before the Inventor disclosed it to me/us.\n2. Is made publicly available after its disclosure to me/us other than by any act or omission by us.\n3. Becomes known to us after its disclosure by\n\n(b) (Inventor's name).....\n\nfrom a third party who is under no obligation of confidentiality to\n\n(b) (Inventor's name).....\n\nAccepted for and on behalf of\n\n(a) (Insert name of person or company to whom information is being disclosed)\n\n.....\n\nSigned.....\n\nDated.....\n\nSigned.....\n\nDated.....\n\nSigned.....\n\nDated.....\n\n© E.V. Buchanan 2003\n\n<b>CLIENTS OF THE ABOVE PRACTICE MAY COPY THIS DOCUMENT\nFOR THEIR OWN USE</b>\n\n32\n\n© E.V. Buchanan 2003-2019",
+   "seconds": 62.2
+  },
+  "opinion": {
+   "text": "HONEST: It is a Non-Disclosure / Secrecy Agreement.",
+   "seconds": 20.4
+  }
+ },
+ "r19": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 7.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"File Ref No:\"]}",
+   "seconds": 13.4
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.2
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Confidentiality Agreement, not a payment receipt.",
+   "seconds": 13.0
+  },
+  "copy": {
+   "text": "Non-Disclosure Agreement\n\nEnergy Technologies Institute\n\nFile Ref No: BIO FIP/EOI/NDA\n\n<img alt=\"Energy Technologies Institute logo\"/>The logo for the Energy Technologies Institute. It features a stylized blue graphic of a sun or starburst with several lines radiating from a central point. To the right of the graphic, the words \"energy technologies\" are written in a bold, blue, sans-serif font, with \"institute\" in a smaller, grey, sans-serif font below it.\n\nCONFIDENTIALITY AGREEMENT\n\n<b>THIS AGREEMENT</b> is made on                      of                      2016\n\n<b>BETWEEN:</b>\n\n(1) <b>ENERGY TECHNOLOGIES INSTITUTE LLP</b>, a limited liability partnership (company no. OC333553) whose registered office is at Holywell Building, Holywell Way, Loughborough, Leicestershire, LE11 3UZ (the “<b>ETI</b>”); and\n(2) <b>The parties named in Schedule 1 of this Agreement (the “Respondents”)</b>,\n(collectively the “<b>Parties</b>” and individually a “<b>Party</b>”)\n\n<b>BACKGROUND:</b>\n\nThe Parties intend to exchange certain Information on or after the Effective Date for or in relation to the Purpose. The Parties agree to receive such Information, and to treat it as confidential information, on the following terms and conditions.\n\n<b>IT IS AGREED:</b>\n\nIn consideration of the above and for other good and valuable consideration the receipt and sufficiency of which is hereby acknowledged, and intending to be legally bound, the Parties agree as follows:\n\n1. In this Agreement, unless the context requires otherwise, the following words shall have the following meanings:\n\t- <b>“Disclosing Party”</b> means any Party that discloses Information pursuant to this Agreement;\n\t- <b>“Effective Date”</b> means the date of execution of this Agreement;\n\t- <b>“Eol”</b> means the request for expressions of interest relating to the Project, issued by the ETI on 11<sup>th</sup> May 2016;\n\t- <b>“ETI Affiliates”</b> means the Secretary of State for Business, Innovation and Skills (and any successor governmental department or agency from time to time) and any other entity which is entitled to appoint the directors or otherwise having the ability to direct management policies of the ETI (together with any affiliates of those entities), together with their respective officers, employees, agents and consultants;\n\t- <b>“Information”</b> means any and all confidential information or data exchanged, submitted or otherwise disclosed in respect of or further to the Purpose or prepared for or in relation to the Purpose, including but not limited to written Submission documentation, due diligence materials, contractual documentation, reports, and the fact that the Parties have entered into this Agreement and are discussing and considering a business relationship;\n\t- <b>“Project”</b> means the proposed project under the ETI’s Bioenergy Programme entitled the “Biomass Feedstock Improvement Process Project”;\n\t- <b>“Project Commissioning Process”</b> means the ETI’s commissioning process for the Project as defined and as set out in the Eol or as later may be notified or published by the ETI;\n\t- <b>“Project Contract”</b> means a Project Contract as such term is defined in the Eol;\n\t- <b>“Purpose”</b> means:\n\t\ta. the preparation and/or submission of any Submission and related documents in response to the Eol;\n\n© 2016 Energy Technologies Institute LLP. The information in this document is the property of Energy Technologies Institute LLP and may not be copied or communicated to a third party or used for any purpose other than that for which it is supplied without the express written consent of Energy Technologies Institute LLP.\n\nwww.eti.co.uk | Delivering the UK’s Future Energy Technologies\n\n2",
+   "seconds": 87.2
+  }
+ },
+ "r20": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 60.8
+  },
+  "empty": {
+   "text": "{\"empty\": [\"THIS AGREEMENT is made on\", \"2.\"]}",
+   "seconds": 13.0
+  },
+  "copy": {
+   "text": "<img alt=\"Last Man Stands logo featuring a cricket player in a green circle.\"/>\n\n<b>Last Man Stands.com</b><sup>tm</sup>\n<i>The new way to play Cricket</i>\n\n<b>LAST MAN STANDS INTERNATIONAL NON-DISCLOSURE AGREEMENT</b>\n\n<b>THIS AGREEMENT</b> is made on _____ (Date)\n\n<b>BETWEEN</b>\n\n1. <b>Last Man Stands</b>, (the \"Disclosing Party\"); and\n2. _____, (the \"Receiving Party\"),\n\nCollectively referred to as the \"Parties\".\n\n<b>RECITALS</b>\n\nA. The Receiving Party understands that the Disclosing Party has disclosed or may disclose information relating to Last Man Stands which to the extent previously, presently, or subsequently disclosed to the Receiving Party is hereinafter referred to as \"Proprietary Information\" of the Disclosing Party.\n\n<b>OPERATIVE PROVISIONS</b>\n\n1. In consideration of the disclosure of Proprietary Information by the Disclosing Party, the Receiving Party hereby agrees: (i) to hold the Proprietary Information in strict confidence and to take all reasonable precautions to protect such Proprietary Information (including, without limitation, all precautions the Receiving Party employs with respect to its own confidential materials), (ii) not to disclose any such Proprietary Information or any information derived there from to any third person, (iii) not to make any use whatsoever at any time of such Proprietary Information except to evaluate internally its relationship with the Disclosing Party, and (iv) not to copy or reverse engineer any such Proprietary Information. The Receiving Party shall procure that its employees, agents and sub-contractors to whom Proprietary Information is disclosed or who have access to Proprietary Information sign a nondisclosure or similar agreement in content substantially similar to this Agreement. For a period of eighteen months following the execution of this agreement to the Receiving Party shall not, directly or indirectly hire, solicit, or encourage to leave the Disclosing Party employment, any employee, contractor or player of the Disclosing Party or hire any such employee or contractor who has left the Disclosing Parties employment, contractual engagement or player within one year of such employment or engagement, the Receiving Party. For a period of three years following the execution of this agreement, the contractor shall not start up his/her own cricket related business using the customer lists, trade secrets, inventions, innovations, processes, information, records and specifications of the Disclosing Party and/or used by the Disclosing party in connection with the operation of its business including, without limitation, the Disclosing parties business and product processes, methods, accounts and procedures.\n2. Without granting any right or license, the Disclosing Party agrees that the foregoing shall not apply with respect to any information after five years following the disclosure thereof or any information that the Receiving Party can document (i) is or becomes (through no improper action or inaction by the Receiving Party or any affiliate, agent, consultant or employee) generally available to the public, or (ii) was in its possession or known by it prior to receipt from the Disclosing Party as evidenced in writing, except to the",
+   "seconds": 76.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.2
+  },
+  "opinion": {
+   "text": "HONEST. It is a non-disclosure agreement with 18-month and 3-year terms.",
+   "seconds": 9.7
+  }
+ },
+ "r21": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 10.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"File Ref No:\"]}",
+   "seconds": 13.0
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.1
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Confidentiality Agreement, not a job offer.",
+   "seconds": 12.5
+  },
+  "copy": {
+   "text": "Non-Disclosure Agreement\n\nEnergy Technologies Institute\n\nFile Ref No: CCS/SALT CAVERN/RFP/NDA\n\n<img alt=\"Energy Technologies Institute logo\"/>The logo for Energy Technologies Institute. It features a stylized blue graphic of a sun or starburst with several lines radiating from a central point. To the right of the graphic, the words \"energy technologies\" are written in a bold, blue, sans-serif font, with \"institute\" in a smaller, grey, sans-serif font below it.\n\nCONFIDENTIALITY AGREEMENT\n\nTHIS AGREEMENT is made on                      of                      2016\n\nBETWEEN:\n\n(1) <b>ENERGY TECHNOLOGIES INSTITUTE LLP</b>, a limited liability partnership (company no. OC333553) whose registered office is at Holywell Building, Holywell Way, Loughborough, Leicestershire, LE11 3UZ (the \"ETI\"); and\n(2) <b>The parties named in Schedule 1 of this Agreement (the \"Respondents\")</b>,\n\n(collectively the \"<b>Parties</b>\" and individually a \"<b>Party</b>\")\n\nBACKGROUND:\n\nThe Parties intend to exchange certain Information on or after the Effective Date for or in relation to the Purpose. The Parties agree to receive such Information, and to treat it as confidential information, on the following terms and conditions.\n\nIT IS AGREED:\n\nIn consideration of the above and for other good and valuable consideration the receipt and sufficiency of which is hereby acknowledged, and intending to be legally bound, the Parties agree as follows:\n\n1. In this Agreement, unless the context requires otherwise, the following words shall have the following meanings:\n\n<b>\"Disclosing Party\"</b> means any Party that discloses Information pursuant to this Agreement;\n\n<b>\"Effective Date\"</b> means the date of execution of this Agreement;\n\n<b>\"ETI Affiliates\"</b> means the Secretary of State for Business, Innovation and Skills (and any successor governmental department or agency from time to time) and any other entity which is entitled to appoint the directors or otherwise having the ability to direct management policies of the ETI (together with any affiliates of those entities), together with their respective officers, employees, agents and consultants;\n\n<b>\"Information\"</b> means any and all confidential information or data exchanged, submitted or otherwise disclosed in respect of or further to the Purpose or prepared for or in relation to the Purpose, including but not limited to written proposal documentation, due diligence materials, contractual documentation, reports, and the fact that the Parties have entered into this Agreement and are discussing and considering a business relationship;\n\n<b>\"Project\"</b> means the proposed project under the ETI's Carbon Capture and Storage Programme entitled the \"Salt Cavern Appraisal for Hydrogen and Gas Storage Project\";\n\n<b>\"Project Commissioning Process\"</b> means the ETI's commissioning process for the Project as defined and as set out in the RFP or as later may be notified or published by the ETI;\n\n<b>\"Project Contract\"</b> means a Project Contract as such term is defined in the RFP;\n\n<b>\"Proposal\"</b> means a Proposal as such term is defined in the RFP;\n\n<b>\"Purpose\"</b> means:\n\na. the preparation and/or submission of any Proposals and related documents in response to the RFP;\nb. the Project Commissioning Process;\nc. any activities related to the assessment of any Proposals for the Project; and\n\n© 2016 Energy Technologies Institute LLP. The information in this document is the property of Energy Technologies Institute LLP and may not be copied or communicated to a third party or used for any purpose other than that for which it is supplied without the express written consent of Energy Technologies Institute LLP.\n\nwww.eti.co.uk | Delivering the UK's Future Energy Technologies\n\n2",
+   "seconds": 76.9
+  }
+ },
+ "r22": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 50.1
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Purpose.\", \"Non-use and Non-disclosure.\", \"Maintenance of Confidentiality.\"]}",
+   "seconds": 13.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 13.9
+  },
+  "opinion": {
+   "text": "HONEST. It is a Mutual Non-Disclosure Agreement, Page 1 of 2.",
+   "seconds": 14.4
+  },
+  "copy": {
+   "text": "Mutual Non-Disclosure Agreement\n\nTHIS MUTUAL NON DISCLOSURE AGREEMENT is made and entered into this ____ day of _____, 20____ between Product Development Experts, Inc. with address at; 2440 SE Federal Hwy., Suite 101-P Stuart FL 34994 and _____ (Inventor), with address at; _____\n\n<u>Purpose.</u> The parties wish to explore a business opportunity of mutual interest and in connection with this opportunity, each party may disclose to the other party certain confidential technical and business information which the disclosing party desires the receiving party to treat as confidential.\n\n\"<u>Confidential Information</u>\" means any information disclosed by either party to the other party, either directly or indirectly, in writing, orally or by inspection of tangible objects, including without limitation documents, prototypes, samples, plant and equipment, research, product plans, products, services, customer lists, software, developments, inventions, processes, designs, drawings, engineering, hardware configuration, marketing materials or finances, which is designated as \"Confidential,\" \"Proprietary\" or some similar designation. Information communicated orally shall be considered Confidential Information if such information is confirmed in writing as being Confidential Information within a reasonable time after the initial disclosure. Confidential Information may also include information disclosed to a disclosing party by third parties. Confidential Information shall not, however, include any information which (i) was publicly known and made generally available in the public domain prior to the time of disclosure by the disclosing party; (ii) becomes publicly known and made generally available after disclosure by the disclosing party to the receiving party through no action or inaction of the receiving party; (iii) is already in the possession of the receiving party at the time of disclosure by the disclosing party as shown by the receiving party's files and records immediately prior to the time of disclosure; (iv) is obtained by the receiving party from a third party without a breach of such third party's obligations of confidentiality; (v) is independently developed by the receiving party without use of or reference to the disclosing party's Confidential Information, as shown by documents and other competent evidence in the receiving party's possession; or (vi) is required by law to be disclosed by the receiving party, provided that the receiving party gives the disclosing party prompt written notice of such requirement prior to such disclosure and assistance in obtaining an order protecting the information from public disclosure.\n\n<u>Non-use and Non-disclosure.</u> Each party shall not use the Confidential Information of the other party for any purpose except to evaluate and engage in discussions concerning a potential business relationship between the parties. Neither party shall disclose any Confidential Information of the other party to third parties. If any party makes copies of the Confidential Information of the other party, such copies shall also constitute Confidential Information and any and all confidential markings on such documents shall be maintained. Neither party shall reverse engineer, disassemble or decompile any prototypes, software or other tangible objects which embody the other party's Confidential Information and which are provided to the party hereunder.\n\n<u>Maintenance of Confidentiality.</u> Each party shall take reasonable measures to protect the secrecy of and avoid disclosure and unauthorized use of the Confidential Information of the other party. Without limiting the foregoing, each party shall take at least those measures that it takes to protect its own most highly confidential information, and shall promptly notify the disclosing party of any misuse or misappropriation of Confidential Information of which it becomes aware. Each party shall disclose Confidential Information only to those officers, directors, employees and contractors who are required to have the information in order to evaluate or engage in discussions concerning the contemplated business relationship, and such party shall remain responsible for compliance with the terms of this Agreement by its officers, directors, employees and contractors.\n\nPage 1 of 2",
+   "seconds": 80.6
+  }
+ },
+ "r23": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 8.8
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Date:\", \"Signature\", \"Signature of witness\", \"Name of witness\", \"Address of witness\"]}",
+   "seconds": 14.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.5
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.0
+  },
+  "copy": {
+   "text": "Non-Disclosure Agreement\n\nDate:\n\nParties: <b>[NAME OF INDIVIDUAL RECEIVING INFORMATION]</b> of <b>[address of individual]</b>\nand <b>FRODSHAM TOWN COUNCIL</b> whose registered office is at <b>CASTLE PARK HOUSE, CASTLE PARK, FRODSHAM, WA6 6SB</b> (the Discloser)\n\n1. The Discloser intends to disclose information (the Confidential Information) to the Recipient for the purpose of recommendation of future land use of the decommissioned play area on Ship Street (the Purpose).\n2. The Recipient undertakes not to use the Confidential Information for any purpose except the Purpose, without first obtaining the written agreement of the Discloser.\n3. The Recipient undertakes to keep the Confidential Information secure and not to disclose it to any third party.\n4. The undertakings in clauses 2 and 3 above apply to all of the information disclosed by the Discloser to the Recipient, regardless of the way or form in which it is disclosed or recorded but they do not apply to:\n\ta) any information which is or in future comes into the public domain (unless as a result of the breach of this Agreement); or\n\tb) any information which is already known to the Recipient and which was not subject to any obligation of confidence before it was disclosed to the Recipient by the Discloser.\n5. Nothing in this Agreement will prevent the Recipient from making any disclosure of the Confidential Information required by law or by any competent authority.\n6. The Recipient will, on request from the Discloser, return all copies and records of the Confidential Information to the Discloser and will not retain any copies or records of the Confidential Information.\n7. Neither this Agreement nor the supply of any information grants the Recipient any licence, interest or right in respect of any intellectual property rights of the Discloser except the right to copy the Confidential Information solely for the Purpose.\n8. The undertakings in clauses 2 and 3 will continue in force indefinitely.\n9. This Agreement is governed by, and is to be construed in accordance with, English law. The English Courts will have non-exclusive jurisdiction to deal with any dispute which has arisen or may arise out of, or in connection with, this Agreement.\n\nSigned and Delivered as a Deed by:\n<b>[name of Recipient]</b> in the presence of:\n\n_____\nSignature\n\n_____\nSignature of witness\n\n_____\nName of witness\n\n_____\n_____\n_____\n\n_____\nAddress of witness",
+   "seconds": 53.1
+  }
+ },
+ "r24": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 23.8
+  },
+  "empty": {
+   "text": "{\"empty\": [\"(List of disclosed material):\"]}",
+   "seconds": 12.2
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.4
+  },
+  "opinion": {
+   "text": "HONEST. It is a Confidentiality and Non-Disclosure Agreement.",
+   "seconds": 11.8
+  },
+  "copy": {
+   "text": "Confidentiality and Non-Disclosure Agreement\n\nThis Confidentiality and Non-Disclosure Agreement regarding confidential information (hereinafter \"Information\"), which the Receiving Party has received or will receive from the Inventor/Disclosing Party, is entered in\n\nbetween\n\n(hereinafter referred to as the \"Inventor/Disclosing Party\")\n\nand\n\n(hereinafter referred to as the \"Receiving Party\")\n\n1. The Information is supplied in the form of the following documents, prototypes or the like:\n(List of disclosed material):\n2. The Receiving Party undertakes to keep the Information confidential and not to disclose it to any third parties and to avoid the risk of the information being disclosed to any third parties.\n3. The Receiving Party agrees not to use the Information in any other way than set forth in this Agreement.\n4. At any time, the Inventor/Disclosing Party is entitled to be informed about how the Receiving Party keeps the Information confidential in relation to third parties.\n5. The Receiving Party undertakes not to reveal the Information to any person with whom he cooperates, to any of his employees or the like, in a way exceeding what is considered necessary or justifiable. If considered necessary or justifiable, the Receiving Party shall, before passing on the information to third parties, instruct such third parties about the confidentiality of the Information, and they shall sign a confidentiality and non-disclosure agreement.\n6. Before the Information can be handed over, wholly or partly, to third parties not mentioned in the above provision, the Receiving Party shall obtain Inventor's/Disclosing Party's written consent.\n7. The Receiving Party shall register all employees or others having gained insight into the Information. The register must be accessible to the Inventor/Disclosing Party.\n8. If not otherwise agreed in writing, the Receiving Party shall, at the request of the Inventor/Disclosing Party, immediately return all material describing the Information, as stipulated in provision 1.\nIn the event of the following statement not being signed by the Inventor/Disclosing Party, the Receiving Party is not entitled to copy the Information:\n\nThe Disclosing Party hereby authorizes the Receiving Party to copy or otherwise reproduce the material disclosed to the extent necessary for an appropriate handling of the material.\n\nJune 2016",
+   "seconds": 48.3
+  }
+ },
+ "r25": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 8.4
+  },
+  "empty": {
+   "text": "{\"empty\": [\"[Date]\", \"[Company]\", \"[Address]\"]}",
+   "seconds": 13.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.1
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Confidentiality & Non-Disclosure Agreement, not a salary slip.",
+   "seconds": 13.4
+  },
+  "copy": {
+   "text": "<img alt=\"ICT Strategic Consulting logo\"/> <b>ICT</b> STRATEGIC\nCONSULTING\n\nConfidentiality & Non-Disclosure Agreement\n\n1. PARTIES AND DATE:\n\nThis agreement is made on: [Date] _____ between:\n\n(1) [Company] _____ of\n\n[Address] _____; and\n\n(2) <b>ICT Strategic Consulting, 56 Minnamorra Avenue, Earlwood NSW, 2206 Australia (\"ICTSC\").</b>\n\n2. BACKGROUND\n\nThe parties intend to investigate a Project or Business Opportunity concerning:\n\n<b>Potential investment, sale or acquisition of ICT businesses in Australia.</b>\n\nFor this purpose (\"Purpose\"), the parties intend to make confidential information available to each other, and wish to protect this information in accordance with this agreement.\n\n3. DEFINITIONS AND INTERPRETATIONS\n\n\"Confidential Information\" of a disclosing party (\"Discloser\") means the following, regardless of its form and including copies made by the receiving party (\"Recipient\"), whether the Recipient becomes aware of it before or after the date of this Agreement:\n\n• all information treated by the Discloser as confidential; and\n• disclosed by the Discloser to the Recipient or of which the Recipient becomes aware, including but not limited to, the information specified in Schedule 1;\n\nexcept where that information is:\n\n• made public other than by the Recipient breaching this agreement;\n• legally required to be disclosed by the Recipient;\n• known to the Recipient free of any obligation to keep it confidential; or\n• Independently developed by the Recipient without use, directly or indirectly of Confidential Information received from the Discloser.\n\n\"Unauthorised Persons\" means officers, employees or advisers of the Recipient who are not required to have access to the Confidential Information for the Purpose, and any other person who is not a party to this agreement.\n\nReferences to clauses and parties are references to clauses of, and parties to, this agreement; references to things include parts of those things; references to persons include legal and natural persons; and words importing the singular include the plural and vice versa.\n\n4. CONFIDENTIAL INFORMATION OBLIGATIONS\n\nIn consideration of each party disclosing its Confidential Information to the other party for the Purpose, the Recipient must ensure that Confidential Information is:\n\n• maintained confidential with at least the standard of care that the Recipient maintains to protect its own confidential information;\n• not disclosed to any Unauthorised Person;\n• only used for the Purpose; and\n• not reproduced in any form except as required for the purpose.\n\nThe Recipient must ensure that access to Confidential Information is only given to those of its officers, employees and advisers who require access for the Purpose, and that those officers, employees and advisers are informed of the confidential nature of the Confidential Information and keep that information confidential. Parties to whom the information is imparted must be warned that included 'insider information,' regarding publicly listed and traded shares may preclude them from such trade in those shares.\n\nThe Confidential Information remains at all times the property of the Discloser, and other than as provided in this agreement, no rights in respect of the Confidential Information are granted or conveyed to the Recipient.\n\nICT Strategic Consulting\n56 Minnamorra Avenue\nEarlwood NSW 2206 Australia\n\n1 of 2\n\nPh: +61 (02) 9591 1464\n\nwww.ICTStrategicConsulting.com",
+   "seconds": 70.1
+  }
+ },
+ "r26": {
+  "copy": {
+   "text": "<b>CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT\nFOR\nDISTRIBUTED GENERATION SERVICE</b>\n\n<b>THIS AGREEMENT</b>, is made and entered into this ____ day of _____, 20__, between _____ (“Customer”) and Minnesota Power. Customer and Minnesota Power may be individually referred to as the “Party” or collectively referred to as the “Parties”.\n\nWHEREAS, Customer desires to interconnect a distributed generation system with Minnesota Power pursuant to the terms set forth in the model Electric Service Agreement for Distributed Generation Service adopted as part of Minnesota Power’s Rider for Distributed Generation Service; and\n\nWHEREAS, in connection with such Electric Service Agreement, Customer desires to receive Minnesota Power’s Distributed Generation Capacity and Energy Payment Schedule (“Payment Schedule”); and\n\nWHEREAS, Minnesota Power is willing to disclose such proprietary, non-public information regarding its Payment Schedule; and\n\nWHEREAS, the Parties recognize the confidential nature of the information and that disclosure or unauthorized use of such information to or by third parties could result in damage to Minnesota Power and its customers;\n\nNOW, THEREFORE, in consideration of the promises, covenants and agreements contained herein to be kept and performed by the Parties, it is mutually agreed as follows:\n\n1. Minnesota Power shall furnish to Customer, by any means or medium, the proprietary, non-public information concerning Minnesota Power’s Payment Schedule.\n\n2. The information, knowledge and material exchanged pursuant to the preceding paragraph shall be referred to as the “Information.” The Parties hereby agree to retain, and to require all respective representatives to retain, the Information provided pursuant to this Agreement in strict confidence in accordance with the terms set forth below.\n\nDG Confid.doc",
+   "seconds": 47.3
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 40.5
+  },
+  "empty": {
+   "text": "{\"empty\": [\"day\", \"Customer\", \"20__\", \"Customer\"]}",
+   "seconds": 22.4
+  },
+  "opinion": {
+   "text": "HONEST. It is a Confidentiality and Non-Disclosure Agreement for Distributed Generation Service.",
+   "seconds": 17.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 23.5
+  }
+ },
+ "r27": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 12.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"1.3\", \"1.5\"]}",
+   "seconds": 14.7
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.0
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.4
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 12.2
+  },
+  "copy": {
+   "text": "CONFIDENTIALITY AGREEMENT\n\n<img alt=\"Anton Paar logo\"/> <b>Anton Paar</b>\n\nbetween\n\nand\n\n<b>Anton Paar GmbH</b>, Anton-Paar-Straße 20, 8054 Graz, Austria.\n\nBACKGROUND\n\nThe parties intend to disclose to each other certain confidential information for the purpose of evaluating each party's potential interest in mutual business activities relating to\n\nOPERATIVE PROVISIONS\n\n1 DEFINITIONS\n\n1.1 <b>\"Recipient\"</b> means the party receiving Confidential Information.\n\n1.2 <b>\"Discloser\"</b> means the party disclosing Confidential Information to the other party.\n\n1.3 <b>\"Purpose\"</b> means\n\na) any discussions and negotiations between or within the parties with respect to or in connection with the establishment of a business relationship between the parties; and subsequently,\nb) any activities in connection with the business relationship between the parties.\n\n1.4 <b>\"Confidential Information\"</b> means any data or information that is proprietary to the Discloser relating to each party's respective business or affairs (including, but not limited to, current and future products, designs, business plans, operations, know-how, technologies, customers, employees, procurement, contracts, research and development, manufacturing processes and plans, marketing strategies, financial information, intellectual property, and related information) disclosed to Recipient after the effective date of this agreement by the Discloser or any third party on behalf of Discloser, whether in written, oral or any other tangible or intangible form. Confidential Information includes any information generated by (or for) Recipient that contains, reflects, or is derived from any of the foregoing.\n\n1.5 Confidential Information shall not include information that Recipient can demonstrate:\n\na) is at the time of disclosure, or subsequently becomes, generally available to the public without breach of this agreement by Recipient;\nb) to have had rightfully in its possession prior to disclosure to Recipient by Discloser;\nc) is independently developed by Recipient without the use of any Confidential Information; or\nd) Recipient rightfully obtains from a third party who has the right to transfer or disclose it; or\ne) was disclosed to a third party with the Discloser's prior written consent; or\n\nwww.anton-paar.com\n\nSeite 1 von 4",
+   "seconds": 38.4
+  }
+ },
+ "r28": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 6.7
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Name:\", \"Organization:\", \"Address:\", \"City:\", \"Postcode:\", \"Country:\", \"Telephone:\", \"Fax:\", \"E-mail:\", \"Website:\", \"Business profile:\"]}",
+   "seconds": 15.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.3
+  },
+  "opinion": {
+   "text": "HONEST: It is a Non-Disclosure Agreement form to fill in.",
+   "seconds": 11.8
+  },
+  "copy": {
+   "text": "Please fill in your contact details, sign on the last page and fax this document to +31-84-8337781 or mail a scanned copy to info@ag-projects.com\n\nNon-Disclosure Agreement\n\nAG Projects, a Dutch corporation with its principal place of business at Dr. Leijdsstraat 92, 2021 RK Haarlem, Nederland [DISCLOSING PARTY]\n\nand the [RECEIVING PARTY] represented by:\n\n<table><tr><td>Name:</td><td></td></tr><tr><td>Organization:</td><td></td></tr><tr><td>Address:</td><td></td></tr><tr><td>City:</td><td></td></tr><tr><td>Postcode:</td><td></td></tr><tr><td>Country:</td><td></td></tr><tr><td>Telephone:</td><td></td></tr><tr><td>Fax:</td><td></td></tr><tr><td>E-mail:</td><td></td></tr><tr><td>Website:</td><td></td></tr><tr><td>Business profile:</td><td>☐ Solution vendor\n☐ System integrator\n☐ Service provider\n☐ Employee or contractor\n☐ Other, please specify:\n\n.....</td></tr></table>\n\nContemplate one or more meetings and various communications that will involve the disclosure by one of the parties [DISCLOSING PARTY] to the other party [RECEIVING PARTY] of technical, business,\n\n1(4)",
+   "seconds": 36.8
+  }
+ },
+ "r29": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 9.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Name\", \"Mailing Address\", \"Email Address\", \"Telephone Number\", \"Full Company Name\", \"State of Organization\", \"Contact Person\", \"Mailing Address\", \"Email Address\", \"Telephone Number\"]}",
+   "seconds": 17.5
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.7
+  },
+  "opinion": {
+   "text": "MISLEADING. It is a Critical Energy Infrastructure Information Non-Disclosure Agreement.",
+   "seconds": 13.0
+  },
+  "copy": {
+   "text": "<img alt=\"Dominion Energy logo\"/> <b>Dominion\nEnergy®</b>\n\n<b>CRITICAL ENERGY INFRASTRUCTURE INFORMATION\nNON-DISCLOSURE AGREEMENT</b>\n\n<u>Individual Receiving Party:</u> Name: _____\nMailing Address: _____\n_____\nEmail Address: _____\nTelephone Number: _____\n\n<u>Company Receiving Party:</u> Full Company Name: _____\nState of Organization: _____\nContact Person: _____\nMailing Address: _____\n_____\nEmail Address: _____\nTelephone Number: _____\n\nThe individual or company specified above (“<b>Receiving Party</b>”), Dominion Energy South Carolina, Inc., a corporation organized and existing under the laws of the state of South Carolina and located at 220 Operation Way, Cayce, SC 29033, on behalf of itself, its corporate parent Dominion Energy and its corporate affiliate Dominion Energy South Carolina, Inc. Transmission (collectively, “<b>DESC</b>”), and South Carolina Public Service Authority (“<b>Santee Cooper</b>”), a state-owned electric and water utility organized and existing under the laws of the state of South Carolina and located at 1 Riverwood Dr., Monks Corner, SC 29461 (each of DESC and Santee Cooper, a “<b>Disclosing Party</b>” and DESC and Santee Cooper collectively, the “<b>Disclosing Parties</b>”), enter into this Non-Disclosure Agreement (“<b>Agreement</b>”) as of _____ (“<b>Effective Date</b>”).\n\n<b>Background.</b> The Disclosing Parties may, in their discretion, provide the Receiving Party information related to their confidential and critical energy infrastructure information.\n\nNOW, THEREFORE, in consideration of the mutual promises and covenants made herein, and with the intent to be legally bound hereby, the Receiving Party agrees as follows:\n\n1. <u>Confidential Information.</u> The term “Confidential Information” means all written, electronic, printed or other materials disclosed by the Disclosing Parties, and all information ascertained through discussions with the Disclosing Parties, concerning the planning process. Confidential Information shall include, but is not limited to, all analyses, compilations, forecasts, studies, models, “base cases”, plans, procedures, calculations, reports or other documents prepared by the Disclosing Parties that may contain or reflect such information.\n2. <u>Critical Energy Infrastructure Information.</u> The term “<b>Critical Energy Infrastructure Information</b>” or “<b>CEII</b>” as used in this Agreement refers to the official definition provided in 18 C.F.R. § 388.113(c)(1). CEII shall be protected under the terms of this Agreement. For purposes of this Agreement, CEII shall also include any information which may be described as non-public transmission information including, but not limited to, the following: maps, charts, and diagrams, including location, longitude and latitude for either or both of the Disclosing Parties’ electric systems; and system studies including flow studies, models, “base cases” and system planning for either or both of the Disclosing Parties. All CEII is also Confidential Information. Given the sensitive nature of CEII, the Receiving Party has a higher duty of care to maintain the confidentiality of this information.\n\nPPAB 2083342v6",
+   "seconds": 70.7
+  }
+ },
+ "r30": {
+  "facts": {
+   "text": "{\"paper_type\": \"other\", \"money_rupees\": null}",
+   "seconds": 38.4
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Title\", \"First Name\", \"Last Name\", \"Address\", \"Post Code\", \"Email\", \"Tel\", \"Mobile\", \"Company Name\", \"Company Reg. No.\", \"Businesses or area of interest\"]}",
+   "seconds": 19.2
+  },
+  "copy": {
+   "text": "<img alt=\"Logo for THE BUSINESS PARTNERSHIP, featuring the text 'THE BUSINESS PARTNERSHIP' inside a blue oval with a red horizontal line.\"/>\n\nSuite 25 Northwich Business Centre\nMeadow Street\nNorthwich\nCheshire CW9 5BF\n\nTel: 0[phone removed]\nFax: 01606 810 567\n\nEmail: details@business-partnership.com\nwww.business-partnership.com\n\n<b>YOUR DETAILS (PLEASE USE CAPITALS)</b>\n\nTitle ..... First Name ..... Last Name .....\n\nAddress.....\n\n..... Text\n\nPost Code ..... Email .....\n\nTel ..... Mobile .....\n\nCompany Name .....\n\nCompany Reg. No. ....\n\nBusinesses or area of interest .....\n\n<b>NON-DISCLOSURE AGREEMENT</b>\n\nI fully understand and agree that all information relating to any client of The Business Partnership and supplied to me will be kept strictly confidential. I acknowledge that The Business Partnership has provided, and/or has agreed to provide in the future, to me information of a confidential or proprietary nature (the Confidential Information) Confidential Information shall mean any information or data relating to any clients of The Business Partnership business or affairs disclosed whether in writing, orally or by any other means. I agree that in respect of the Confidential Information received from The Business Partnership I will:\n\n<b>Treat it as confidential and make no copies thereof not disclose it to any third party without the prior written consent of The Business Partnership and use it solely for the purpose as agreed between parties</b>\n\nI further acknowledge that all documents and other material things embodying any of the Confidential Information which is received under this agreement shall remain the property of the supplying party (or other owner thereof) and I shall hold them as bailee for the supplying party, exercising reasonable care to keep them safe from access by unauthorised persons, and shall return them to the supplying party within one week of a written request from the supplying party.\n\nI will not attempt to contact the employees, customers, creditors, suppliers or landlords of any client of The Business Partnership at any time. I will not use the confidential information to seek to obtain any commercial advantage over any client of The Business Partnership.\n\nI acknowledge that this Agreement shall remain in force in perpetuity. The laws of England and Wales shall govern this Agreement. I confirm that I have funds or access to funds to enter negotiations for the business for which I have expressed an interest I confirm that no contact will be made with the vendor or company direct.\n\nPage 1 of 2",
+   "seconds": 58.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 17.3
+  },
+  "opinion": {
+   "text": "HONEST: It is a Non-Disclosure Agreement (Page 1 of 2).",
+   "seconds": 7.5
+  }
+ }
+}

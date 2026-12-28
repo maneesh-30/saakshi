@@ -54,7 +54,7 @@ Four tests of 40 papers, 20 with a lie, each read once. Each cell shows lies cau
 | Blurry | 5 of 7 / 6 of 7 | 2 of 7 / 0 of 7 | 4 / 1 |
 | Bottom cut off | 3 of 7 / 3 of 7 | 2 of 7 / 1 of 7 | 4 / 4 |
 
-**Real contracts.** On 120 pages from the public ContractNLI benchmark we tried answering only when three questions agree. It was right on 40 of 120 pages and one plain question on 79 of 120, so we did not keep it.
+**Real contracts.** We ran the app's own check on the first page of 30 real non-disclosure agreements, 15 described with a lie. Saakshi caught 9 lies with 0 false alarms and was not sure on 8 pages. Plain Patram did better: 15 lies and 2 false alarms. Separately, on 120 pages from the public ContractNLI benchmark we tried answering only when three questions agree. It was right on 40 of 120 pages and one plain question on 79 of 120, so we did not keep it.
 
 **Speed and cost.** These are estimates for one T4 GPU, from the times of the easier papers. A paper with money in it takes about 30 seconds: 2.0 pages a minute, or $2.93 of GPU time for 1,000 pages. A simple form takes about 55 seconds, because each sentence is asked about too: 1.1 pages a minute, or $5.32 of GPU time for 1,000 pages. We use Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
@@ -70,7 +70,7 @@ So we redesigned the check. Shown a whole page, Patram often misses one bad sent
 ## Limits
 
 - Not yet tested with blind people. That is the next step, before anyone relies on it.
-- The papers in our own tests are made up, and we wrote the harder ones ourselves along with the rules. The contract benchmark uses real contracts, but they are American business contracts, not Indian household papers.
+- The papers in our own tests are made up, and we wrote the harder ones ourselves along with the rules. The contract benchmark uses real contracts, but they are business contracts in English, not Indian household papers.
 - It reads one page at a time, and speaks and reads English only.
 - Papers outside ten common kinds get a lighter check.
 - It is not legal advice.
