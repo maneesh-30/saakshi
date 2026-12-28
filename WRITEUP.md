@@ -81,7 +81,11 @@ An idea we tried and did not keep: answer only when three questions agree. It st
 
 ## What went wrong, and what we changed
 
-The harder test gave three false alarms. In two, a note saying "This is not a power of attorney" made Patram call the form a power of attorney. In the third, Patram gave the advance as the sale price. We changed three rules. A separate AI helper, which was not shown our rules or questions, wrote the wording for 40 fresh papers. Both were fixed before any fresh paper was read.
+The harder test gave three false alarms. In two, a note saying "This is not a power of attorney" made Patram call the form a power of attorney. In the third, Patram gave the advance as the sale price. We changed three rules.
+
+Then we tested on 40 fresh papers, worded by a separate AI helper that was not shown our rules or questions. It went badly: Saakshi caught 10 of 20 lies and was not sure on 17 of the 40 papers, while Patram told what to look for caught 17. Our rules leaned on particular words, and new wording left them unsure.
+
+So we redesigned the check. Shown a whole page, Patram often misses one bad sentence. Shown that sentence alone, it does much better, so Saakshi now asks about each sentence of a simple form. We fixed the new rules and saved them in the repo before Patram read a second set of 40 papers, worded by another helper.
 
 ## Limits
 
