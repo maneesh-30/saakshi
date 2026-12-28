@@ -3,80 +3,58 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#ffffff">
 <meta name="description" content="Say what you were told a paper is. Saakshi reads the paper and warns you if it says something else.">
-<title>Saakshi: your witness before you sign</title><link rel="stylesheet" href="/style.css"><link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon-192.png">
+<title>Saakshi. Tap anywhere to start.</title><link rel="stylesheet" href="/style.css"><link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon-192.png">
 </head>
 <body>
 <svg hidden><defs>
   <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
-  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
-  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></symbol><symbol id="i-again" viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10zM16.5 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/></symbol>
-  <symbol id="i-paper" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9.500 11h6M9.500 15h6"/></symbol>
-  <symbol id="i-MISMATCH" viewBox="0 0 24 24"><path d="M8 3h8l5 5v8l-5 5H8l-5-5V8zM12 7.500v5.500M12 16.500v.1"/></symbol><symbol id="i-CANNOT" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.300-1 .8-1 1.700M12 16.800v.1"/></symbol><symbol id="i-NO" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16"/></symbol>
+  <symbol id="i-again" viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10zM16.5 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="i-MISMATCH" viewBox="0 0 24 24"><path d="M8 3h8l5 5v8l-5 5H8l-5-5V8zM12 7.500v5.500M12 16.500v.1"/></symbol>
+  <symbol id="i-CANNOT" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.300-1 .8-1 1.700M12 16.800v.1"/></symbol>
+  <symbol id="i-NO" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16"/></symbol>
 </defs></svg>
 
 <main id="home" class="screen">
   <div class="top"><img src="/icon-192.png" alt=""><b>Saakshi</b></div>
-  <h1 tabindex="-1">What did they tell you this paper is?</h1>
-  <button id="mic" class="card lilac"><span class="dot"><svg aria-hidden="true"><use href="#i-mic"/></svg></span><span><span id="micdo" class="big">Tap here and say it</span><br><span id="heard">Like “a form to change my address” or “a loan of 50,000 rupees”.</span></span></button>
-  <div class="card sun"><h2>Can’t talk right now?</h2><button class="go" data-go="list">Choose from a list <i><svg aria-hidden="true"><use href="#i-next"/></svg></i></button></div>
-</main>
-
-<main id="list" class="screen" hidden>
-  <div class="top"><button class="back" data-go="home" aria-label="Back"><svg aria-hidden="true"><use href="#i-back"/></svg></button></div>
-  <h1 tabindex="-1">They told me it is…</h1>
-  <form id="choose" class="screen" style="min-height:0;padding:0"><fieldset id="kinds" aria-label="Kind of paper"></fieldset>
-    <label id="money" class="money" hidden>How much money did they say?<input id="amount" inputmode="numeric" autocomplete="off" placeholder="Leave empty if they didn’t"></label>
-    <button class="main">Continue</button></form>
+  <button id="mic" class="card lilac" aria-label="Saakshi, your witness before you sign. Tap anywhere to start talking."><span class="dot"><svg aria-hidden="true"><use href="#i-mic"/></svg></span><span class="huge" id="ask">Tap anywhere and talk to me</span></button>
 </main>
 
 <main id="check" class="screen" hidden>
-  <div class="top"><button class="back" data-go="home" aria-label="Back"><svg aria-hidden="true"><use href="#i-back"/></svg></button><ol class="steps" data-step="1"></ol></div>
+  <div class="top"><ol class="steps" data-step="1"></ol></div>
   <h1 tabindex="-1">Is this what they told you?</h1>
-  <div class="card lilac" style="flex:1"><p id="told" class="big"></p><p id="noamount" style="margin-top:14px" hidden>They did not tell you an amount. If they did, say it again with the amount.</p></div>
-  <button id="yes" class="main">Yes, show the paper</button><button id="no" class="second">No, say it again</button>
+  <div class="card lilac fill"><p id="told" class="big"></p><p id="noamount" hidden>They did not tell you an amount.</p></div>
 </main>
 
 <main id="show" class="screen" hidden>
-  <div class="top"><button class="back" data-go="check" aria-label="Back"><svg aria-hidden="true"><use href="#i-back"/></svg></button><ol class="steps" data-step="2"></ol></div>
-  <div id="stage"><div id="frame"><video id="video" playsinline muted></video><svg id="outline" aria-hidden="true" style="width:100%;height:100%"><polygon id="shape"/></svg><div id="arrow" aria-hidden="true"><b></b></div></div></div>
+  <div class="top"><ol class="steps" data-step="2"></ol></div>
+  <div id="stage"><div id="frame"><video id="video" playsinline muted></video><svg id="outline" aria-hidden="true"><polygon id="shape"/></svg><div id="arrow" aria-hidden="true"><b></b></div></div></div>
   <h1 id="tell" tabindex="-1">Show me the paper</h1>
-  <button id="now" class="main">Take photo now</button>
 </main>
 
 <main id="reading" class="screen" hidden>
-  <div class="top"><ol class="steps" data-step="2" style="margin:0"></ol></div>
+  <div class="top"><ol class="steps" data-step="2"></ol></div>
   <h1 tabindex="-1">Reading your paper</h1>
   <div id="sheet" class="card lilac"><img id="shot" alt=""></div>
-  <p>This takes about half a minute. You can put the phone down. I will speak when I am done.</p>
 </main>
 
 <main id="result" class="screen" hidden>
-  <div class="top"><button class="back" data-go="home" aria-label="Start again"><svg aria-hidden="true"><use href="#i-back"/></svg></button><ol class="steps" data-step="3"></ol></div>
+  <div class="top"><ol class="steps" data-step="3"></ol></div>
   <section id="verdict" class="card"><h1 tabindex="-1"><svg aria-hidden="true"><use/></svg><span></span></h1><p></p></section>
+  <section class="card mist" id="r-answer" hidden><small id="q"></small><p id="a" class="big"></p></section>
   <section class="card lilac"><small>You were told</small><p id="r-told" class="big"></p></section>
   <section class="card lined" id="r-says"><small>The paper says</small><p id="r-paper" class="big"></p></section>
   <section class="card sun" id="r-empty"><h2>Empty spaces</h2><ul class="chips"></ul><p style="margin-top:12px">Ask for these to be filled in before you sign.</p></section>
-  <button id="read" class="main">Read the whole paper</button><button class="second" data-go="home">Check another paper</button>
-  <section class="card mist" id="r-whole" hidden><h2 tabindex="-1">Every word I could read</h2><p id="whole" style="margin-top:10px"></p></section>
+  <section class="card mist" id="r-whole" hidden><h2>Every word I could read</h2><p id="whole" style="margin-top:10px"></p></section>
   <img id="proof" alt="Photo of the paper">
-  <p class="note"><span id="source"></span> Saakshi can make mistakes. It is not legal advice.</p>
+  <p class="note">Saakshi can make mistakes. It is not legal advice.</p>
 </main>
 
 <main id="trouble" class="screen" hidden>
-  <div class="top"><button class="back" data-go="home" aria-label="Start again"><svg aria-hidden="true"><use href="#i-back"/></svg></button></div>
-  <h1 tabindex="-1"></h1><div class="card sun" style="flex:1"><p class="big"></p></div>
-  <button id="retry" class="main">Try again</button><button class="second" data-go="samples">Try a made-up paper</button>
+  <div class="top"><img src="/icon-192.png" alt=""><b>Saakshi</b></div>
+  <h1 tabindex="-1"></h1><div class="card sun fill"><p class="big"></p></div>
 </main>
 
-<main id="samples" class="screen" hidden>
-  <div class="top"><button class="back" data-go="home" aria-label="Back"><svg aria-hidden="true"><use href="#i-back"/></svg></button></div>
-  <h1 tabindex="-1">Try a made-up paper</h1><p>Each card says what someone told you. Open it to hear what the paper really says.</p>
-  <div id="papers"></div>
-  <section class="card lilac"><h2>Your privacy</h2><p style="margin-top:8px">Your photo goes to the computer that reads it. When you speak, Chrome sends your voice to Google to turn it into words. <span id="keeps"></span></p></section>
-  <section class="card sun"><h2>What Saakshi can’t do</h2><p style="margin-top:8px">It never says a paper is safe to sign. It only tells you whether the paper matches what you were told. It is not legal advice.</p></section>
-</main>
-
-<nav class="bar" id="bar" aria-label="Main"><button data-go="home"><svg aria-hidden="true"><use href="#i-home"/></svg>Home</button><button id="again" class="talk"><svg aria-hidden="true"><use href="#i-again"/></svg>Repeat</button><button data-go="samples"><svg aria-hidden="true"><use href="#i-paper"/></svg>Samples</button></nav>
+<div class="bar" id="bar" aria-hidden="true"><i><svg><use href="#i-mic"/></svg></i><span id="now">Tap anywhere to talk</span></div>
 <script src="/find.js"></script><script src="/voice.js"></script><script src="/camera.js"></script><script src="/app.js"></script>
 </body>
 </html>

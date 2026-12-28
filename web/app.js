@@ -1,88 +1,115 @@
-// Moves between the screens. Every screen is spoken, and after the first tap the main steps can be answered by voice.
-const KEY = new URLSearchParams(location.search).get("k") || "";
-const SCREENS = [...document.querySelectorAll("main")].map(m => m.id), rs = n => "Rs. " + n.toLocaleString("en-IN");
-const S = { told: null, sample: null, image: null, talks: false, last: "" }; let turn = 0, info = null;
-const tidy = text => String(text || "").replace(/Rs\. (?=\d)/g, "Rs.\u00a0");   // keeps "Rs." and the number on one line
-const start = fetch("/api/start").then(r => r.json()).then(fill);
-
+// The whole screen is one button and everything is spoken, so nothing has to be found by looking.
+// Every step works the same way: Saakshi speaks, beeps, listens, and acts on what it hears.
+const KEY = new URLSearchParams(location.search).get("k") || "", SCREENS = [...document.querySelectorAll("main")].map(m => m.id);
+const S = { told: null, image: null, paper: null, last: "", answer: null, tail: "", retry: null }; let turn = 0, page = "home", phase = "idle", info = null, met = false;
+const tidy = text => String(text || "").replace(/Rs\. (?=\d)/g, "Rs.\u00a0"), rs = n => "Rs. " + n.toLocaleString("en-IN");   // keeps "Rs." and the number on one line
+const post = (path, body, key) => fetch(path, { method: "POST", headers: { "Content-Type": "application/json", ...(key ? { "X-Key": key } : {}) }, body: JSON.stringify(body) }).then(unpack);
+async function unpack(r) { const j = await r.json(); if (!r.ok) throw Object.assign(Error(j.error), { said: true }); return j; }
+const why = e => e.said ? e.message : "I could not reach Saakshi. Check your internet, then try again.";
 for (const o of document.querySelectorAll(".steps")) { const at = +o.dataset.step; o.setAttribute("aria-label", `Step ${at} of 3`); o.innerHTML = [1, 2, 3].map(n => `<li aria-hidden="true" class="${n < at ? "past" : n === at ? "here" : ""}">${n < at ? "✓" : n}</li>`).join(""); }
 
-function go(id, words) {   // shows one screen and says what it is. Returns a test that turns false once the person moves on.
-  hush(); Camera.stop(); const mine = ++turn; for (const s of SCREENS) $(s).hidden = s !== id;
-  $("bar").hidden = id === "show" || id === "reading"; for (const b of $("bar").querySelectorAll("[data-go]")) b.toggleAttribute("aria-current", b.dataset.go === id); listening(false);
-  scrollTo(0, 0); $(id).querySelector("h1").focus({ preventScroll: true }); if (id !== "home" && !(history.state || {}).in) history.pushState({ in: 1 }, "");
-  if (words) S.last = words; return () => mine === turn;
+function next() { hush(); const mine = ++turn; return () => mine === turn; }   // drops whatever was going on. The answer turns false once something newer starts.
+function state(p) {   // the black bar shows what is happening, for anyone who can see it
+  phase = p; $("bar").className = "bar " + ({ hear: "hear", ask: "speak", tell: "speak", wait: "speak" }[p] || ""); $("mic").classList.toggle("on", p === "hear");
+  $("now").textContent = { hear: "I’m listening", ask: "Speaking. Tap to answer now", tell: "Speaking", wait: "Please wait" }[p] || (page === "trouble" ? "Tap anywhere to try again" : "Tap anywhere to talk");
 }
-addEventListener("popstate", () => home());
-const post = (path, body, key) => fetch(path, { method: "POST", headers: { "Content-Type": "application/json", ...(key ? { "X-Key": key } : {}) }, body: JSON.stringify(body) }).then(async r => { const j = await r.json(); if (!r.ok) throw Object.assign(Error(j.error), { told: true }); return j; });
-
-// Home: say what you were told
-const ASK = "What did they tell you this paper is? Say it after the beep.";
-function home() { S.sample = S.image = null; go("home", ASK); $("heard").textContent = "Like “a form to change my address” or “a loan of 50,000 rupees”."; }
-function listening(on) { $("mic").classList.toggle("on", on); $("micdo").textContent = on ? "I’m listening" : "Tap here and say it"; }
-async function hear(ask = ASK, tries = 0) {
-  wakeSound(); const here = go("home", ASK); if (!EAR) return list("This browser can't listen. Please choose from the list.");
-  await say(ask); if (!here()) return; beep(880, 120); buzz(40); listening(true); await new Promise(r => setTimeout(r, 150));
-  const r = await listen(); if (!here()) return; listening(false);
-  if (r.error === "not-allowed" || r.error === "service-not-allowed") { S.last = "I need the microphone. Allow it in Chrome, or choose from the list below."; $("heard").textContent = S.last; return say(S.last); }
-  if (r.error === "network") return list("I can't listen without the internet. Please choose from the list.");
-  if (r.error) return tries ? list("I still didn't hear anything. Please choose from the list.") : hear("I didn't hear you. Say it after the beep.", 1);
-  S.talks = true; $("heard").textContent = `I heard “${r.words[0]}”.`;
-  try { for (const words of r.words) { const t = await post("/api/told", { text: words }); if (!here()) return; if (t.kind) { S.told = t; return check(); } } } catch (e) { return trouble("I could not connect", "I could not reach Saakshi. Check your internet, then try again.", home); }
-  return tries > 1 ? list(`I heard: ${r.words[0]}. I don't know that kind of paper. Please choose from the list.`) : hear(`I heard: ${r.words[0]}. I don't know that kind of paper. Try again, like, a loan of 50 thousand rupees. Say it after the beep.`, tries + 1);
+function go(id) {
+  const here = next(); Camera.stop(); page = id; for (const s of SCREENS) $(s).hidden = s !== id; scrollTo(0, 0);
+  (id === "home" ? $("mic") : $(id).querySelector("h1")).focus({ preventScroll: true }); if (id !== "home" && !(history.state || {}).in) history.pushState({ in: 1 }, ""); return here;
 }
-$("mic").onclick = () => $("mic").classList.contains("on") ? ear && ear.stop() : hear();
+addEventListener("popstate", () => { go("home"); state("idle"); say("Back at the start. Tap anywhere to talk."); });
 
-// The list, for when speaking is not possible
-function list(words = "Choose what they told you this paper is.") { go("list", words); say(words); }
-function fill(j) {
-  info = j; const cap = s => s[0].toUpperCase() + s.slice(1);
-  for (const k of j.kinds) { const l = document.createElement("label"), i = document.createElement("input"); l.className = "pick"; i.type = "radio"; i.name = "kind"; i.value = k.id; i.required = true; i.onchange = () => $("money").hidden = !k.money; l.append(i, cap(k.words)); $("kinds").append(l); }
-  for (const s of j.samples.filter(s => s.ready)) { const b = document.createElement("button"), p = document.createElement("span"), i = document.createElement("img"), t = document.createElement("em"); i.src = `/paper/${s.id}.jpg`; i.alt = ""; i.loading = "lazy"; t.textContent = "“" + tidy(s.story).replace(/^This is /, "It’s ") + "”"; p.append(i); b.append(p, t); b.onclick = () => { wakeSound(); S.told = s.told; S.sample = s.id; S.image = null; read(`/paper/${s.id}.jpg`); }; $("papers").append(b); }
-  $("keeps").textContent = KEY ? "This is a test link, so photos are also kept on our laptop." : "We do not keep your photo.";
+// Speak, beep, listen, act. If nobody answers it goes quiet and waits for a tap.
+const REPEAT = /^\W*(please )?(repeat|say (it|that) again|say again|once more|again|pardon|what did you say)\b/i, HELP = /^\W*(help|help me|what can i say)\W*$/i, OVER = /\b(start (again|over)|go back|go home|(new|another|next) paper)\b/i;
+const HOWTO = "Tap anywhere, any time, to talk to me. Say repeat to hear me again. Say start again to go back to the beginning. When you speak, Chrome sends your voice to Google to turn it into words. I can make mistakes, and I do not give legal advice.";
+async function talk(words, answer, { tail = "", tries = 2, keep = false } = {}) {
+  const here = next(); if (!keep) { S.last = words; S.tail = tail; } S.answer = answer; S.tries = tries;
+  state("ask"); await say(words + " " + tail); if (!here()) return;
+  for (let n = 1; ; n++) {
+    beep(880, 120); buzz(40); state("hear"); await new Promise(r => setTimeout(r, 160)); if (!here()) return; const r = await listen(); if (!here()) return;
+    if (r.words) return heard(r.words, answer);
+    if (/not-allowed/.test(r.error)) return rest("I need the microphone. Please allow it in Chrome, then tap anywhere.");
+    if (r.error === "network") return rest("I can't listen without the internet. Tap anywhere to try again.");
+    if (n >= tries) return rest(tries > 1 ? "That's okay. Tap anywhere when you're ready to talk." : "Tap anywhere when you want to talk to me.");
+    state("ask"); await say("I didn't hear you. Say it after the beep."); if (!here()) return;
+  }
 }
-$("choose").onsubmit = e => { e.preventDefault(); const kind = $("kinds").querySelector(":checked").value, n = parseInt($("amount").value.replace(/\D/g, ""), 10); S.told = { kind, amount: $("money").hidden || !n ? null : n }; check(); };
-
-// Check: read it back before going on
-const kindOf = id => info.kinds.find(k => k.id === id), sentence = t => `This is ${kindOf(t.kind).words}${t.amount ? `, for ${rs(t.amount)}` : ""}.`;
-const YES = /\b(yes|yeah|yep|ya|haan?|correct|right|okay|ok|show|sure)\b/i, NO = /\b(no|nope|nahi|wrong|again|change|not)\b/i;
-async function check() {
-  await start; const t = S.told; if (!kindOf(t.kind).money) t.amount = null; const missing = kindOf(t.kind).money && !t.amount;
-  const words = `They told you: ${sentence(t)} ${missing ? "They did not tell you an amount. " : ""}Is that right?`, here = go("check", words); $("told").textContent = tidy(sentence(t)); $("noamount").hidden = !missing;
-  if (!S.talks) return say(words);
-  for (let i = 0; i < 2; i++) { await say(i ? "Say yes or no, or tap the bottom of the screen." : words + " Say yes or no."); if (!here()) return; beep(880, 120); const r = await listen(); if (!here()) return; const w = (r.words || [""])[0]; if (NO.test(w)) return hear(); if (YES.test(w)) return camera(); }
+async function rest(words) { const here = next(); state("tell"); await say(words); if (here()) state("idle"); }
+function heard(words, answer) {
+  buzz(20); const w = words[0];
+  if (REPEAT.test(w)) return talk(S.last, answer, { tail: S.tail, tries: S.tries });
+  if (HELP.test(w)) return talk(HOWTO, answer, { keep: true, tries: S.tries });
+  if (OVER.test(w)) return hear(); return answer(words);
 }
-$("yes").onclick = () => { wakeSound(); camera(); }; $("no").onclick = () => EAR ? hear() : list();
+document.addEventListener("click", () => {   // one tap, anywhere
+  wakeSound(); buzz(30);
+  if (page === "show") return Camera.again(); if (phase === "wait") return say("Still reading. Please wait."); if (page === "trouble") return S.retry();
+  if (phase === "hear") return ear && ear.stop(); if (phase === "ask" || phase === "tell") { const was = phase; skip(); if (was === "ask") return; }
+  if (page === "home" || !S.answer) return hear(); talk("I'm listening.", S.answer, { keep: true, tries: 1 });
+});
 
-// Show: the guided camera takes the photo by itself
+// 1. What were you told?
+const ASK = "What did they tell you this paper is?";
+async function allow() {   // asks for the microphone and camera together, so someone only has to help once
+  const n = navigator.permissions, asks = n ? await Promise.all(["microphone", "camera"].map(name => n.query({ name }).then(p => p.state, () => ""))) : [];
+  if (!asks.includes("prompt") || !navigator.mediaDevices) return; await say("Your phone will now ask to use the microphone and camera. Please choose allow. You only do this once.");
+  try { (await navigator.mediaDevices.getUserMedia({ audio: true, video: { facingMode: "environment" } })).getTracks().forEach(t => t.stop()); } catch (e) { /* asked again when needed */ }
+}
+async function hear(first = "") {
+  const here = go("home"); $("ask").textContent = "Tap anywhere and talk to me"; if (!EAR) return rest("I can't listen in this browser. Please open me in Chrome on an Android phone.");
+  if (!met) { state("tell"); met = true; first = "I am Saakshi, your witness before you sign. I check if a paper is really what people told you it is."; await allow(); if (!here()) return; }
+  try { info = await fetch("/api/start").then(unpack); } catch (e) { if (here()) return trouble("I could not connect", why(e), hear); } if (!here()) return;
+  $("ask").textContent = ASK; talk(`${first} ${info.live ? "" : "My reader is not connected right now, so I can't read a paper yet. But you can try talking to me."} ${ASK}`.trim(), told, { tail: "Say it after the beep." });
+}
+async function told(words) {
+  const here = next(); state("wait");
+  try { for (const text of words) { const t = await post("/api/told", { text }); if (!here()) return; if (t.kind) { S.told = t; return kindOf(t).money && !t.amount ? talk("How much money did they say? If they did not tell you, say no amount.", howMuch) : check(); } } } catch (e) { return trouble("I could not connect", why(e), hear); }
+  talk(`I heard: ${words[0]}. I don't know that kind of paper. Say it another way, like, a loan of 50 thousand rupees, or, a form to change my address.`, told);
+}
+async function howMuch(words) {
+  const here = next(); state("wait"); try { for (const text of words) { const t = await post("/api/told", { text }); if (!here()) return; if (t.amount) { S.told.amount = t.amount; break; } } } catch (e) { return trouble("I could not connect", why(e), hear); } check();
+}
+
+// 2. Read it back
+const kindOf = t => info.kinds.find(k => k.id === t.kind), sentence = t => `This is ${kindOf(t).words}${t.amount ? `, for ${rs(t.amount)}` : ""}.`;
+const NO = /\b(no|nope|nahi|wrong|not|incorrect)\b/i, YES = /\b(yes|yeah|yep|ya|haan?|correct|right|okay|ok|sure)\b/i;
+function check() {
+  const t = S.told; if (!t) return hear(); if (!kindOf(t).money) t.amount = null; const none = kindOf(t).money && !t.amount; go("check"); $("told").textContent = tidy(sentence(t)); $("noamount").hidden = !none;
+  talk(`They told you: ${sentence(t)} ${none ? "They did not tell you an amount." : ""} Is that right? Say yes or no.`, yesNo);
+}
+function yesNo(words) { const w = words[0]; if (NO.test(w)) return hear("Okay."); if (YES.test(w)) return camera(); talk(`I heard: ${w}. Please say yes or no.`, yesNo, { keep: true }); }
+
+// 3. The camera guides the hand and takes the photo by itself
 function camera() {
-  S.sample = null; const here = go("show", "Put the paper on a dark table. Hold the phone flat above it.");
-  Camera.start().then(shot => { if (!here()) return; S.image = shot.url; if (KEY) post("/api/photo", { image: shot.url.split(",")[1], about: { ...shot.about, told: S.told } }, KEY).catch(() => {}); read(shot.url); }, e => here() && trouble("I can’t see yet", e.message, camera));
+  const here = go("show"); state("tell"); $("now").textContent = "Follow my voice";
+  Camera.start().then(shot => { if (!here()) return; S.image = shot.url; if (KEY) post("/api/photo", { image: shot.url.split(",")[1], about: { ...shot.about, told: S.told } }, KEY).catch(() => {}); read(); }, e => here() && trouble("I can’t see yet", e.message, camera));
+}
+async function wait(r, here) {   // Patram takes a while, so ask for the answer every second
+  for (let missed = 0; r.job; ) { await new Promise(d => setTimeout(d, 1000)); if (!here()) return; try { const j = await fetch("/api/job?id=" + r.job).then(unpack); missed = 0; if (!j.waiting) r = j; } catch (e) { if (e.said || ++missed > 8) throw e; } } return r;
+}
+function ticking(here) { const t = setInterval(() => here() ? beep(520, 60) : clearInterval(t), 3000); return () => clearInterval(t); }
+async function read() {
+  const here = go("reading"); state("wait"); $("shot").src = $("proof").src = S.image; say("Got it. You can put the phone down. I am reading your paper. This takes about half a minute."); const quiet = ticking(here);
+  try { const r = await wait(await post("/api/check", { told: S.told, image: S.image.split(",")[1] }), here); if (here()) result(r); } catch (e) { if (here()) trouble("I could not read it", why(e), read); } finally { quiet(); }
 }
 
-// Reading, then the result
-async function read(picture) {
-  const here = go("reading", "Reading your paper."); $("shot").src = $("proof").src = picture; say(S.sample ? "Reading this paper." : "Got it. I am reading your paper. This takes about half a minute.");
-  const tick = setInterval(() => here() ? beep(520, 60) : clearInterval(tick), 4000);
-  try { const r = await post("/api/check", S.sample ? { told: S.told, sample: S.sample } : { told: S.told, image: S.image.split(",")[1] }); if (here()) result(r); }
-  catch (e) { if (here()) trouble("I could not read it", e.told ? e.message : "I could not reach Saakshi. Check your internet, then try again.", S.sample ? () => read(picture) : camera); }
-  finally { clearInterval(tick); }
-}
-const TITLE = { MISMATCH: "Stop", CANNOT: "I am not sure", NO: "No mismatch found" };
-async function result(r) {
-  const v = r.verdict.split(" ")[0], here = go("result", v === "NO" ? "No mismatch found. " + r.say : r.say), box = $("verdict"); box.className = "card " + v; box.querySelector("use").setAttribute("href", "#i-" + v); box.querySelector("h1 span").textContent = TITLE[v];
+// 4. The result, then any questions
+const TITLE = { MISMATCH: "Stop", CANNOT: "I am not sure", NO: "No mismatch found" }, MENU = "Say repeat, read the whole paper, or another paper. Or ask me a question about it.";
+function result(r) {
+  S.paper = r; go("result"); const v = r.verdict.split(" ")[0], box = $("verdict"); box.className = "card " + v; box.querySelector("use").setAttribute("href", "#i-" + v); box.querySelector("h1 span").textContent = TITLE[v];
   box.querySelector("p").textContent = tidy(r.why) + (v === "CANNOT" ? " Ask someone you trust to read it to you before you sign." : v === "NO" ? " I cannot tell you whether it is a good idea to sign." : "");
-  $("r-told").textContent = tidy(r.told); $("r-says").hidden = !r.paper || v === "CANNOT"; $("r-paper").textContent = tidy(r.paper); $("r-empty").hidden = !r.empty.length;
-  $("r-empty").querySelector("ul").replaceChildren(...r.empty.map(x => Object.assign(document.createElement("li"), { textContent: x }))); $("whole").textContent = r.text; $("r-whole").hidden = true; $("read").hidden = !r.text;
-  $("source").textContent = r.source === "saved" ? "This is a made-up paper. Patram read it earlier and we saved its answers." : "";
+  $("r-told").textContent = tidy(r.told); $("r-says").hidden = !r.paper || v === "CANNOT"; $("r-paper").textContent = tidy(r.paper); $("r-empty").hidden = !r.empty.length; $("r-answer").hidden = $("r-whole").hidden = true;
+  $("r-empty").querySelector("ul").replaceChildren(...r.empty.map(x => Object.assign(document.createElement("li"), { textContent: x }))); $("whole").textContent = r.text;
   if (v === "MISMATCH") { beep(300, 260); beep(300, 260, 0.35); buzz([300, 120, 300]); } else buzz(120);
-  await say(S.last); if (!here() || !S.talks) return;
-  await say("Say repeat, read the paper, or check another.", false); if (!here()) return; beep(880, 120); const h = await listen(); if (!here()) return; const w = (h.words || [""])[0];
-  if (/another|new|home/i.test(w)) return hear(); if (/repeat|again/i.test(w)) return say(S.last); if (/read|whole|paper/i.test(w)) readAll();
+  talk((v === "NO" ? "No mismatch found. " : "") + r.say, question, { tail: (v === "CANNOT" ? "Say new photo to try again. " : "") + MENU, tries: 1 });
 }
-function readAll() { $("r-whole").hidden = false; $("r-whole").querySelector("h2").focus(); hush(); say($("whole").textContent); }
-$("read").onclick = readAll; $("again").onclick = () => { hush(); say(S.last); };
-function trouble(title, words, retry) { go("trouble", words); const t = $("trouble"); t.querySelector("h1").textContent = title; t.querySelector(".big").textContent = words; $("retry").onclick = () => { wakeSound(); retry(); }; say(words); }
+async function question(words) {
+  const w = words[0]; if (/\b(new|another|take) (a )?(photo|picture)\b/i.test(w)) return camera();
+  if (/\bread\b.*\b(whole|all|everything|paper|it|full)\b|\b(whole|full) paper\b|^\W*read\W*$/i.test(w)) { $("r-whole").hidden = false; $("r-whole").scrollIntoView(); return talk(S.paper.text, question, { tail: MENU, tries: 1 }); }
+  const here = next(); state("wait"); $("r-answer").hidden = false; $("q").textContent = `You asked: ${w}`; $("a").textContent = "Looking at the paper…"; $("r-answer").scrollIntoView({ block: "center" }); say("Let me look at the paper."); const quiet = ticking(here); let a;
+  try { a = (await wait(await post("/api/ask", { image: S.image.split(",")[1], text: S.paper.text, question: w }), here) || {}).answer; } catch (e) { a = why(e); } finally { quiet(); }
+  if (!here()) return; $("a").textContent = tidy(a); talk(a, question, { tail: "Ask me something else, or say another paper.", tries: 1 });
+}
+async function trouble(title, words, retry) { const here = go("trouble"); S.retry = retry; $("trouble").querySelector("h1").textContent = title; $("trouble").querySelector(".big").textContent = words; state("tell"); await say(words + " Tap anywhere to try again."); if (here()) state("idle"); }
 
-for (const b of document.querySelectorAll("[data-go]")) b.onclick = () => ({ home, list: () => list(), check, samples: () => { const w = "Try a made-up paper. Each card says what someone told you."; go("samples", w); say(w); } })[b.dataset.go]();
-S.last = ASK;
+$("mic").focus({ preventScroll: true }); state("idle");
