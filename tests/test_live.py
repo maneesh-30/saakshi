@@ -38,6 +38,13 @@ def test_any_other_paper():
     assert ask("POST", "/api/told", dict(text="it is an mou between 2 companies"))[1] == dict(kind=None, amount=None, words="an mou between 2 companies") and ask("POST", "/api/check", dict(image=PHOTO, told=dict(kind="other", words=" ")))[0] == 400
 def test_patram_failing_is_said():
     real, app.DESK.jobs = app.DESK.jobs, dict(app.DESK.jobs); s, r = ask("POST", "/api/check", dict(image=base64.b64encode(b"\xff\xd8\xff").decode(), told=dict(kind="loan"))); assert wait(r["job"])[0] == 502
+def test_our_own_tests_run_through_it():
+    import remote; from PIL import Image; remote.SITE = URL; saved, app.DESK.tests = app.DESK.tests, False; assert ask("POST", "/api/raw", dict(image=PHOTO, prompt="x", limit=5))[0] == 403
+    app.DESK.tests = saved; end = time.time() + 5
+    while not remote.ready() and time.time() < end: time.sleep(0.05)
+    page = Image.effect_noise((400, 400), 60); assert remote.ask(page, ASK["copy"], 1000) == SAID["copy"] and remote.ask(page, "how much", 9) == "The loan amount is Rs. 3,00,000."
+def test_people_go_before_tests():
+    d = app.Desk(); a = d.add(kind="raw", image="i", prompt="p", limit=1); b = d.add(kind="read", image="i", told={}); assert d.take(1)["id"] == b and d.take(1)["id"] == a
 def test_answers_are_checked():
     c = SAID["copy"]; assert checked("The borrower repays in 22 monthly instalments", c) == "The borrower repays in 22 monthly instalments." and checked("Yes.", c) == NOT_FOUND and checked("The wedding happens in Goa next summer.", c) == NOT_FOUND
     assert wants_advice("should I sign this") and not wants_advice("how much is the interest")

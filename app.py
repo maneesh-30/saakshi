@@ -37,26 +37,27 @@ def saved(sample):
 
 class Desk:
     """Photos and questions waiting for Patram. Kept in memory only, and forgotten after ten minutes."""
-    def __init__(self): self.todo = queue.Queue(); self.jobs = {}; self.lock = threading.Lock(); self.seen = 0
+    def __init__(self): self.todo = queue.PriorityQueue(); self.jobs = {}; self.lock = threading.Lock(); self.seen = 0; self.count = 0; self.tests = False
     def open(self): return time.time() - self.seen < 45 or any(j["taken"] and not j["out"] and time.time() - j["taken"] < 150 for j in list(self.jobs.values()))
+    def put(self, i): self.count += 1; self.todo.put((self.jobs[i]['kind'] == 'raw', self.count, i))   # a person's photo goes before our own tests
     def add(self, **job):
         with self.lock:
             for i in [i for i, j in self.jobs.items() if time.time() - j["made"] > 600]: del self.jobs[i]
             if self.todo.qsize() >= 6: raise OSError("busy")
-            i = secrets.token_urlsafe(12); self.jobs[i] = dict(job, made=time.time(), taken=0, out=None); self.todo.put(i); return i
+            i = secrets.token_urlsafe(12); self.jobs[i] = dict(job, made=time.time(), taken=0, out=None); self.put(i); return i
     def take(self, wait=20):
         self.seen = time.time(); end = self.seen + wait
         while time.time() < end:
-            try: i = self.todo.get(timeout=max(0.05, end - time.time()))
+            try: i = self.todo.get(timeout=max(0.05, end - time.time()))[2]
             except queue.Empty: break
             j = self.jobs.get(i)
-            if j and time.time() - j["made"] < 150: j["taken"] = time.time(); return dict(id=i, kind=j["kind"], image=j["image"], told=j.get("told"), question=j.get("question"))
+            if j and time.time() - j["made"] < 150: j["taken"] = time.time(); return dict(id=i, kind=j["kind"], image=j["image"], told=j.get("told"), question=j.get("question"), prompt=j.get("prompt"), limit=j.get("limit"))
         self.seen = time.time(); return {}
     def done(self, i, out):
         self.seen = time.time(); j = self.jobs.get(i)
         if not j: return
         if j["kind"] == "read" and j["told"]["kind"] == "other" and isinstance(out.get("answers"), dict):   # a paper outside the ten kinds: also ask its opinion
-            j.update(kind="about", question=opinion_ask(j["told"]["words"]), answers=out["answers"], taken=0, first=out.get("seconds") or 0); return self.todo.put(i)
+            j.update(kind="about", question=opinion_ask(j["told"]["words"]), answers=out["answers"], taken=0, first=out.get("seconds") or 0); return self.put(i)
         j["image"] = None; j["out"] = out
     def result(self, i):
         j = self.jobs.get(i)
@@ -68,6 +69,7 @@ class Desk:
             text = plain(j["answers"].get("copy", "")); honest, about = opinion(o.get("answer")); s = checked(about, text)
             return 200, dict(judge_other(j["told"], j["answers"], text, honest, "" if s == NOT_FOUND else s), text=text, source="live", seconds=round(j["first"] + (o.get("seconds") or 0), 1))
         if j["kind"] == "ask" and "answer" in o: return 200, dict(answer=checked(str(o["answer"]), j["text"], j["question"]), seconds=o.get("seconds"))
+        if j["kind"] == "raw" and "answer" in o: return 200, dict(text=str(o["answer"]), seconds=o.get("seconds"))
         return 502, dict(error="Patram could not read that. Please try again.")
 DESK = Desk(); CLOSED = "Patram is not connected right now, so I can't read papers yet."
 
@@ -94,6 +96,8 @@ class Site(BaseHTTPRequestHandler):
         if p == "/api/start":
             return self.send(200, dict(kinds=[dict(id=k, words=w, money=k in MONEY) for k, (w, _) in TYPES.items()], live=DESK.open(),
                 samples=[dict(id=s, told=SAMPLES[s]["told"], story=story(SAMPLES[s]["told"]), box=SAMPLES[s]["signature_box"], ready=bool(saved(s))) for s in SHOW]))
+        if p == "/api/tests": return self.send(200, dict(ready=DESK.open() and DESK.tests)) if self.has(WORK_KEY) else self.send(403, dict(error="Wrong key."))
+        if p == "/api/work" and self.has(WORK_KEY): DESK.tests = self.headers.get("X-Can") == "raw"
         if p == "/api/work": return self.send(200, DESK.take(0.1 if self.path.endswith("?now") else 20)) if self.has(WORK_KEY) else self.send(403, dict(error="Wrong key."))
         if p == "/api/job": return self.send(*DESK.result(self.path.partition("?id=")[2]))
         s = p.removeprefix("/paper/").removesuffix(".jpg")
@@ -111,6 +115,10 @@ class Site(BaseHTTPRequestHandler):
             if self.path == "/api/done":
                 if not self.has(WORK_KEY): return self.send(403, dict(error="Wrong key."))
                 DESK.done(q.get("id"), q); return self.send(200, {})
+            if self.path == "/api/raw":   # our own tests: any question about any page (remote.py)
+                if not self.has(WORK_KEY): return self.send(403, dict(error="Wrong key."))
+                if not (DESK.open() and DESK.tests): return self.send(503, dict(error=CLOSED))
+                return self.send(200, dict(job=DESK.add(kind="raw", image=q["image"], prompt=str(q["prompt"]), limit=min(int(q["limit"]), 2000))))
             if self.path == "/api/ask":
                 question = " ".join(str(q.get("question", "")).split())[:300]
                 if wants_advice(question): return self.send(200, dict(answer=NO_ADVICE))
