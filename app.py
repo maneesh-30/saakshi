@@ -3,7 +3,7 @@
 Sample papers use answers saved from a real Patram run (results/practice_answers.json).
 For new photos, set PATRAM_URL and PATRAM_KEY to a computer where Patram is running.
 """
-import base64, datetime, json, os, pathlib, secrets, urllib.request
+import base64, datetime, html, json, os, pathlib, re, secrets, urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from rules import MONEY, TYPES, check, inr_words, needs_money, story
 from told import understand
@@ -11,7 +11,8 @@ HERE = pathlib.Path(__file__).parent; PORT = int(os.environ.get("PORT", 8000)); 
 READS = pathlib.Path(os.environ.get("READS", HERE / "results" / "practice_answers.json"))
 SAMPLES = json.loads((HERE / "samples" / "dev_answers.json").read_text(encoding="utf-8"))
 SHOW = ["d02", "d04", "d06", "d08", "d10", "d11", "d03", "d01"]
-PAGES = {"/": ("camera.html", "text/html"), "/camera.css": ("camera.css", "text/css"), "/camera.js": ("camera.js", "text/javascript"), "/find.js": ("find.js", "text/javascript")}
+PAGES = {f"/{f}": (f, k) for f, k in {"style.css": "text/css", "voice.js": "text/javascript", "camera.js": "text/javascript", "find.js": "text/javascript", "app.js": "text/javascript",
+    "manifest.json": "application/manifest+json", "icon-192.png": "image/png", "icon-512.png": "image/png"}.items()} | {"/": ("index.html", "text/html")}
 KEY = os.environ.get("SAAKSHI_KEY") or secrets.token_urlsafe(9)   # only people who have the full link can save photos here
 PHOTOS = HERE / "photos"; KEEP = 200                              # photos from testing. Never pushed to GitHub.
 
@@ -37,7 +38,12 @@ def judge(told, a):
     r = check(told, a.get("copy", ""), a.get("facts", ""), a.get("empty", ""), a.get("money", ""), a.get("extra", ""))
     if r["verdict"] == "NO MISMATCH" and r["kind"] in MONEY and not told.get("amount"):
         r["verdict"] = "MISMATCH"; r["why"] = f"You were not told an amount. The paper says {inr_words(r['amount'])}."; r["say"] = "Stop. " + r["why"]
-    return dict(r, told=story(told), paper=TYPES[r["kind"]][0] if r["kind"] in TYPES else None, copied=a.get("copy", ""))
+    kind = r.get("hidden") or r["kind"]; paper = story(dict(kind=kind, amount=r["amount"] if kind in MONEY else None)) if kind in TYPES else None
+    return dict(r, told=story(told), paper=paper, text=plain(a.get("copy", "")))
+
+def plain(copied):
+    """Patram's copy of the paper without its picture notes and tags, for showing and reading aloud."""
+    t = re.sub(r"<img[^>]*>[^\n]*", "", copied); return html.unescape(re.sub(r"\n{3,}", "\n\n", re.sub(r"</?[a-zA-Z][^>]*>", "", t))).strip()
 
 class Site(BaseHTTPRequestHandler):
     def send(self, code, body, kind="application/json"):
