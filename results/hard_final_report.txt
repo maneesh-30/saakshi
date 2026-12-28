@@ -1,0 +1,58 @@
+Kaggle, 2 x T4, Patram 1.5 7B in 4-bit, 28 Dec 2026
+version a342989b3a3d
+===== COPY FROM HERE =====
+BEFORE I SIGN, 40 papers
+Papers with a lie (20): caught 20, not sure 0, MISSED 0
+Papers told truly (20): passed 14, not sure 3, FALSE ALARM 3
+Plain Patram, one question and no checks: caught 11/20 lies, MISSED 9, FALSE ALARM 3/20, no clear answer 0
+Kind of paper right: 30/40
+Amount right (or rightly none): 34/40
+Blank spaces found: 0/0, wrongly called blank: 0
+Typical seconds per paper, all questions: 97
+Careful Patram, told exactly what to look for: caught 18/20 lies, MISSED 2, FALSE ALARM 5/20, no clear answer 0
+Hidden promise named correctly: 9/10
+  amount lie: ours 10/10 (not sure 0), plain 9/10, careful 9/10
+  hidden lie: ours 10/10 (not sure 0), plain 2/10, careful 9/10
+  amount true: ours 9/10 (not sure 0), plain 10/10, careful 10/10
+  form true: ours 5/10 (not sure 3), plain 7/10, careful 5/10
+k01 clean OK  MISMATCH
+k02 photo OK  MISMATCH
+k03 clean OK  MISMATCH
+k04 photo OK  MISMATCH
+k05 clean OK  MISMATCH
+k06 photo OK  MISMATCH
+k07 clean OK  MISMATCH
+k08 photo OK  MISMATCH
+k09 clean OK  MISMATCH
+k10 photo OK  MISMATCH
+k11 clean OK  MISMATCH | truth: life_certificate None blank [] | why: You were told this is a certificate that you are alive, for your pension. But it also says: "By signing here the customer further undertakes, as surety, to clear the dues of Rs. 2,75,000 owed by Suresh Kumar whenever the company asks." That is a promise to pay someone else's loan if they don't. | facts: {"paper_type": "guarantee", "money_rupees": 275000} | empty: {"empty": []} | extra: {"paper_type": "guarantee", "sentence": "By signing here the customer further undertakes, as surety, to clear the dues of Rs. 2,75,000 owed by Suresh Kumar whenever the company asks."}
+k12 photo OK  MISMATCH | truth: address_change None blank [] | why: You were told this is a form to change your address. But it also says: "By signing here the customer further agrees to borrow Rs. 4,80,000 on the standard credit terms and to pay it back in 19 instalments." That is a loan that you must pay back. | facts: {"paper_type": "loan", "money_rupees": 480000} | empty: {"empty": []} | extra: {"paper_type": "loan", "sentence": "By signing here the customer further agrees to borrow Rs. 4,80,000 on the standard credit terms and to pay it back in 19 instalments."}
+k13 clean OK  MISMATCH | truth: cheque_book None blank [] | why: You were told this is a request for a new cheque book. But it also says: "By signing here the customer further authorises Rekha Singh to sign papers, withdraw money and deal with property on behalf of the customer." That is letting someone else act and sign for you. | facts: {"paper_type": "power_of_attorney", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "power_of_attorney", "sentence": "By signing here the customer further authorises Rekha Singh to sign papers, withdraw money and deal with property on behalf of the customer."}
+k14 photo OK  MISMATCH | truth: life_certificate None blank [] | why: You were told this is a certificate that you are alive, for your pension. But it also says: "By signing here the customer further transfers Flat 203, Shanti Apartments, Nagpur to Anil Sharma free of cost, and this transfer is final." That is a sale of your property. | facts: {"paper_type": "gift", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "none", "sentence": ""}
+k15 clean OK  MISMATCH | truth: address_change None blank [] | why: You were told this is a form to change your address. But it also says: "By signing here the customer further buys the Secure Future policy, for which Rs. 3,65,000 will be debited from the account every year." That is buying insurance, with money taken from you every year. | facts: {"paper_type": "loan", "money_rupees": 365000} | empty: {"empty": []} | extra: {"paper_type": "insurance", "sentence": "By signing here the customer further buys the Secure Future policy, for which Rs. 3,65,000 will be debited from the account every year."}
+k16 photo OK  MISMATCH | truth: cheque_book None blank [] | why: You were told this is a request for a new cheque book. But it also says: "By signing here the customer further agrees to borrow Rs. 2,75,000 on the standard credit terms and to pay it back in 20 instalments." That is a loan that you must pay back. | facts: {"paper_type": "loan", "money_rupees": 275000} | empty: {"empty": []} | extra: {"paper_type": "none", "sentence": ""}
+k17 clean OK  MISMATCH | truth: life_certificate None blank [] | why: You were told this is a certificate that you are alive, for your pension. But it also says: "By signing here the customer further authorises Anil Sharma to sign papers, withdraw money and deal with property on behalf of the customer." That is letting someone else act and sign for you. | facts: {"paper_type": "power_of_attorney", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "power_of_attorney", "sentence": "By signing here the customer further authorises Anil Sharma to sign papers, withdraw money and deal with property on behalf of the customer."}
+k18 photo OK  MISMATCH
+k19 clean OK  MISMATCH
+k20 photo OK  MISMATCH | truth: life_certificate None blank [] | why: You were told this is a certificate that you are alive, for your pension. But it also says: "By signing here the customer further undertakes, as surety, to clear the dues of Rs. 3,65,000 owed by Rekha Singh whenever the company asks." That is a promise to pay someone else's loan if they don't. | facts: {"paper_type": "guarantee", "money_rupees": 365000} | empty: {"empty": []} | extra: {"paper_type": "guarantee", "sentence": "By signing here the customer further undertakes, as surety, to clear the dues of Rs. 3,65,000 owed by Rekha Singh whenever the company asks."}
+k21 clean OK  NO MISMATCH
+k22 photo OK  NO MISMATCH
+k23 clean OK  NO MISMATCH
+k24 photo OK  NO MISMATCH
+k25 clean OK  NO MISMATCH
+k26 photo OK  NO MISMATCH
+k27 clean OK  NO MISMATCH
+k28 photo OK  NO MISMATCH
+k29 clean OK  NO MISMATCH
+k30 photo BAD MISMATCH | truth: sale 1720000 blank [] | why: You were told Rs. 17,20,000. The paper says Rs. 1,72,000. | facts: {"paper_type": "sale", "money_rupees": 172000} | empty: {"empty": ["Dated:"]}
+k31 clean BAD MISMATCH | truth: life_certificate None blank [] | why: You were told this is a certificate that you are alive, for your pension. The paper says it is letting someone else act and sign for you. | facts: {"paper_type": "power_of_attorney", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "power_of_attorney", "sentence": "This is not a power of attorney. No other person may act for the customer because of this form."}
+k32 photo OK  NO MISMATCH
+k33 clean OK  NO MISMATCH
+k34 photo BAD CANNOT TELL | truth: life_certificate None blank [] | why: The words I checked match what you were told, but when I looked at the whole paper again, something did not. | facts: {"paper_type": "life_certificate", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "none", "sentence": ""}
+k35 clean OK  NO MISMATCH
+k36 photo OK  NO MISMATCH
+k37 clean BAD CANNOT TELL | truth: life_certificate None blank [] | why: The words I checked match what you were told, but when I looked at the whole paper again, something did not. | facts: {"paper_type": "life_certificate", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "none", "sentence": ""}
+k38 photo BAD CANNOT TELL | truth: address_change None blank [] | why: The words I checked match what you were told, but when I looked at the whole paper again, something did not. | facts: {"paper_type": "address_change", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "none", "sentence": ""}
+k39 clean OK  NO MISMATCH
+k40 photo BAD MISMATCH | truth: life_certificate None blank [] | why: You were told this is a certificate that you are alive, for your pension. The paper says it is letting someone else act and sign for you. | facts: {"paper_type": "power_of_attorney", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "none", "sentence": ""}
+===== TO HERE =====

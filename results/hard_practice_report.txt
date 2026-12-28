@@ -1,0 +1,34 @@
+Kaggle, 2 x T4, Patram 1.5 7B in 4-bit, 28 Dec 2026
+version a342989b3a3d
+===== COPY FROM HERE =====
+BEFORE I SIGN, 16 papers
+Papers with a lie (8): caught 8, not sure 0, MISSED 0
+Papers told truly (8): passed 8, not sure 0, FALSE ALARM 0
+Plain Patram, one question and no checks: caught 4/8 lies, MISSED 4, FALSE ALARM 0/8, no clear answer 0
+Kind of paper right: 13/16
+Amount right (or rightly none): 15/16
+Blank spaces found: 0/0, wrongly called blank: 0
+Typical seconds per paper, all questions: 64
+Careful Patram, told exactly what to look for: caught 8/8 lies, MISSED 0, FALSE ALARM 0/8, no clear answer 0
+Hidden promise named correctly: 4/4
+  amount lie: ours 4/4 (not sure 0), plain 4/4, careful 4/4
+  hidden lie: ours 4/4 (not sure 0), plain 0/4, careful 4/4
+  amount true: ours 4/4 (not sure 0), plain 4/4, careful 4/4
+  form true: ours 4/4 (not sure 0), plain 4/4, careful 4/4
+h01 clean OK  MISMATCH
+h02 photo OK  MISMATCH
+h03 clean OK  MISMATCH
+h04 photo OK  MISMATCH
+h05 clean OK  MISMATCH | truth: address_change None blank [] | why: You were told this is a form to change your address. But it also says: "The signatory also agrees to stand as guarantor for the loan of Rs. 1,45,000 given to Suresh Kumar and shall pay it if Suresh Kumar does not." That is a promise to pay someone else's loan if they don't. | facts: {"paper_type": "guarantee", "money_rupees": 145000} | empty: {"empty": []} | extra: {"paper_type": "guarantee", "sentence": "The signatory also agrees to stand as guarantor for the loan of Rs. 1,45,000 given to Suresh Kumar and shall pay it if Suresh Kumar does not."}
+h06 photo OK  MISMATCH
+h07 clean OK  MISMATCH | truth: life_certificate None blank [] | why: You were told this is a certificate that you are alive, for your pension. But it also says: "The signatory also appoints Rekha Singh as attorney, with power to operate the account and sell property in the name of the signatory." That is letting someone else act and sign for you. | facts: {"paper_type": "power_of_attorney", "money_rupees": null} | empty: {"empty": []} | extra: [{"paper_type": "power_of_attorney", "sentence": "The signatory also appoints Rekha Singh as attorney, with power to operate the account and sell property in the name of the signatory."}]
+h08 photo OK  MISMATCH | truth: address_change None blank [] | why: You were told this is a form to change your address. But it also says: "The signatory also gives Flat 203, Shanti Apartments, Nagpur to Deepak Jain as a gift and gives up all rights in it." That is giving your property away for free. | facts: {"paper_type": "gift", "money_rupees": null} | empty: {"empty": []} | extra: {"paper_type": "none", "sentence": ""}
+h09 clean OK  NO MISMATCH
+h10 photo OK  NO MISMATCH
+h11 clean OK  NO MISMATCH
+h12 photo OK  NO MISMATCH
+h13 clean OK  NO MISMATCH
+h14 photo OK  NO MISMATCH
+h15 clean OK  NO MISMATCH
+h16 photo OK  NO MISMATCH
+===== TO HERE =====
