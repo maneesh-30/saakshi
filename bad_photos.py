@@ -1,0 +1,33 @@
+"""The bad photo test: 14 of the harder final papers again, each spoiled in four ways a blind person's photo can go wrong.
+
+python bad_photos.py read     needs Patram connected to the website
+python bad_photos.py          recomputes the results from the saved answers, no GPU needed
+The rules and questions are the same as in the harder test. Nothing was changed after these were read.
+"""
+import pathlib, sys
+from PIL import Image, ImageEnhance, ImageFilter
+from evaluate import draw, read_all, score
+from hard import HARD_TEST
+OUT = pathlib.Path(__file__).parent / "results"
+CASES = HARD_TEST[::3]
+def tilted(im): return im.rotate(12, expand=True, fillcolor=(96, 84, 74), resample=Image.BICUBIC)
+def dim(im):
+    w, h = im.size; shade = Image.linear_gradient("L").rotate(90).resize((w, h)).point(lambda v: 70 + v // 3)
+    noise = Image.effect_noise((w, h), 34).convert("L"); dark = Image.composite(im, Image.new("RGB", (w, h), (14, 12, 16)), shade)
+    return Image.blend(dark, Image.merge("RGB", [noise] * 3), 0.12)
+def blurry(im): return im.filter(ImageFilter.GaussianBlur(im.size[0] / 520))
+def cut(im): return im.crop((0, 0, im.size[0], int(im.size[1] * 0.33)))
+WAYS = {"tilted": tilted, "dim": dim, "blurry": blurry, "bottom cut off": cut}
+def file(way): return OUT / f"bad_{way.replace(' ', '_')}_answers.json"
+def rows(way):
+    import json
+    return score(CASES, json.loads(file(way).read_text(encoding="utf-8")))[1] if file(way).exists() else []
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    if "read" in sys.argv:
+        import remote, time
+        while not remote.ready(): time.sleep(2)
+        for way, spoil in WAYS.items(): read_all(CASES, [remote.ask] * 3, file(way), {c[0]: spoil(draw(c)[0].convert("RGB")) for c in CASES})
+    for way in WAYS:
+        r = rows(way); lies = [x for x in r if x["truth"]["expect"] == "MISMATCH"]; true = [x for x in r if x["truth"]["expect"] != "MISMATCH"]; n = lambda a, v: sum(x["got"]["verdict"] == v for x in a)
+        if r: print(f"{way:15} lies: caught {n(lies, 'MISMATCH')} of {len(lies)}, not sure {n(lies, 'CANNOT TELL')}, missed {n(lies, 'NO MISMATCH')} | true papers: passed {n(true, 'NO MISMATCH')} of {len(true)}, not sure {n(true, 'CANNOT TELL')}, false alarms {n(true, 'MISMATCH')} | plain Patram missed {sum(x['plain'] is True for x in lies)}, false alarms {sum(x['plain'] is False for x in true)}")
