@@ -1,10 +1,11 @@
 """The Saakshi website. Needs only Python: run  python app.py  and open the link it prints.
 
+New photos wait at the Desk until the computer running Patram (live.py) collects them and sends back its answers.
 Sample papers use answers saved from a real Patram run (results/practice_answers.json).
-For new photos, set PATRAM_URL and PATRAM_KEY to a computer where Patram is running.
 """
-import base64, datetime, html, json, os, pathlib, re, secrets, urllib.request
+import base64, datetime, html, json, os, pathlib, queue, re, secrets, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from answers import NO_ADVICE, checked, wants_advice
 from rules import MONEY, TYPES, check, inr_words, needs_money, story
 from told import understand
 HERE = pathlib.Path(__file__).parent; PORT = int(os.environ.get("PORT", 8000)); MAX = 12_000_000
@@ -13,7 +14,12 @@ SAMPLES = json.loads((HERE / "samples" / "dev_answers.json").read_text(encoding=
 SHOW = ["d02", "d04", "d06", "d08", "d10", "d11", "d03", "d01"]
 PAGES = {f"/{f}": (f, k) for f, k in {"style.css": "text/css", "voice.js": "text/javascript", "camera.js": "text/javascript", "find.js": "text/javascript", "app.js": "text/javascript",
     "manifest.json": "application/manifest+json", "icon-192.png": "image/png", "icon-512.png": "image/png"}.items()} | {"/": ("index.html", "text/html")}
-KEY = os.environ.get("SAAKSHI_KEY") or secrets.token_urlsafe(9)   # only people who have the full link can save photos here
+def keys():
+    """One key to save test photos, one for the computer running Patram. Kept in keys.json, which never goes to GitHub."""
+    f = HERE / "keys.json"; k = json.loads(f.read_text()) if f.exists() else {}
+    if len(k) < 2: k = dict(photos=k.get("photos") or secrets.token_urlsafe(9), work=k.get("work") or secrets.token_urlsafe(24)); f.write_text(json.dumps(k))
+    return os.environ.get("SAAKSHI_KEY") or k["photos"], os.environ.get("SAAKSHI_WORK_KEY") or k["work"]
+KEY, WORK_KEY = keys()
 PHOTOS = HERE / "photos"; KEEP = 200                              # photos from testing. Never pushed to GitHub.
 
 def keep_photo(image_b64, about):
@@ -28,11 +34,35 @@ def saved(sample):
     r = json.loads(READS.read_text(encoding="utf-8")).get(sample) if READS.exists() else None
     return {q: a["text"] for q, a in r.items()} if r else None
 
-def live(image_b64):
-    url = os.environ.get("PATRAM_URL")
-    if not url: return None
-    q = urllib.request.Request(url, json.dumps(dict(image=image_b64)).encode(), {"Content-Type": "application/json", "X-Key": os.environ.get("PATRAM_KEY", "")})
-    with urllib.request.urlopen(q, timeout=180) as r: return json.loads(r.read())
+class Desk:
+    """Photos and questions waiting for Patram. Kept in memory only, and forgotten after ten minutes."""
+    def __init__(self): self.todo = queue.Queue(); self.jobs = {}; self.lock = threading.Lock(); self.seen = 0
+    def open(self): return time.time() - self.seen < 45 or any(j["taken"] and not j["out"] and time.time() - j["taken"] < 150 for j in list(self.jobs.values()))
+    def add(self, **job):
+        with self.lock:
+            for i in [i for i, j in self.jobs.items() if time.time() - j["made"] > 600]: del self.jobs[i]
+            if self.todo.qsize() >= 6: raise OSError("busy")
+            i = secrets.token_urlsafe(12); self.jobs[i] = dict(job, made=time.time(), taken=0, out=None); self.todo.put(i); return i
+    def take(self, wait=20):
+        self.seen = time.time(); end = self.seen + wait
+        while time.time() < end:
+            try: i = self.todo.get(timeout=max(0.05, end - time.time()))
+            except queue.Empty: break
+            j = self.jobs.get(i)
+            if j and time.time() - j["made"] < 150: j["taken"] = time.time(); return dict(id=i, kind=j["kind"], image=j["image"], told=j.get("told"), question=j.get("question"))
+        self.seen = time.time(); return {}
+    def done(self, i, out):
+        self.seen = time.time(); j = self.jobs.get(i)
+        if j: j["image"] = None; j["out"] = out
+    def result(self, i):
+        j = self.jobs.get(i)
+        if not j: return 404, dict(error="I lost that photo. Please take it again.")
+        if j["out"] is None: return (200, dict(waiting=True)) if time.time() - j["made"] < 180 else (504, dict(error="Patram took too long. Please try again."))
+        o = j["out"]
+        if j["kind"] == "read" and isinstance(o.get("answers"), dict): return 200, dict(judge(j["told"], o["answers"]), source="live", seconds=o.get("seconds"))
+        if j["kind"] == "ask" and "answer" in o: return 200, dict(answer=checked(str(o["answer"]), j["text"], j["question"]), seconds=o.get("seconds"))
+        return 502, dict(error="Patram could not read that. Please try again.")
+DESK = Desk(); CLOSED = "Patram is not connected right now, so I can't read papers yet."
 
 def judge(told, a):
     r = check(told, a.get("copy", ""), a.get("facts", ""), a.get("empty", ""), a.get("money", ""), a.get("extra", ""))
@@ -49,13 +79,16 @@ class Site(BaseHTTPRequestHandler):
     def send(self, code, body, kind="application/json"):
         body = body if isinstance(body, bytes) else json.dumps(body).encode()
         self.send_response(code); self.send_header("Content-Type", kind + ("; charset=utf-8" if kind.startswith("text") else "")); self.send_header("Content-Length", str(len(body))); self.send_header("Cache-Control", "no-store"); self.end_headers(); self.wfile.write(body)
+    def has(self, key): return secrets.compare_digest(self.headers.get("X-Key", "").encode(), key.encode())
     def log_message(self, *a): pass
     def do_GET(self):
         p = self.path.split("?")[0]
         if p in PAGES: return self.send(200, (HERE / "web" / PAGES[p][0]).read_bytes(), PAGES[p][1])
         if p == "/api/start":
-            return self.send(200, dict(kinds=[dict(id=k, words=w, money=k in MONEY) for k, (w, _) in TYPES.items()], live=bool(os.environ.get("PATRAM_URL")),
+            return self.send(200, dict(kinds=[dict(id=k, words=w, money=k in MONEY) for k, (w, _) in TYPES.items()], live=DESK.open(),
                 samples=[dict(id=s, told=SAMPLES[s]["told"], story=story(SAMPLES[s]["told"]), box=SAMPLES[s]["signature_box"], ready=bool(saved(s))) for s in SHOW]))
+        if p == "/api/work": return self.send(200, DESK.take()) if self.has(WORK_KEY) else self.send(403, dict(error="Wrong key."))
+        if p == "/api/job": return self.send(*DESK.result(self.path.partition("?id=")[2]))
         s = p.removeprefix("/paper/").removesuffix(".jpg")
         if s in SAMPLES: return self.send(200, (HERE / "samples" / "dev" / f"{s}.jpg").read_bytes(), "image/jpeg")
         self.send(404, dict(error="Not found"))
@@ -65,22 +98,30 @@ class Site(BaseHTTPRequestHandler):
             if n > MAX: return self.send(413, dict(error="That photo is too large."))
             q = json.loads(self.rfile.read(n))
             if self.path == "/api/photo":
-                if not secrets.compare_digest(self.headers.get("X-Key", ""), KEY): return self.send(403, dict(error="Open the full link to save photos."))
+                if not self.has(KEY): return self.send(403, dict(error="Open the full link to save photos."))
                 return self.send(200, dict(name=keep_photo(q.get("image", ""), q.get("about"))))
             if self.path == "/api/told": return self.send(200, understand(str(q.get("text", ""))[:500]))
+            if self.path == "/api/done":
+                if not self.has(WORK_KEY): return self.send(403, dict(error="Wrong key."))
+                DESK.done(q.get("id"), q); return self.send(200, {})
+            if self.path == "/api/ask":
+                question = " ".join(str(q.get("question", "")).split())[:300]
+                if wants_advice(question): return self.send(200, dict(answer=NO_ADVICE))
+                if not DESK.open(): return self.send(503, dict(error=CLOSED))
+                base64.b64decode(q.get("image", ""), validate=True); return self.send(200, dict(job=DESK.add(kind="ask", image=q["image"], question=question, text=str(q.get("text", ""))[:20000])))
             if self.path != "/api/check": return self.send(404, dict(error="Not found"))
             told = q.get("told") or {}
             if told.get("kind") not in TYPES: return self.send(400, dict(error="Choose what you were told first."))
             told = dict(kind=told["kind"], amount=int(told["amount"]) if told.get("amount") else None)
             if q.get("sample"):
-                a = saved(q["sample"]) if q["sample"] in SAMPLES else None; source = "saved"
+                a = saved(q["sample"]) if q["sample"] in SAMPLES else None
                 if a is None: return self.send(503, dict(error="Patram's saved answers for the sample papers have not been added yet."))
-            else:
-                base64.b64decode(q.get("image", ""), validate=True); a = live(q["image"]); source = "live"
-                if a is None: return self.send(503, dict(error="Patram is not connected, so I can only check the sample papers right now."))
-            self.send(200, dict(judge(told, a), source=source))
+                return self.send(200, dict(judge(told, a), source="saved"))
+            if base64.b64decode(q.get("image", ""), validate=True)[:3] != b"\xff\xd8\xff": raise ValueError("not a JPEG")
+            if not DESK.open(): return self.send(503, dict(error=CLOSED))
+            self.send(200, dict(job=DESK.add(kind="read", image=q["image"], told=told)))
         except (ValueError, KeyError, TypeError): self.send(400, dict(error="I could not understand that request."))
-        except OSError: self.send(502, dict(error="I could not reach Patram. Please try again."))
+        except OSError: self.send(502, dict(error="Patram is busy. Please try again in a minute."))
 
 if __name__ == "__main__":
     print(f"Saakshi is at http://localhost:{PORT}/?k={KEY}", flush=True)

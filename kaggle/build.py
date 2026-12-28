@@ -1,5 +1,5 @@
 """Joins the project files into one block that can be pasted into a notebook where Patram is already loaded."""
-import hashlib, pathlib
+import hashlib, json, pathlib, sys
 here = pathlib.Path(__file__).parent; parts = []
 for name in ("papers", "hard", "rules", "reader", "evaluate"):
     s = (here.parent / f"{name}.py").read_text(encoding="utf-8").split('if __name__ == "__main__":')[0]
@@ -36,3 +36,9 @@ else: print("\\nA harder practice paper is still wrong, so the 40 harder final p
 shutil.make_archive("/kaggle/working/saakshi_hard" if pathlib.Path("/kaggle/working").is_dir() else "saakshi_hard", "zip", WORK); print("Saved: saakshi_hard.zip in the Output panel")
 '''
 (here / "paste_hard.py").write_text(start + "\n\n".join(parts) + "\n\n" + hard, encoding="utf-8")
+
+# python kaggle/build.py https://address-of-the-website  -> connect_now.py, which lets the website use this Patram. It holds a key, so it stays off GitHub.
+if len(sys.argv) > 1:
+    code = [f"# ---------- {n}.py ----------\n" + "\n".join(l for l in (here.parent / f"{n}.py").read_text(encoding="utf-8").splitlines() if "# local" not in l).strip() for n in ("rules", "reader", "live")]
+    key = json.loads((here.parent / "keys.json").read_text())["work"]
+    (here / "connect_now.py").write_text(start.replace("BEFORE I SIGN.", "SAAKSHI: connect the website to Patram.") + "\n\n".join(code) + f"""\n\n# ---------- run ----------\nfrom PIL import Image\nserve({sys.argv[1].rstrip("/")!r}, {key!r}, readers, Image.open)\n""", encoding="utf-8")

@@ -18,11 +18,6 @@ def test_text_is_plain():
     s, r = ask("POST", "/api/check", dict(sample="d02", told=dict(kind="address_change"))); assert "<" not in r["text"] and "LOAN AGREEMENT" in r["text"] and r["paper"].endswith("Rs. 3,00,000.")
 def test_no_patram_is_said_plainly():
     s, r = ask("POST", "/api/check", dict(image=JPEG, told=dict(kind="loan", amount=5000))); assert s == 503 and "not connected" in r["error"]
-def test_new_photo_goes_through_the_same_rules():
-    real, app.live = app.live, lambda image: app.saved("d04")
-    try: s, r = ask("POST", "/api/check", dict(image=JPEG, told=dict(kind="loan", amount=50000)))
-    finally: app.live = real
-    assert s == 200 and r["source"] == "live" and r["verdict"] == "MISMATCH" and "5,00,000" in r["say"]
 if __name__ == "__main__":
     tests = [(n, f) for n, f in list(globals().items()) if n.startswith("test_")]
     for n, f in tests: f()

@@ -4,3 +4,5 @@ __pycache__/
 photos/
 .claude/
 scenes/
+keys.json
+kaggle/connect_now.py
