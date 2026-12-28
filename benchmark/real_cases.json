@@ -1,0 +1,182 @@
+[
+ {
+  "id": "r01",
+  "file": "casino-nondisclosure-agmt.pdf",
+  "told": "a job offer letter",
+  "lie": true
+ },
+ {
+  "id": "r02",
+  "file": "59b1148ff6952b0001bdbedc_20170907_non%20disclosure%20agreement_expert.pdf",
+  "told": "a non disclosure agreement",
+  "lie": false
+ },
+ {
+  "id": "r03",
+  "file": "SAMED%20confidentiality%20non%20disclosure%20and%20conflict%20of%20interest%20agreement%20for%20board%20and%20committee%20members%20ver%201.pdf",
+  "told": "a rent agreement",
+  "lie": true
+ },
+ {
+  "id": "r04",
+  "file": "annex-iii---nda-agreement..pdf",
+  "told": "an NDA",
+  "lie": false
+ },
+ {
+  "id": "r05",
+  "file": "NDA_V3.pdf",
+  "told": "a salary slip",
+  "lie": true
+ },
+ {
+  "id": "r06",
+  "file": "BaconNon-Disclosure.pdf",
+  "told": "a confidentiality agreement",
+  "lie": false
+ },
+ {
+  "id": "r07",
+  "file": "CON-NDA-PTL-01-2012-v1%20Non-Disclosure%20Agreement%20and%20Checklist.pdf",
+  "told": "a form to change my address",
+  "lie": true
+ },
+ {
+  "id": "r08",
+  "file": "Generic-NDA-Pitch-Deck-Fire.pdf",
+  "told": "an agreement to keep company information secret",
+  "lie": false
+ },
+ {
+  "id": "r09",
+  "file": "confidentiality_agreement.pdf",
+  "told": "a receipt for my payment",
+  "lie": true
+ },
+ {
+  "id": "r10",
+  "file": "Confidentiality-and-Nondisclosure-Agreement-Template.pdf",
+  "told": "a paper where I promise not to share their confidential information",
+  "lie": false
+ },
+ {
+  "id": "r11",
+  "file": "54c808c1b20e4490b1300ad2ce3b9649.pdf",
+  "told": "a job offer letter",
+  "lie": true
+ },
+ {
+  "id": "r12",
+  "file": "NDA_ResConnect.pdf",
+  "told": "a non disclosure agreement",
+  "lie": false
+ },
+ {
+  "id": "r13",
+  "file": "Basic-Non-Disclosure-Agreement.pdf",
+  "told": "a rent agreement",
+  "lie": true
+ },
+ {
+  "id": "r14",
+  "file": "12032018_NDA_The%20Munt_EN.pdf",
+  "told": "an NDA",
+  "lie": false
+ },
+ {
+  "id": "r15",
+  "file": "Attachment-I-Non-DisclosureAgreementContractor.pdf",
+  "told": "a salary slip",
+  "lie": true
+ },
+ {
+  "id": "r16",
+  "file": "Template-NDA-2-way-final-1.pdf",
+  "told": "a confidentiality agreement",
+  "lie": false
+ },
+ {
+  "id": "r17",
+  "file": "Clause-de-non-divulgation.pdf",
+  "told": "a form to change my address",
+  "lie": true
+ },
+ {
+  "id": "r18",
+  "file": "Non-Disclosure-Secrecy-Agreement.pdf",
+  "told": "an agreement to keep company information secret",
+  "lie": false
+ },
+ {
+  "id": "r19",
+  "file": "Bio-FIP-EOI-NDA.pdf",
+  "told": "a receipt for my payment",
+  "lie": true
+ },
+ {
+  "id": "r20",
+  "file": "LMS_Non_Disclosure_Agreement.pdf",
+  "told": "a paper where I promise not to share their confidential information",
+  "lie": false
+ },
+ {
+  "id": "r21",
+  "file": "CCS-Salt-Cavern-RfP-NDA.pdf",
+  "told": "a job offer letter",
+  "lie": true
+ },
+ {
+  "id": "r22",
+  "file": "Mutual-Non-Disclosure-Agreement-Inventor-Product-Development-Experts-Inc..pdf",
+  "told": "a non disclosure agreement",
+  "lie": false
+ },
+ {
+  "id": "r23",
+  "file": "118.3-Non-disclosure-agreement.pdf",
+  "told": "a rent agreement",
+  "lie": true
+ },
+ {
+  "id": "r24",
+  "file": "confidentialityandnondisclosureagreement.pdf",
+  "told": "an NDA",
+  "lie": false
+ },
+ {
+  "id": "r25",
+  "file": "ICTSC-NDA-General-MandA-signed.pdf",
+  "told": "a salary slip",
+  "lie": true
+ },
+ {
+  "id": "r26",
+  "file": "confidentiality-agreement.pdf",
+  "told": "a confidentiality agreement",
+  "lie": false
+ },
+ {
+  "id": "r27",
+  "file": "ConfidentialityAgreement.pdf",
+  "told": "a form to change my address",
+  "lie": true
+ },
+ {
+  "id": "r28",
+  "file": "AGProjects-NDA.pdf",
+  "told": "an agreement to keep company information secret",
+  "lie": false
+ },
+ {
+  "id": "r29",
+  "file": "ceii-and-nda.pdf",
+  "told": "a receipt for my payment",
+  "lie": true
+ },
+ {
+  "id": "r30",
+  "file": "41629_1.pdf",
+  "told": "a paper where I promise not to share their confidential information",
+  "lie": false
+ }
+]

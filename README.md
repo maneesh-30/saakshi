@@ -35,7 +35,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `print_these.pdf` | The 10 papers to print and photograph with a real phone |
 | `results/` | The Kaggle reports and every raw answer Patram gave |
 | `run_all.py` | Recomputes every result from those answers |
-| `fresh.py`, `bad_photos.py`, `benchmark/` | The fresh papers, the spoiled photos and the public contract benchmark |
+| `fresh.py`, `bad_photos.py`, `real_papers.py`, `benchmark/` | The fresh papers, the spoiled photos, 30 real contracts and the public contract benchmark |
 | `rules_first.py` | The rules as they were when the harder test was read |
 | `make_page.py`, `docs/` | Builds the judges' page from the saved answers |
 | `WRITEUP.md` | The two-page write-up |
