@@ -12,7 +12,7 @@ Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bhara
 
 **For judges**
 
-- [Watch the film](docs/film.mp4), under two minutes, narrated and captioned
+- [Watch the film](docs/film.mp4), about two minutes, narrated and captioned
 - [Read the write-up](docs/saakshi-writeup.pdf), two pages
 - Open `docs/index.html` in a browser to try eight test papers. It needs no Patram and no server
 - Run `python run_all.py` to work out every result again from Patram's saved answers. It takes a few seconds and needs no GPU
