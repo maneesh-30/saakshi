@@ -1,0 +1,23 @@
+"""Joins the project files into one block that can be pasted into a notebook where Patram is already loaded."""
+import hashlib, pathlib
+here = pathlib.Path(__file__).parent; parts = []
+for name in ("papers", "rules", "reader", "evaluate"):
+    s = (here.parent / f"{name}.py").read_text(encoding="utf-8").split('if __name__ == "__main__":')[0]
+    parts.append(f"# ---------- {name}.py ----------\n" + "\n".join(l for l in s.splitlines() if "# local" not in l).strip())
+version = hashlib.sha256("".join(parts).encode()).hexdigest()[:12]
+start = "# BEFORE I SIGN. Run this in the notebook where Patram is already loaded (steps 1 to 3 done).\n" + \
+        'if "readers" not in globals(): raise SystemExit("Patram is not loaded here. Run steps 1, 2 and 3 of the notebook first.")\n'
+run = f'''# ---------- run ----------
+import shutil
+VERSION = "{version}"   # fingerprint of the papers, questions and rules used
+WORK = pathlib.Path("/kaggle/working" if pathlib.Path("/kaggle/working").is_dir() else ".") / "before_i_sign"; WORK.mkdir(exist_ok=True)
+report, rows = score(DEV, read_all(DEV, readers, WORK / "dev_reads.json")); report = f"version {{VERSION}}\\n" + report
+(WORK / "dev_report.txt").write_text(report, encoding="utf-8"); print(report)
+if all(r["got"]["verdict"] == r["truth"]["expect"] for r in rows):
+    print("\\nPractice papers all right. Now the 40 final papers, read once.")
+    report, rows = score(TEST, read_all(TEST, readers, WORK / "test_reads.json")); report = f"version {{VERSION}}\\n" + report
+    (WORK / "test_report.txt").write_text(report, encoding="utf-8"); print(report)
+else: print("\\nA practice paper is still wrong, so the 40 final papers were not touched.")
+shutil.make_archive(str(WORK), "zip", WORK); print("Saved: before_i_sign.zip in the Output panel")
+'''
+(here / "paste_final.py").write_text(start + "\n\n".join(parts) + "\n\n" + run, encoding="utf-8")
