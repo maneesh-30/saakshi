@@ -19,7 +19,7 @@ Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bhara
 
 ## How it works
 
-1. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads a photo of the paper. It answers four separate questions: copy the text, say what signing it means, list the empty spaces, and say if the whole paper matches what the person was told. If an amount is missing, it is asked about the money again. If the person was told it is a simple form, it is also asked to quote any sentence that hides a loan, guarantee, gift, sale, insurance or power of attorney.
+1. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads a photo of the paper. It answers four separate questions: copy the text, say what signing it means, list the empty spaces, and say if the whole paper matches what the person was told. If an amount is missing, it is asked about the money again. If the person was told it is a simple form, it is also asked to quote any sentence that hides a promise. Then it is shown each sentence alone, on a small picture, and asked if that sentence makes the signer pay, gives property away, or lets someone else act for them.
 2. Plain rules, with no AI, check those answers against each other and against what the person was told.
 3. The result is one of three: **mismatch**, **no mismatch found**, or **cannot tell, ask someone you trust**.
 
@@ -32,6 +32,7 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `papers.py` | Draws the made-up papers and their right answers |
 | `hard.py` | Draws the harder papers: several amounts on a page, and promises hidden in small print |
 | `reader.py` | The questions we ask Patram |
+| `each.py` | Asks Patram about a simple form one sentence at a time |
 | `rules.py` | Compares the answers and decides |
 | `app.py`, `told.py` | The website's server, and how it understands what a person says they were told |
 | `other.py` | Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter: combines Patram's opinion with rules about the title and wording |
@@ -40,12 +41,12 @@ Saakshi never says a paper is safe to sign. It is not legal advice.
 | `web/` | The phone screens. `app.js` moves between them, `voice.js` speaks and listens, `camera.js` guides the camera, `find.js` finds the paper in the picture |
 | `evaluate.py` | Reads the papers and scores the results |
 | `kaggle/` | One block to run the evaluation on a free Kaggle GPU |
-| `samples/` | 16 practice and 40 final papers, the same again for the harder test, 40 fresh papers, and 10 papers to print |
+| `samples/` | 16 practice and 40 final papers, the same again for the harder test, two sets of 40 fresh papers, and 10 papers to print |
 | `print_these.pdf` | The 10 papers to print and photograph with a real phone |
 | `results/` | The Kaggle reports and every raw answer Patram gave |
 | `run_all.py` | Recomputes every result from those answers |
 | `fresh.py`, `bad_photos.py`, `real_papers.py`, `benchmark/` | The fresh papers, the spoiled photos, 30 real contracts and the public contract benchmark |
-| `rules_first.py` | The rules as they were when the harder test was read |
+| `rules_first.py`, `rules_second.py` | The rules as they were when the harder test and the first fresh test were read |
 | `make_page.py`, `docs/` | Builds the judges' page from the saved answers |
 | `WRITEUP.md` | The two-page write-up |
 
@@ -75,6 +76,14 @@ Reading papers with Patram needs a GPU. On Kaggle, run `kaggle/load_patram.py`, 
 ## Results
 
 <!--RESULTS-->
+**40 fresh papers, before the redesign**, read once. This is the test that made us redesign it
+
+|  | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| Saakshi | 10 of 20 | 0 of 20 | 17 |
+| Patram, told exactly what to look for | 17 of 20 | 3 of 20 | 0 |
+| Plain Patram, one question | 10 of 20 | 0 of 20 | 0 |
+
 **40 harder papers**, read once, with the rules as they were then
 
 |  | Lies caught | False alarms | Not sure |
@@ -111,7 +120,7 @@ Saakshi also uses the second row's answer as one of its inputs, so the rows are 
 
 An idea we tried and did not keep: answer only when three questions agree. It stayed silent on more than half the pages and missed most of the false statements, so on this benchmark one plain question was better. The app does not use it. Each case uses one page we chose, not the whole contract, so the scores can't be compared with published ones.
 
-**Bad photos** of 14 of the harder papers. The first number uses the rules as they were. The second uses the rules now. We changed them after seeing these same papers unspoiled, so the second number is not a fair test. When the bottom was cut off, the lie was often out of sight and Saakshi missed 3. Afterwards we made the app say it is not sure when it sees no place to sign. On these saved answers that changes all 6 cut-off papers it had passed, and none of 66 whole ones.
+**Bad photos** of 14 of the harder papers. The first number uses the rules as they were. The second uses the rules of the fresh test. We changed them after seeing these same papers unspoiled, so the second number is not a fair test. When the bottom was cut off, the lie was often out of sight and Saakshi missed 3. Afterwards we made the app say it is not sure when it sees no place to sign. On these saved answers that changes all 6 cut-off papers it had passed, and none of 66 whole ones.
 
 | Photo | Lies caught | False alarms | Not sure |
 | --- | --- | --- | --- |
@@ -120,7 +129,7 @@ An idea we tried and did not keep: answer only when three questions agree. It st
 | Blurry | 5 of 7 / 6 of 7 | 2 of 7 / 0 of 7 | 4 / 1 |
 | Bottom cut off | 3 of 7 / 3 of 7 | 2 of 7 / 1 of 7 | 4 / 4 |
 
-**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and longer for a simple form, which gets one extra question. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
+**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and a simple form takes longer. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
 
 ## Limits

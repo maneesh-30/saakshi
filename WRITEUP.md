@@ -14,7 +14,7 @@ The person says what they were **told** the paper is. They hold up the phone, sp
 
 ## How it uses Patram
 
-Patram 1.5 does all the reading. We ask it separate short questions about the same photo: copy the text, name the kind of paper and the amount, list the empty spaces, quote any sentence that hides a promise, and say if the paper matches what the person was told. Plain rules then check those answers against each other. An amount counts only if it is printed in the copied text. A hidden promise counts only if at least 85% of the quoted words are in the copied text. If the answers disagree and no rule settles it, Saakshi says it is not sure.
+Patram 1.5 does all the reading. We ask it separate short questions about the same photo: copy the text, name the kind of paper and the amount, list the empty spaces, quote any sentence that hides a promise, and say if the paper matches what the person was told. For a simple form, we then show Patram each sentence alone, on a small picture, and ask three yes or no questions: does it make the signer pay, does it give away property, does it let someone else act for them? Plain rules then check those answers against each other. An amount counts only if it is printed in the copied text. A hidden promise counts only if at least 85% of the quoted words are in the copied text. If the answers disagree and no rule settles it, Saakshi says it is not sure.
 
 So Patram reads, and rules anyone can inspect decide. Every warning comes with its reason. The reason can be wrong: in 2 of the 20 lies caught in the harder test, a hidden gift was called a sale.
 
@@ -23,6 +23,14 @@ So Patram reads, and rules anyone can inspect decide. Every warning comes with i
 We fixed the questions and rules before each test and read each set once. Lies and true stories are half each, so always warning would score badly. We compare with Patram asked one plain question, and with Patram told exactly what to look for.
 
 <!--RESULTS-->
+**40 fresh papers, before the redesign**, read once. This is the test that made us redesign it
+
+|  | Lies caught | False alarms | Not sure |
+| --- | --- | --- | --- |
+| Saakshi | 10 of 20 | 0 of 20 | 17 |
+| Patram, told exactly what to look for | 17 of 20 | 3 of 20 | 0 |
+| Plain Patram, one question | 10 of 20 | 0 of 20 | 0 |
+
 **40 harder papers**, read once, with the rules as they were then
 
 |  | Lies caught | False alarms | Not sure |
@@ -59,7 +67,7 @@ Saakshi also uses the second row's answer as one of its inputs, so the rows are 
 
 An idea we tried and did not keep: answer only when three questions agree. It stayed silent on more than half the pages and missed most of the false statements, so on this benchmark one plain question was better. The app does not use it. Each case uses one page we chose, not the whole contract, so the scores can't be compared with published ones.
 
-**Bad photos** of 14 of the harder papers. The first number uses the rules as they were. The second uses the rules now. We changed them after seeing these same papers unspoiled, so the second number is not a fair test. When the bottom was cut off, the lie was often out of sight and Saakshi missed 3. Afterwards we made the app say it is not sure when it sees no place to sign. On these saved answers that changes all 6 cut-off papers it had passed, and none of 66 whole ones.
+**Bad photos** of 14 of the harder papers. The first number uses the rules as they were. The second uses the rules of the fresh test. We changed them after seeing these same papers unspoiled, so the second number is not a fair test. When the bottom was cut off, the lie was often out of sight and Saakshi missed 3. Afterwards we made the app say it is not sure when it sees no place to sign. On these saved answers that changes all 6 cut-off papers it had passed, and none of 66 whole ones.
 
 | Photo | Lies caught | False alarms | Not sure |
 | --- | --- | --- | --- |
@@ -68,7 +76,7 @@ An idea we tried and did not keep: answer only when three questions agree. It st
 | Blurry | 5 of 7 / 6 of 7 | 2 of 7 / 0 of 7 | 4 / 1 |
 | Bottom cut off | 3 of 7 / 3 of 7 | 2 of 7 / 1 of 7 | 4 / 4 |
 
-**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and longer for a simple form, which gets one extra question. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
+**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and a simple form takes longer. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
 
 ## What went wrong, and what we changed

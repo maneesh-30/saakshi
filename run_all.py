@@ -6,7 +6,7 @@ import contextlib, io, json, math, pathlib, sys
 from evaluate import score
 from hard import HARD_DEV, HARD_TEST
 from papers import DEV, TEST
-import rules, rules_first
+import rules, rules_first, rules_second
 HERE = pathlib.Path(__file__).parent
 def load(f): return json.loads((HERE / f).read_text(encoding="utf-8")) if (HERE / f).exists() else None
 def span(k, n, z=1.96):
@@ -59,19 +59,24 @@ def timing():
     papers_ = [sum(v["seconds"] for k, v in r.items() if k not in ("plain", "careful")) for r in load("results/final_answers.json").values()]
     one = sum(papers_) / len(papers_); full = one + sum(q["plain"]) / len(q["plain"])   # the careful question is as short as the plain one
     return {k: sum(v) / len(v) for k, v in q.items()}, one, full
+def sentence_seconds():
+    """Seconds of one T4 to ask about every sentence of one simple form, from test 4. Four questions were waiting at a time for two T4s. Internet time is included."""
+    s = [r["sentences"]["seconds"] for r in (load("results/fresh_2_answers.json") or {}).values() if "sentences" in r]; return sum(s) / len(s) / 2 if s else None
 def speed():
-    q, one, full = timing(); print("\n6. SPEED AND COST, Patram 1.5 in 4-bit on one T4")
+    q, one, full = timing(); print("\n7. SPEED AND COST, Patram 1.5 in 4-bit on one T4")
     print("   seconds per question: " + ", ".join(f"{k} {v:.1f}" for k, v in q.items()))
     print(f"   three questions {one:.1f} s per paper; with the careful question too, about {full:.1f} s\n   {60 / full:.1f} pages a minute, ${full / 3600 * T4_DOLLARS * 1000:.2f} of GPU time per 1,000 pages at ${T4_DOLLARS} an hour")
+    if sentence_seconds(): print(f"   asking about each sentence of a simple form adds about {sentence_seconds():.0f} s, internet time included")
     s = load("results/speed_answers.json")
     if s:
         for k, v in s.items(): print(f"   {k}: {sum(sum(a['seconds'] for a in r.values()) for r in v['reads'].values()) / len(v['reads']):.1f} s per paper, {v['gigabytes']} GB of GPU memory")
     else: print("   4-bit against full precision: not measured yet (kaggle/paste_speed.py)")
-PARTS = (("all questions", ()), ("without the hidden promise question", ("extra",)), ("without the whole-paper question", ("careful",)), ("without either", ("extra", "careful")), ("only kind and amount, checked against the copied text", ("extra", "careful", "money", "empty")))
+PARTS = (("all questions", ()), ("without asking about each sentence", ("sentences",)), ("without the hidden promise question", ("extra",)), ("without the whole-paper question", ("careful",)), ("without either", ("extra", "careful")), ("only kind and amount, checked against the copied text", ("extra", "careful", "money", "empty", "sentences")))
 def parts_rows(cases, reads, check):
     """-> [(name, lies caught, lies, false alarms, true papers, not sure)] with some of Patram's answers taken away"""
     out = []
     for name, gone in PARTS:
+        if gone and not any(g in r for g in gone for r in reads.values()): continue
         rows = score(cases, {k: {q: v for q, v in r.items() if q not in gone} for k, r in reads.items()}, check)[1]; n = lambda want, v: sum(r["got"]["verdict"] == v for r in rows if (r["truth"]["expect"] == "MISMATCH") == want)
         lies = sum(r["truth"]["expect"] == "MISMATCH" for r in rows); out.append((name, n(True, "MISMATCH"), lies, n(False, "MISMATCH"), len(rows) - lies, n(True, "CANNOT TELL") + n(False, "CANNOT TELL")))
     return out
@@ -97,20 +102,21 @@ def contracts_table(table):
     return table(("", "Gave an answer", "Wrong when it did", "False statements found", "Called a false one true", "Right, of all pages"), [(r["name"], f"{r['said']} of {r['pages']}", f"{r['wrong']} of {r['said']} ({r['wrong'] / r['said']:.0%})", f"{r['found']} of {r['false']}", str(r["fooled"]), f"{r['right']} of {r['pages']}") for r in rows]) if (rows := contract_rows("final")) else ""
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    from fresh import FRESH; import bad_photos
+    from fresh import FINAL, FRESH; import bad_photos
     papers("1. EASY TEST, read once", TEST, "results/final_answers.json")
     papers("2. HARDER TEST, read once (rules as they were then)", HARD_TEST, "results/hard_final_answers.json", rules_first.check)
-    papers("3. FRESH TEST, read once after fixing what test 2 found (rules as they are now)", FRESH, "results/fresh_answers.json")
-    parts("   WHAT EACH QUESTION ADDS, test 2", HARD_TEST, "results/hard_final_answers.json", rules_first.check); parts("   WHAT EACH QUESTION ADDS, test 3", FRESH, "results/fresh_answers.json", rules.check)
-    print("\n4. BAD PHOTOS of 14 papers from test 2"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way))]
-    print("   the same answers with the rules as they are now. We had seen these papers, but not these photos, when we changed the rules"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way, rules.check))]
+    papers("3. FRESH TEST, read once after fixing what test 2 found (rules as they were then)", FRESH, "results/fresh_answers.json", rules_second.check)
+    papers("4. SECOND FRESH TEST, read once after the redesign that test 3 led to (rules as they are now)", FINAL, "results/fresh_2_answers.json")
+    parts("   WHAT EACH QUESTION ADDS, test 2", HARD_TEST, "results/hard_final_answers.json", rules_first.check); parts("   WHAT EACH QUESTION ADDS, test 3", FRESH, "results/fresh_answers.json", rules_second.check); parts("   WHAT EACH QUESTION ADDS, test 4", FINAL, "results/fresh_2_answers.json", rules.check)
+    print("\n5. BAD PHOTOS of 14 papers from test 2"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way))]
+    print("   the same answers with the rules of test 3. We had seen these papers, but not these photos, when we changed the rules"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way, rules_second.check))]
     import app; cut, full = [0, 0], [0, 0]
     for cases, name in [(TEST, "final"), (HARD_DEV, "hard_practice"), (HARD_TEST, "hard_final")] + [(bad_photos.CASES, "bad_" + w.replace(" ", "_")) for w in bad_photos.WAYS]:
         a = load(f"results/{name}_answers.json") or {}
-        for r in score(cases, a)[1] if a else ():
+        for r in score(cases, a, rules_second.check)[1] if a else ():
             if r["got"]["verdict"] == "NO MISMATCH": k = cut if "cut_off" in name else full; k[1] += 1; k[0] += app.whole(dict(r["got"], text=a[r["id"]]["copy"]["text"]))["verdict"] == "CANNOT TELL"
     print(f"   added after this test: no place to sign means not sure. It changes {cut[0]} of the {cut[1]} cut-off papers that were passed, and {full[0]} of {full[1]} whole ones")
-    print("\n5. REAL CONTRACTS"); import real_papers; real_papers.report(); contracts()
+    print("\n6. REAL CONTRACTS"); import real_papers; real_papers.report(); contracts()
     speed()
     papers("PRACTICE for test 2 (used to build the rules, so not proof)", HARD_DEV, "results/hard_practice_answers.json")
     print("\nOTHER KINDS OF PAPERS"); import runpy; runpy.run_path(str(HERE / "score_other.py"), run_name="__main__")

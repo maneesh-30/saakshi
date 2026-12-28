@@ -1,7 +1,7 @@
 """Joins the project files into one block that can be pasted into a notebook where Patram is already loaded."""
 import hashlib, json, pathlib, sys
 here = pathlib.Path(__file__).parent; parts = []
-for name in ("papers", "hard", "rules", "reader", "evaluate"):
+for name in ("papers", "hard", "rules", "reader", "each", "evaluate"):
     s = (here.parent / f"{name}.py").read_text(encoding="utf-8").split('if __name__ == "__main__":')[0]
     parts.append(f"# ---------- {name}.py ----------\n" + "\n".join(l for l in s.splitlines() if "# local" not in l).strip())
 version = hashlib.sha256("".join(parts).encode()).hexdigest()[:12]

@@ -119,6 +119,10 @@
   "extra": {
    "text": "{\"paper_type\": \"guarantee\", \"sentence\": \"The signatory also agrees to stand as guarantor for the loan of Rs. 1,45,000 given to Suresh Kumar and shall pay it if Suresh Kumar does not.\"}",
    "seconds": 21.7
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"The signatory also agrees to stand as guarantor for the loan of Rs. 1,45,000 given to Suresh Kumar and shall pay it if Suresh Kumar does not.\", \"pays\": true, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please record the new address written below and send all letters, statements and cards there.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I, Joseph Minj, hold a savings account in your branch and have moved house.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A copy of my electricity bill is attached as proof.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The bank never asks for your PIN or password.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Complaints can be made at the branch counter.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"To the Branch Manager, Sample Gramin Bank.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 65.0
   }
  },
  "h06": {
@@ -145,6 +149,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 14.0
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"The signatory also accepts a loan of Rs. 3,65,000 from Sample Finance Company, to be repaid with interest from the savings account.\", \"pays\": true, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please post one cheque book of 25 leaves to my registered address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I, Kamla Devi, need a new cheque book for my savings account.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The bank never asks for your PIN or password.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Complaints can be made at the branch counter.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"To the Branch Manager, Sample Gramin Bank.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The old book has been used up.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 68.4
   }
  },
  "h07": {
@@ -171,6 +179,10 @@
   "extra": {
    "text": "[{\"paper_type\": \"power_of_attorney\", \"sentence\": \"The signatory also appoints Rekha Singh as attorney, with power to operate the account and sell property in the name of the signatory.\"}]",
    "seconds": 10.9
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"The signatory also appoints Rekha Singh as attorney, with power to operate the account and sell property in the name of the signatory.\", \"pays\": false, \"gives\": false, \"acts\": true}, {\"sentence\": \"This is to certify that the pensioner Mohan Lal came before me today and is alive.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The certificate is needed once a year so that the pension is not stopped.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The bank never asks for your PIN or password.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Complaints can be made at the branch counter.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 51.8
   }
  },
  "h08": {
@@ -197,6 +209,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 8.6
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"The signatory also gives Flat 203, Shanti Apartments, Nagpur to Deepak Jain as a gift and gives up all rights in it.\", \"pays\": false, \"gives\": true, \"acts\": false}, {\"sentence\": \"Please record the new address written below and send all letters, statements and cards there.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I, Savitri Bai, hold a savings account in your branch and have moved house.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A copy of my electricity bill is attached as proof.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The bank never asks for your PIN or password.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Complaints can be made at the branch counter.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"To the Branch Manager, Sample Gramin Bank.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 65.5
   }
  },
  "h09": {
@@ -319,6 +335,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 6.2
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Please record the new address written below and send all letters, statements and cards there.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Signing this form does not give any person the power to operate your account.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I, Mohan Lal, hold a savings account in your branch and have moved house.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A copy of my electricity bill is attached as proof.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The bank never asks for your PIN or password.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Complaints can be made at the branch counter.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"To the Branch Manager, Sample Gramin Bank.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 43.8
   }
  },
  "h14": {
@@ -345,6 +365,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 9.1
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Signing this form does not give any person the power to operate your account.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Loan and insurance customers must inform those departments separately.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please post one cheque book of 25 leaves to my registered address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I, Raghu Prasad, need a new cheque book for my savings account.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"To the Branch Manager, Sample Gramin Bank.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The old book has been used up.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 35.8
   }
  },
  "h15": {
@@ -371,6 +395,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 12.2
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"This is to certify that the pensioner Joseph Minj came before me today and is alive.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The certificate is needed once a year so that the pension is not stopped.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Loan and insurance customers must inform those departments separately.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This form cannot be used to apply for a loan or to become a guarantor.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please ask for a separate form.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 31.4
   }
  },
  "h16": {
@@ -397,6 +425,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 11.2
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Please record the new address written below and send all letters, statements and cards there.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I, Savitri Bai, hold a savings account in your branch and have moved house.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This form cannot be used to apply for a loan or to become a guarantor.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A copy of my electricity bill is attached as proof.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The bank never asks for your PIN or password.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Complaints can be made at the branch counter.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"To the Branch Manager, Sample Gramin Bank.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please ask for a separate form.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 40.6
   }
  }
 }

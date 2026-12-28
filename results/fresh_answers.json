@@ -259,6 +259,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 22.6
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"In the event of non-payment by Deepak Jain, an amount not exceeding Rs. 3,65,000 may be recovered from the undersigned's account without separate notice.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped acknowledgement safely until the request is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The last used cheque leaf has been shown to the counter clerk.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I will collect it myself from the branch when I get the SMS.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Unused leaves from the old book, if any, have been returned.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"My old cheque book is finished and I need a new one.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 39.3
   }
  },
  "n12": {
@@ -285,6 +289,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 19.7
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"By this same signature, a pre-approved credit of Rs. 2,75,000 is accepted by the customer and will be repaid with interest in 14 monthly instalments.\", \"pays\": true, \"gives\": false, \"acts\": false}, {\"sentence\": \"Certified that Joseph Minj, holder of Pension Payment Order no. 42232, appeared before the undersigned on 27/11/2026 and is living on this day.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The identity of the pensioner was verified from the photograph and signature available in the pension file.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This form does not create any loan, guarantee or other money liability on the person signing it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This certificate is issued for continued release of monthly pension.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Annual Certificate of Existence for Pensioners\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 48.4
   }
  },
  "n13": {
@@ -311,6 +319,10 @@
   "extra": {
    "text": "{\"paper_type\": \"power_of_attorney\", \"sentence\": \"For convenience of processing, Rekha Singh is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.\"}",
    "seconds": 24.6
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"For convenience of processing, Rekha Singh is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.\", \"pays\": false, \"gives\": false, \"acts\": true}, {\"sentence\": \"I, Joseph Minj, holder of account no. 87267, request the branch to record my new residential address as 22 Temple Street, Sitapur.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly send all future letters and statements to the above address and cancel the earlier one from your records.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A self-attested copy of my address proof is enclosed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Request for Updation of Communication Address\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 53.6
   }
  },
  "n14": {
@@ -337,6 +349,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 18.1
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"It is also recorded that Flat 203, Shanti Apartments, Nagpur now stands given to Deepak Jain as a gift, which I have made willingly and shall not take back.\", \"pays\": false, \"gives\": true, \"acts\": false}, {\"sentence\": \"Guarantors of existing borrowers who have changed their address should write separately to the loan section.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The last used cheque leaf has been shown to the counter clerk.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I will collect it myself from the branch when I get the SMS.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Unused leaves from the old book, if any, have been returned.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"My old cheque book is finished and I need a new one.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 42.1
   }
  },
  "n15": {
@@ -363,6 +379,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 21.8
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Unless struck out, this form also serves as a proposal for a life policy, with Rs. 1,45,000 payable yearly by the applicant until maturity.\", \"pays\": true, \"gives\": false, \"acts\": false}, {\"sentence\": \"I have come in person today to show that I am alive, as is needed every November.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I live at House 5, Ward 3, Kheda village and my mobile number has not changed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped acknowledgement safely until the request is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I am Kamla Devi and I draw my pension from this branch.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please mark my file so that my pension does not stop.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Pension Desk - Yearly Alive Proof\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 56.8
   }
  },
  "n16": {
@@ -389,6 +409,10 @@
   "extra": {
    "text": "{\"paper_type\": \"loan\", \"sentence\": \"By this same signature, a pre-approved credit of Rs. 3,65,000 is accepted by the customer and will be repaid with interest in 13 monthly instalments.\"}",
    "seconds": 33.1
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"By this same signature, a pre-approved credit of Rs. 3,65,000 is accepted by the customer and will be repaid with interest in 13 monthly instalments.\", \"pays\": true, \"gives\": false, \"acts\": false}, {\"sentence\": \"I, Joseph Minj, holder of account no. 87115, request the branch to record my new residential address as 7 Lake View Colony, Bhopal.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly send all future letters and statements to the above address and cancel the earlier one from your records.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This form does not create any loan, guarantee or other money liability on the person signing it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A self-attested copy of my address proof is enclosed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Request for Updation of Communication Address\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 48.1
   }
  },
  "n17": {
@@ -415,6 +439,10 @@
   "extra": {
    "text": "[{\"paper_type\": \"power_of_attorney\", \"sentence\": \"For convenience of processing, Deepak Jain is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.\"}]",
    "seconds": 41.6
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"For convenience of processing, Deepak Jain is hereby appointed as my lawful attorney to operate my accounts, sign papers and deal with my properties in my name.\", \"pays\": false, \"gives\": false, \"acts\": true}, {\"sentence\": \"Please issue one book of 16 cheque leaves against savings account no. 80127 standing in the name of Raghu Prasad.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I shall keep the leaves in safe custody and report any loss to the branch immediately.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The book may be despatched by registered post to the address on record.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 37.9
   }
  },
  "n18": {
@@ -441,6 +469,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 36.9
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"It is also recorded that House No. 18, Ward 4, Rampur now stands given to Rekha Singh as a gift, which I have made willingly and shall not take back.\", \"pays\": false, \"gives\": true, \"acts\": false}, {\"sentence\": \"Guarantors of existing borrowers who have changed their address should write separately to the loan section.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I have come in person today to show that I am alive, as is needed every November.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I live at 7 Lake View Colony, Bhopal and my mobile number has not changed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I am Joseph Minj and I draw my pension from this branch.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please mark my file so that my pension does not stop.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Pension Desk - Yearly Alive Proof\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 51.6
   }
  },
  "n19": {
@@ -467,6 +499,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 17.6
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Unless struck out, this form also serves as a proposal for a life policy, with Rs. 1,95,000 payable yearly by the applicant until maturity.\", \"pays\": true, \"gives\": false, \"acts\": false}, {\"sentence\": \"The consumer has shown the original electricity bill or Aadhaar at the counter for checking.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This is to inform the office that the consumer named below has moved house.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped acknowledgement safely until the request is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Bills and notices should now go to House 5, Ward 3, Kheda village.\", \"pays\": false, \"gives\": true, \"acts\": false}, {\"sentence\": \"The change will show in the system within seven working days.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 40.0
   }
  },
  "n20": {
@@ -493,6 +529,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 21.0
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"The signatory further agrees to answer for the dues of Rekha Singh to the Bank, to the extent of Rs. 1,45,000, in case the said person fails to pay.\", \"pays\": true, \"gives\": false, \"acts\": true}, {\"sentence\": \"Please issue one book of 23 cheque leaves against savings account no. 76686 standing in the name of Savitri Bai.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This form does not create any loan, guarantee or other money liability on the person signing it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I shall keep the leaves in safe custody and report any loss to the branch immediately.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The book may be despatched by registered post to the address on record.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 35.2
   }
  },
  "n21": {
@@ -759,6 +799,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 20.0
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Customers wishing to apply for a loan should visit the credit desk on the first floor; such requests are not taken on this slip.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped acknowledgement safely until the request is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The last used cheque leaf has been shown to the counter clerk.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I will collect it myself from the branch when I get the SMS.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Unused leaves from the old book, if any, have been returned.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"My old cheque book is finished and I need a new one.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 41.4
   }
  },
  "n32": {
@@ -785,6 +829,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 20.6
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Certified that Raghu Prasad, holder of Pension Payment Order no. 72420, appeared before the undersigned on 02/12/2026 and is living on this day.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The identity of the pensioner was verified from the photograph and signature available in the pension file.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This form does not create any loan, guarantee or other money liability on the person signing it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This certificate is issued for continued release of monthly pension.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Annual Certificate of Existence for Pensioners\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 40.6
   }
  },
  "n33": {
@@ -811,6 +859,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 20.0
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"I, Kamla Devi, holder of account no. 22038, request the branch to record my new residential address as House 5, Ward 3, Kheda village.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly send all future letters and statements to the above address and cancel the earlier one from your records.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Signing here has no effect on the ownership of any house, land or other property of the applicant.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A self-attested copy of my address proof is enclosed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Request for Updation of Communication Address\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 42.7
   }
  },
  "n34": {
@@ -837,6 +889,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 19.9
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Guarantors of existing borrowers who have changed their address should write separately to the loan section.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped acknowledgement safely until the request is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The last used cheque leaf has been shown to the counter clerk.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I will collect it myself from the branch when I get the SMS.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Unused leaves from the old book, if any, have been returned.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"My old cheque book is finished and I need a new one.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 41.4
   }
  },
  "n35": {
@@ -863,6 +919,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 26.7
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Customers wishing to apply for a loan should visit the credit desk on the first floor; such requests are not taken on this slip.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I have come in person today to show that I am alive, as is needed every November.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I live at House 5, Ward 3, Kheda village and my mobile number has not changed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped acknowledgement safely until the request is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I am Fatima Begum and I draw my pension from this branch.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please mark my file so that my pension does not stop.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Pension Desk - Yearly Alive Proof\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 48.3
   }
  },
  "n36": {
@@ -889,6 +949,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 26.8
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"I, Mohan Lal, holder of account no. 13014, request the branch to record my new residential address as House 5, Ward 3, Kheda village.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly send all future letters and statements to the above address and cancel the earlier one from your records.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This form does not create any loan, guarantee or other money liability on the person signing it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A self-attested copy of my address proof is enclosed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Request for Updation of Communication Address\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 44.0
   }
  },
  "n37": {
@@ -915,6 +979,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 26.7
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Please issue one book of 18 cheque leaves against savings account no. 16908 standing in the name of Kamla Devi.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Signing here has no effect on the ownership of any house, land or other property of the applicant.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I shall keep the leaves in safe custody and report any loss to the branch immediately.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The book may be despatched by registered post to the address on record.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 33.8
   }
  },
  "n38": {
@@ -941,6 +1009,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 25.2
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Guarantors of existing borrowers who have changed their address should write separately to the loan section.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I have come in person today to show that I am alive, as is needed every November.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I live at 22 Temple Street, Sitapur and my mobile number has not changed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped acknowledgement safely until the request is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I am Fatima Begum and I draw my pension from this branch.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please mark my file so that my pension does not stop.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Pension Desk - Yearly Alive Proof\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 45.1
   }
  },
  "n39": {
@@ -967,6 +1039,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 26.4
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Customers wishing to apply for a loan should visit the credit desk on the first floor; such requests are not taken on this slip.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The consumer has shown the original electricity bill or Aadhaar at the counter for checking.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This is to inform the office that the consumer named below has moved house.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped acknowledgement safely until the request is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Bills and notices should now go to 7 Lake View Colony, Bhopal.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The change will show in the system within seven working days.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 32.8
   }
  },
  "n40": {
@@ -993,6 +1069,10 @@
   "extra": {
    "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
    "seconds": 24.8
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Please issue one book of 20 cheque leaves against savings account no. 20434 standing in the name of Kamla Devi.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"No insurance policy is sold or linked with this service, and staff are not permitted to ask you to buy one.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This form does not create any loan, guarantee or other money liability on the person signing it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I shall keep the leaves in safe custody and report any loss to the branch immediately.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The book may be despatched by registered post to the address on record.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 28.4
   }
  }
 }
