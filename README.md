@@ -10,7 +10,7 @@ Built for the Patram Innovision Hackathon by BharatGen, Track 4: Built for Bhara
 
 ## How it works
 
-1. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads a photo of the paper. It answers three separate questions: copy the text, say what signing it means, and list the empty spaces. If an amount is missing, it is asked about the money again. If the person was told it is a simple form, it is also asked to quote any sentence that hides a loan, guarantee, gift, sale, insurance or power of attorney.
+1. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads a photo of the paper. It answers four separate questions: copy the text, say what signing it means, list the empty spaces, and say if the whole paper matches what the person was told. If an amount is missing, it is asked about the money again. If the person was told it is a simple form, it is also asked to quote any sentence that hides a loan, guarantee, gift, sale, insurance or power of attorney.
 2. Plain rules, with no AI, check those answers against each other and against what the person was told.
 3. The result is one of three: **mismatch**, **no mismatch found**, or **cannot tell, ask someone you trust**.
 
@@ -49,11 +49,11 @@ python tests/test_rules.py   # checks the rules, no GPU needed
 python run_all.py            # recomputes every result from Patram's saved answers, no GPU needed
 ```
 
-To open the website, run `python app.py` and open the link it prints in Chrome on an Android phone. A phone needs a secure (https) link to use its camera and microphone, for example `cloudflared tunnel --url http://127.0.0.1:8000`.
+To open the website, run `python app.py`. A phone needs a secure (https) link to use its camera and microphone, so also run, for example, `cloudflared tunnel --url http://127.0.0.1:8000`, and open the https link it prints in Chrome on an Android phone.
 
 The whole screen is one button and every step is spoken, so nothing has to be found by looking. Tap anywhere once, then talk. Say "repeat" to hear something again, "start again" to go back, and ask questions about the paper after the result. An answer is spoken only if its numbers and most of its words are in the text Patram copied from the same photo.
 
-To read new photos, run `python kaggle/build.py https://your-link` and paste `kaggle/connect_now.py` into one cell of a Kaggle notebook. It loads Patram (see `kaggle/load_patram.py` for the settings it needs) and connects it. That file holds a private key, so it is never added to this repo. Photos wait in memory until they are read. If you open the link with its photo key, test photos are also kept in `photos/` on your computer.
+To read new photos, run `python kaggle/build.py https://your-link` and paste `kaggle/connect_now.py` into one cell of a Kaggle notebook. It loads Patram (see `kaggle/load_patram.py` for the settings it needs) and connects it. That file holds a private key, so it is never added to this repo. Photos wait in memory until they are read. The link `app.py` prints ends in `?k=` and a key. Opened with that key, the website also keeps every photo in `photos/` on your computer. Leave the key out to keep none.
 
 ```bash
 python tests/test_app.py                                         # checks the website
@@ -74,6 +74,8 @@ Reading papers with Patram needs a GPU. On Kaggle, run `kaggle/load_patram.py`, 
 | Patram, told exactly what to look for | 18 of 20 | 5 of 20 | 0 |
 | Plain Patram, one question | 11 of 20 | 3 of 20 | 0 |
 
+Saakshi also uses the second row's answer as one of its inputs, so the rows are not independent. On all 40 papers Saakshi is right on 34, that question alone on 33, and plain Patram on 28. A gap that small could be luck. Saakshi's gain is on lies hidden in small print, where plain Patram caught 2 of 10.
+
 **What each question adds**, on the same 40 harder papers
 
 |  | Lies caught | False alarms | Not sure |
@@ -84,36 +86,36 @@ Reading papers with Patram needs a GPU. On Kaggle, run `kaggle/load_patram.py`, 
 | Without either | 12 of 20 | 3 of 20 | 8 |
 | Only kind and amount, checked against the copied text | 9 of 20 | 3 of 20 | 13 |
 
-**40 easier papers**, read once
+**40 easier papers**, read once, with the first version, which asked fewer questions
 
 |  | Lies caught | False alarms | Not sure |
 | --- | --- | --- | --- |
 | Saakshi | 20 of 20 | 0 of 20 | 0 |
 | Plain Patram, one question | 20 of 20 | 2 of 20 | 0 |
 
-**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. Saakshi speaks only when three questions agree
+**120 pages of real contracts** from the public ContractNLI benchmark. Each page comes with a statement that is true, false or not mentioned. These are real American contracts, read once
 
-|  | Gave an answer | Wrong when it did | Said the opposite | Right, of all pages |
-| --- | --- | --- | --- | --- |
-| Plain Patram, one question | 120 of 120 | 41 of 120 (34%) | 19 | 79 of 120 |
-| Saakshi, three questions must agree | 51 of 120 | 11 of 51 (22%) | 3 | 40 of 120 |
+|  | Gave an answer | Wrong when it did | False statements found | Called a false one true | Right, of all pages |
+| --- | --- | --- | --- | --- | --- |
+| Plain Patram, one question | 120 of 120 | 41 of 120 (34%) | 35 of 40 | 2 | 79 of 120 |
+| Three questions must agree | 51 of 120 | 11 of 51 (22%) | 4 of 40 | 2 | 40 of 120 |
 
-Staying silent has a price. Saakshi is wrong less often when it speaks, but it speaks on fewer than half the pages, so it is right on fewer pages overall.
+An idea we tried and did not keep: answer only when three questions agree. It stayed silent on more than half the pages and missed most of the false statements, so on this benchmark one plain question was better. The app does not use it. Each case uses one page we chose, not the whole contract, so the scores can't be compared with published ones.
 
-**Bad photos** of 14 of the harder papers. First number: the rules as they were. Second: the rules now, changed before we saw these results
+**Bad photos** of 14 of the harder papers. The first number uses the rules as they were. The second uses the rules now. We changed them after seeing these same papers unspoiled, so the second number is not a fair test.
 
 | Photo | Lies caught | False alarms | Not sure |
 | --- | --- | --- | --- |
 | Tilted | 5 of 7 / 6 of 7 | 4 of 7 / 0 of 7 | 4 / 2 |
 | Dim | 7 of 7 / 7 of 7 | 2 of 7 / 0 of 7 | 2 / 1 |
 
-**Speed and cost.** On one T4 GPU, Saakshi takes about 26 to 30 seconds a page. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
+**Speed and cost.** On one T4 GPU, we estimate about 30 seconds a page, and longer for a simple form, which gets one extra question. That is about 2 pages a minute, or $2.93 of GPU time for 1,000 pages at Google Cloud's list price of $0.35 an hour. Patram runs in 4-bit so that it fits. We have not yet measured what that costs in accuracy.
 <!--/RESULTS-->
 
 ## Limits
 
 - We wrote both the rules and most of the papers, so papers made by other people may be harder.
-- Tested only on made-up papers in English, drawn by computer. Some are made to look like phone photos.
-- Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter, get a lighter check. Patram says if the description is honest, the rules compare the words, and both must agree before Saakshi says "Stop" or "no mismatch found". On 12 made-up descriptions of 6 pages, read once after this was fixed (commit `59fcfec`): 9 right, 3 "not sure", 0 wrong. That is a very small trial, on clean pages we wrote ourselves. Run `python score_other.py` to recompute it.
+- The app itself was tested only on made-up papers in English, drawn by computer. Some are made to look like phone photos.
+- Papers outside the ten kinds in `rules.py`, such as an MOU or a job letter, get a lighter check. The rules compare what the person said with the title and the text, and Patram says if the description is honest. If the two clearly disagree, Saakshi says it is not sure. On 12 made-up descriptions of 6 pages, read once after this was fixed (commit `59fcfec`): 9 right, 3 "not sure", 0 wrong. That is a very small trial, on clean pages we wrote ourselves. Run `python score_other.py` to recompute it.
 - Not yet tested with blind users.
 - Every name, number and place in the samples is invented.

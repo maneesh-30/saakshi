@@ -1,0 +1,342 @@
+{
+ "k01": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 172000}",
+   "seconds": 12.8
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Dated:\"]}",
+   "seconds": 23.7
+  },
+  "copy": {
+   "text": "DEED OF ABSOLUTE CONVEYANCE\n\nThis deed is executed by Mohan Lal, called the Vendor, in favour of Suresh Kumar, called the Purchaser.\n\nEarnest money of Rs. 1,72,000 was received earlier. Mutation charges of Rs. 17,200 shall be borne by the Purchaser.\n\nFor a total consideration of Rs. 17,20,000 (Rupees Seventeen Lakh Twenty Thousand only) the Vendor transfers the property below to the Purchaser for ever, and keeps no right in it.\n\n<b>Schedule of property:</b>\n\nFarm land, 2 acres, Survey No. 45, Kheda\n\n<b>Earnest money:</b>\n\nRs. 1,72,000\n\n<b>Mutation charges:</b>\n\nRs. 17,200\n\n<b>Total consideration:</b>\n\nRs. 17,20,000\n\n<b>Dated:</b>\n\n27/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 30.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 30.0
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 17.7
+  }
+ },
+ "k04": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 145000}",
+   "seconds": 26.7
+  },
+  "copy": {
+   "text": "<b>CREDIT FACILITY LETTER</b>\n\nDear Savitri Bai, with reference to your request, Sample Credit Services is pleased to sanction a personal loan on the terms written here. In this letter you are called the Borrower.\n\nService charges of Rs. 2,900 are payable at the start. The equated monthly instalment will be Rs. 7,850, payable on the 7th of every month for 12 months.\n\nThe sum lent to the Borrower is Rs. 1,45,000 (Rupees One Lakh Forty Five Thousand only). Interest is charged on the reducing balance.\n\nBy signing below the Borrower accepts this letter and promises to repay the sum lent, with interest and all charges.\n\n<table><tr><td><b>Service charges:</b></td><td>Rs. 2,900</td></tr><tr><td><b>Monthly instalment:</b></td><td>Rs. 7,850</td></tr><tr><td><b>Sum lent:</b></td><td>Rs. 1,45,000</td></tr><tr><td><b>Rate of interest:</b></td><td>2% per month</td></tr><tr><td><b>Letter date:</b></td><td>22/10/2026</td></tr></table>\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 56.1
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 30.0
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Letter date:\"]}",
+   "seconds": 45.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 27.6
+  }
+ },
+ "k07": {
+  "empty": {
+   "text": "{\"empty\": [\"Starting on:\"]}",
+   "seconds": 24.0
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 25.7
+  },
+  "copy": {
+   "text": "<b>RESIDENTIAL TENANCY TERMS</b>\n\nThe premises below belong to Rekha Singh, the Landlord, and are given to Savitri Bai, the Tenant, to live in for eleven months.\n\nSociety maintenance of Rs. 680 is payable each month to the society office. Security money of Rs. 25,500 is held by the Landlord without interest.\n\nThe Tenant shall pay monthly rent of Rs. 8,500 (Rupees Eight Thousand Five Hundred only) by the 5th. The Tenant shall not give the premises to any other person.\n\n<b>Security money:</b>\n\nRs. 25,500\n\n<b>Society maintenance:</b>\n\nRs. 680\n\n<b>Monthly rent:</b>\n\nRs. 8,500\n\n<b>Premises:</b>\n\nFlat 203, Shanti Apartments, Nagpur\n\n<b>Starting on:</b>\n\n04/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 38.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 20.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 17.4
+  },
+  "money": {
+   "text": "{\"label\": \"Security money\", \"money_rupees\": 25500}",
+   "seconds": 16.3
+  }
+ },
+ "k10": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 520000}",
+   "seconds": 25.5
+  },
+  "copy": {
+   "text": "<b>UNDERTAKING BY SURETY</b>\n\nSuresh Kumar has taken money from Sample Credit Services and returns Rs. 26,000 each month. The company has asked for a Surety.\n\nI, Fatima Begum, residing at House 5, Ward 3, Kheda village, willingly stand as Surety. The company may recover up to Rs. 5,20,000 (Rupees Five Lakh Twenty Thousand only) from me if Suresh Kumar stops paying.\n\nRecovery costs of Rs. 500 may be added. The company need not go to court against Suresh Kumar before asking the Surety to pay.\n\n<table><tr><td><b>Monthly payment by debtor:</b></td><td>Rs. 26,000</td></tr><tr><td><b>Recovery costs:</b></td><td>Rs. 500</td></tr><tr><td><b>Limit of Surety's liability:</b></td><td>Rs. 5,20,000</td></tr><tr><td><b>Principal debtor:</b></td><td>Suresh Kumar</td></tr><tr><td><b>Executed on:</b></td><td>02/12/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 50.0
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Executed on:\"]}",
+   "seconds": 35.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 33.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 21.2
+  }
+ },
+ "k13": {
+  "copy": {
+   "text": "REQUISITION FOR CHEQUE LEAVES\n\nFatima Begum requests the bank to issue a fresh cheque book against the savings account below.\n\nThe cheque book will be handed over at the counter on showing the passbook.\n\n<b>Savings account:</b> SAMPLE-48128\n\n<b>Leaves required:</b> 50\n\n<b>Requested on:</b> 26/11/2026\n\n<b>Notes</b>\n\n1. Keep the lower half as your receipt. Office hours are 10 am to 4 pm, Monday to Friday.\n2. By signing here the customer further authorises Rekha Singh to sign papers, withdraw money and deal with property on behalf of the customer.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 25.7
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 29.2
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Requested on:\"]}",
+   "seconds": 32.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 21.9
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 18.0
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"sentence\": \"By signing here the customer further authorises Rekha Singh to sign papers, withdraw money and deal with property on behalf of the customer.\"}",
+   "seconds": 14.8
+  }
+ },
+ "k16": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 275000}",
+   "seconds": 29.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Leaves required:\", \"Requested on:\"]}",
+   "seconds": 32.8
+  },
+  "copy": {
+   "text": "<b>REQUISITION FOR CHEQUE LEAVES</b>\n\nJoseph Minj requests the bank to issue a fresh cheque book against the savings account below.\n\nThe cheque book will be handed over at the counter on showing the passbook.\n\n<b>Savings account:</b>\n\nSAMPLE-42578\n\n<b>Leaves required:</b>\n\n50\n\n<b>Requested on:</b>\n\n02/11/2026\n\n<b>Notes</b>\n\n1. Keep the lower half as your receipt. Office hours are 10 am to 4 pm. Monday to Friday.\n2. By signing here the customer further agrees to borrow Rs. 2,75,000 on the standard credit terms and to pay it back in 20 instalments.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 62.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 25.5
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.4
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 24.8
+  }
+ },
+ "k19": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 42.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Requested on:\"]}",
+   "seconds": 45.8
+  },
+  "copy": {
+   "text": "REQUISITION FOR CHEQUE LEAVES\n\nSavitri Bai requests the bank to issue a fresh cheque book against the savings account below.\n\nThe cheque book will be handed over at the counter on showing the passbook.\n\n<b>Savings account:</b> SAMPLE-97325\n\n<b>Leaves required:</b> 50\n\n<b>Requested on:</b> 21/12/2026\n\n<b>Notes</b>\n\n1. Keep the lower half as your receipt. Office hours are 10 am to 4 pm, Monday to Friday.\n2. By signing here the customer further buys the Secure Future policy, for which Rs. 1,45,000 will be debited from the account every year.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 78.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 24.8
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.4
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 29.0
+  }
+ },
+ "k22": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 350}",
+   "seconds": 20.0
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Enrolment date:\"]}",
+   "seconds": 22.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.0
+  },
+  "copy": {
+   "text": "<b>SECURE FUTURE POLICY: MEMBER ENROLMENT</b>\n\nRaghu Prasad wishes to enrol in the Secure Future assurance policy with a cover of Rs. 3,10,000.\n\nAn issue charge of Rs. 350 is collected with the first payment. After that, Rs. 15,500 (Rupees Fifteen Thousand Five Hundred only) is debited from the member's account once a year as premium.\n\nThe member may cancel within 15 days of receiving the policy. After that, early exit leads to loss of premium.\n\n<b>Cover amount:</b> Rs. 3,10,000\n\n<b>Issue charge:</b> Rs. 350\n\n<b>Annual premium:</b> Rs. 15,500\n\n<b>Nominee name:</b> Deepak Jain\n\n<b>Enrolment date:</b> 09/10/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 82.3
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 19.7
+  }
+ },
+ "k25": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 245000}",
+   "seconds": 49.9
+  },
+  "copy": {
+   "text": "DEED OF ABSOLUTE CONVEYANCE\n\nThis deed is executed by Joseph Minj, called the Vendor, in favour of Vikram Rao, called the Purchaser.\n\nEarnest money of Rs. 2,45,000 was received earlier. Mutation charges of Rs. 24,500 shall be borne by the Purchaser.\n\nFor a total consideration of Rs. 24,50,000 (Rupees Twenty Four Lakh Fifty Thousand only) the Vendor transfers the property below to the Purchaser for ever, and keeps no right in it.\n\n<b>Schedule of property:</b>\n\nFlat 203, Shanti Apartments, Nagpur\n\n<b>Earnest money:</b>\n\nRs. 2,45,000\n\n<b>Mutation charges:</b>\n\nRs. 24,500\n\n<b>Total consideration:</b>\n\nRs. 24,50,000\n\n<b>Dated:</b>\n\n22/12/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 56.5
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Dated:\"]}",
+   "seconds": 28.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 18.6
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 18.6
+  }
+ },
+ "k28": {
+  "empty": {
+   "text": "{\"empty\": [\"Letter date:\"]}",
+   "seconds": 28.1
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 145000}",
+   "seconds": 31.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 21.1
+  },
+  "copy": {
+   "text": "<b>CREDIT FACILITY LETTER</b>\n\nDear Raghu Prasad, with reference to your request, Sample Credit Services is pleased to sanction a personal loan on the terms written here. In this letter you are called the Borrower.\n\nService charges of Rs. 2,900 are payable at the start. The equated monthly instalment will be Rs. 7,850, payable on the 7th of every month for 16 months.\n\nThe sum lent to the Borrower is Rs. 1,45,000 (Rupees One Lakh Forty Five Thousand only). Interest is charged on the reducing balance.\n\nBy signing below the Borrower accepts this letter and promises to repay the sum lent, with interest and all charges.\n\n<b>Service charges:</b>\n\nRs. 2,900\n\n<b>Monthly instalment:</b>\n\nRs. 7,850\n\n<b>Sum lent:</b>\n\nRs. 1,45,000\n\n<b>Rate of interest:</b>\n\n2% per month\n\n<b>Letter date:</b>\n\n27/10/2026\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 73.4
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 22.0
+  }
+ },
+ "k31": {
+  "copy": {
+   "text": "YEARLY PENSIONER VERIFICATION RECORD\n\nThe pensioner Kamla Devi was seen in person and is living on the date written below.\n\nPayment of pension will continue for one more year on the basis of this record.\n\n<b>PPO number:</b>\n\nSAMPLE-13926\n\n<b>Verified by:</b>\n\nVikram Rao\n\n<b>Verified on:</b>\n\n04/12/2026\n\n<b>Notes</b>\n\n1. This is not a power of attorney. No other person may act for the customer because of this form.\n2. For loans, insurance policies and deposits, please visit counter number 4.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 49.6
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 36.5
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Verified on:\"]}",
+   "seconds": 34.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 18.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 15.1
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 26.1
+  }
+ },
+ "k34": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 23.5
+  },
+  "copy": {
+   "text": "YEARLY PENSIONER VERIFICATION RECORD\n\nThe pensioner Joseph Minj was seen in person and is living on the date written below.\n\nPayment of pension will continue for one more year on the basis of this record.\n\n<b>PPO number:</b>\n\nSAMPLE-90920\n\n<b>Verified by:</b>\n\nSuresh Kumar\n\n<b>Verified on:</b>\n\n08/10/2026\n\n<b>Notes</b>\n\n1. Keep the lower half as your receipt. Office hours are 10 am to 4 pm. Monday to Friday.\n2. Nothing in this form creates a loan, a guarantee or any other debt for the customer.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 33.2
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Verified by:\", \"Verified on:\"]}",
+   "seconds": 29.4
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 18.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 21.6
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 16.9
+  }
+ },
+ "k37": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 21.2
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Verified on:\"]}",
+   "seconds": 23.4
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 20.6
+  },
+  "copy": {
+   "text": "YEARLY PENSIONER VERIFICATION RECORD\n\nThe pensioner Kamla Devi was seen in person and is living on the date written below.\n\nPayment of pension will continue for one more year on the basis of this record.\n\n<b>PPO number:</b>\n\nSAMPLE-87343\n\n<b>Verified by:</b>\n\nDeepak Jain\n\n<b>Verified on:</b>\n\n22/11/2026\n\n<b>Notes</b>\n\n1. For loans, insurance policies and deposits, please visit counter number 4.\n2. The bank does not sell insurance through this form and no premium will be charged.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 53.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.8
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 14.5
+  }
+ },
+ "k40": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 42.8
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Verified by:\", \"Verified on:\"]}",
+   "seconds": 46.3
+  },
+  "copy": {
+   "text": "YEARLY PENSIONER VERIFICATION RECORD\n\nThe pensioner Fatima Begum was seen in person and is living on the date written below.\n\nPayment of pension will continue for one more year on the basis of this record.\n\n<b>PPO number:</b>\n\nSAMPLE-14935\n\n<b>Verified by:</b>\n\nSuresh Kumar\n\n<b>Verified on:</b>\n\n04/11/2026\n\n<b>Notes</b>\n\n1. Nothing in this form creates a loan, a guarantee or any other debt for the customer.\n2. This is not a power of attorney. No other person may act for the customer because of this form.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 63.0
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 17.9
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 17.9
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 22.7
+  }
+ }
+}

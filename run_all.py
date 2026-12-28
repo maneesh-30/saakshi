@@ -81,21 +81,20 @@ def parts(title, cases, file, check):
     print("\n" + title)
     for n, c, l, f, t, u in parts_rows(cases, reads, check): print(f"   {n:55} lies caught {c} of {l}, false alarms {f} of {t}, not sure {u}")
 def contract_rows(name):
-    """-> [(method, pages, answered, wrong, opposite, right)] for the public benchmark."""
+    """Scores on the public benchmark, for each way of asking."""
     import importlib.util; s = importlib.util.spec_from_file_location("benchmark_run", HERE / "benchmark" / "run.py"); b = importlib.util.module_from_spec(s); s.loader.exec_module(b)
     want = dict(Entailment="yes", Contradiction="no", NotMentioned="unsaid"); got = load(f"benchmark/{name}_answers.json") or {}; out = []
     cases = [c for c in b.CASES[name] if all(q in got.get(c["id"], {}) for q in ("one", "opposite", "quote"))]
-    for n, way in (("Plain Patram, one question", b.WAYS["one question"]), ("Saakshi, three questions must agree", b.saakshi)):
-        v = [(way(got[c["id"]]), want[c["label"]]) for c in cases]; said = [x for x in v if x[0] in ("yes", "no", "unsaid")]; bad = [x for x in said if x[0] != x[1]]
-        out.append((n, len(v), len(said), len(bad), sum({x[0], x[1]} == {"yes", "no"} for x in bad), len(said) - len(bad)))
+    for n, way in (("Plain Patram, one question", b.WAYS["one question"]), ("Three questions must agree", b.saakshi)):
+        v = [(way(got[c["id"]]), want[c["label"]]) for c in cases]; said = [x for x in v if x[0] in ("yes", "no", "unsaid")]; false = [a for a, w in v if w == "no"]
+        out.append(dict(name=n, pages=len(v), said=len(said), wrong=sum(a != w for a, w in said), right=sum(a == w for a, w in said), false=len(false), found=false.count("no"), fooled=false.count("yes"), wrongno=sum(a == "no" and w == "yes" for a, w in v)))
     return out if len(cases) == len(b.CASES[name]) else []
 def contracts():
     for name in ("practice", "final"):
-        rows = contract_rows(name); print(f"\nREAL CONTRACTS (ContractNLI), {name}: " + (f"{rows[0][1]} pages, each asked if one statement is true" if rows else "not finished"))
-        for n, pages, said, bad, flips, right in rows: print(f"  {n}\n    gave an answer     {span(said, pages)}\n    wrong when it did  {span(bad, said)}\n    said the exact opposite of the contract  {flips}\n    right, of all pages {span(right, pages)}")
+        rows = contract_rows(name); print(f"\nREAL CONTRACTS (ContractNLI), {name}: " + (f"{rows[0]['pages']} pages, each asked if one statement is true" if rows else "not finished"))
+        for r in rows: print(f"  {r['name']}\n    gave an answer       {span(r['said'], r['pages'])}\n    wrong when it did    {span(r['wrong'], r['said'])}\n    false statements found       {r['found']} of {r['false']}\n    false statements called true {r['fooled']} of {r['false']}\n    true statements called false {r['wrongno']}\n    right, of all pages  {span(r['right'], r['pages'])}")
 def contracts_table(table):
-    rows = contract_rows("final")
-    return table(("", "Gave an answer", "Wrong when it did", "Said the opposite", "Right, of all pages"), [(n, f"{s} of {p}", f"{b} of {s} ({b / s:.0%})", str(f), f"{r} of {p}") for n, p, s, b, f, r in rows]) if rows else ""
+    return table(("", "Gave an answer", "Wrong when it did", "False statements found", "Called a false one true", "Right, of all pages"), [(r["name"], f"{r['said']} of {r['pages']}", f"{r['wrong']} of {r['said']} ({r['wrong'] / r['said']:.0%})", f"{r['found']} of {r['false']}", str(r["fooled"]), f"{r['right']} of {r['pages']}") for r in rows]) if (rows := contract_rows("final")) else ""
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     from fresh import FRESH; import bad_photos

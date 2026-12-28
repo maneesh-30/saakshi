@@ -1,7 +1,7 @@
 """Papers outside the ten kinds in rules.py, such as an MOU or a job letter.
 
 Patram gives an opinion: is what the person was told an honest description? These rules compare the words, and decide.
-Both must agree before Saakshi says "Stop" or "no mismatch found". If they disagree, it says it is not sure.
+If the two clearly disagree, it says it is not sure.
 """
 import re
 from rules import MONEY, TYPES, check, first_json, inr_words, rupees
