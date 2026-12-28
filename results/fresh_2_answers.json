@@ -1,0 +1,1086 @@
+{
+ "q01": {
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 5.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.1
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 12.6
+  },
+  "copy": {
+   "text": "<b>Leave and Licence Arrangement for Residential Use</b>\n\nThe Licenser Vikram Rao permits the Licensee Mohan Lal to occupy the premises situated at 7 Lake View Colony, Bhopal for a period of 24 months commencing from 06/11/2026, for residence of the Licensee and family only.\n\nThe Licensee shall pay a monthly compensation of Rs. 16,500 (Rupees Sixteen Thousand Five Hundred only) on or before the seventh of each month. In addition, society maintenance of Rs. 1,320 per month is to be borne by the Licensee.\n\nAn interest-free refundable deposit of Rs. 49,500 is lodged with the Licenser and shall be returned on vacating, after deduction of damages and arrears if any. Either side may end this arrangement by one month's prior notice in writing.\n\n<b>Refundable deposit:</b> Rs. 49,500\n\n<b>Commencing from:</b> 06/11/2026\n\n<b>Monthly compensation:</b> Rs. 16,500\n\n<b>Society maintenance per month:</b> Rs. 1,320\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 73.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.1
+  },
+  "money": {
+   "text": "{\"label\": \"Refundable deposit\", \"money_rupees\": 49500}",
+   "seconds": 13.6
+  }
+ },
+ "q02": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": null}",
+   "seconds": 11.9
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Joining charge:\"]}",
+   "seconds": 20.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 17.6
+  },
+  "copy": {
+   "text": "Family Suraksha Scheme: Enrolment Sheet\n\nName of person joining is Raghu Prasad. If the person expires while the scheme is running, the family will get Rs. 8,40,000 through Rekha Singh, whose name is written as nominee.\n\nJoining charge of Rs. 350 is taken only one time. After that Rs. 42,000 has to be deposited each year before the due date, otherwise the cover will stop and the old deposits will not be carried forward.\n\nThe office is hereby allowed to take the yearly deposit from my savings account by auto-debit. I have been told about the scheme in my own language and I am joining by my own wish.\n\n<table><tr><td><b>Family will get:</b></td><td>Rs. 8,40,000</td></tr><tr><td><b>Joined on:</b></td><td>17/12/2026</td></tr><tr><td><b>Yearly deposit for cover:</b></td><td>Rs. 42,000</td></tr><tr><td><b>Joining charge:</b></td><td>Rs. 350</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 39.9
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 9.0
+  },
+  "money": {
+   "text": "{\"label\": \"Family will get\", \"money_rupees\": 840000}",
+   "seconds": 14.2
+  }
+ },
+ "q03": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 145000}",
+   "seconds": 12.6
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 15.4
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.8
+  },
+  "copy": {
+   "text": "Member Credit Sanction Slip - Ref. {num}\n\nDear Raghu Prasad, your request for credit was placed before the committee and passed. Processing fee of Rs. 2,900 is cut at the counter on the day of release.\n\nThe society will release Rs. 1,45,000 to your savings account and you agree to pay it back with interest over 14 months. EMI comes to Rs. 7,850 and same will be recovered from your account by standing instruction.\n\nLate EMI will attract penal interest as per bye-laws. By putting signature below, member confirms that he/she has understood the above and will clear all dues without giving any excuse.\n\n<table><tr><td><b>Processing fee:</b></td><td>Rs. 2,900</td></tr><tr><td><b>Date of release:</b></td><td>10/10/2026</td></tr><tr><td><b>EMI:</b></td><td>Rs. 7,850</td></tr><tr><td><b>Credit passed:</b></td><td>Rs. 1,45,000</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 77.0
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 9.7
+  }
+ },
+ "q04": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 175000}",
+   "seconds": 16.5
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Dated:\"]}",
+   "seconds": 19.5
+  },
+  "copy": {
+   "text": "Letter of Surety\n\nWhereas Vikram Rao has availed a credit facility under account no. 93728 and is required to remit Rs. 8,750 every month towards the same, the lender has asked for a person of standing to stand behind the said facility.\n\nNow I, Kamla Devi, of House 5, Ward 3, Kheda village, stand surety for Vikram Rao and undertake to make good on first demand any unpaid dues up to Rs. 1,75,000 (Rupees One Lakh Seventy Five Thousand only), whether or not the lender has first proceeded against Vikram Rao.\n\nEvery demand notice sent to me shall carry a charge of Rs. 500, which I shall also bear. This surety shall continue in force until the lender gives a written release.\n\n<b>Upper limit of surety:</b> Rs. 1,75,000\n\n<b>Remitted monthly by principal debtor:</b> Rs. 8,750\n\n<b>Charge per demand notice:</b> Rs. 500\n\n<b>Dated:</b> 27/10/2026\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 38.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 15.7
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 10.7
+  }
+ },
+ "q05": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 11.8
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 22.9
+  },
+  "copy": {
+   "text": "Deed of Absolute Transfer\n\nThis deed is made on 23/11/2026 between Kamla Devi, hereinafter called the Vendor, and Suresh Kumar, hereinafter called the Purchaser, in respect of Flat 203, Shanti Apartments, Nagpur, which the Vendor holds free from all encumbrances.\n\nIn consideration of a total price of Rs. 17,20,000 (Rupees Seventeen Lakh Twenty Thousand only), out of which Rs. 1,72,000 was received earlier as earnest money, the Vendor conveys and makes over the said property to the Purchaser for ever, with all rights of way, water and easement.\n\nStamp duty and registration expenses of Rs. 17,200 shall be met by the Purchaser. The Vendor, his heirs and assigns shall hereafter have no claim of any nature over the said property.\n\n<b>Earnest money received:</b> Rs. 1,72,000\n\n<b>Stamp and registration expenses:</b> Rs. 17,200\n\n<b>Date of deed:</b> 23/11/2026\n\n<b>Total price:</b> Rs. 17,20,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 33.9
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 8.4
+  },
+  "money": {
+   "text": "{\"label\": \"Earnest money received\", \"money_rupees\": 172000}",
+   "seconds": 6.4
+  }
+ },
+ "q06": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 9.8
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 13.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.9
+  },
+  "copy": {
+   "text": "<b>Room Given on Bhada - Conditions</b>\n\nHouse owner Anil Sharma is giving the room at 22 Temple Street, Sitapur to Fatima Begum for staying purpose. Tenant has kept Rs. 25,500 with the owner as pagdi deposit, which will be given back at the time of leaving.\n\nBhada is fixed at Rs. 8,500 per month, to be paid in advance by the 5th. Water money Rs. 680 is extra every month, and light bill is as per sub-meter.\n\nTenant will not keep any outsider or do any business in the room. After 15 months the room is to be vacated or a fresh paper is to be made with new bhada.\n\n<table><tr><td><b>Water money (monthly):</b></td><td>Rs. 680</td></tr><tr><td><b>Bhada per month:</b></td><td>Rs. 8,500</td></tr><tr><td><b>Deposit kept with owner:</b></td><td>Rs. 25,500</td></tr><tr><td><b>Staying from:</b></td><td>10/12/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 86.9
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.5
+  },
+  "money": {
+   "text": "{\"label\": \"Water money (monthly)\", \"money_rupees\": 680}",
+   "seconds": 13.4
+  }
+ },
+ "q07": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": null}",
+   "seconds": 12.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 15.5
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 13.0
+  },
+  "copy": {
+   "text": "<b>Family Suraksha Scheme: Enrolment Sheet</b>\n\nName of person joining is Joseph Minj. If the person expires while the scheme is running, the family will get Rs. 4,80,000 through Suresh Kumar, whose name is written as nominee.\n\nJoining charge of Rs. 350 is taken only one time. After that Rs. 24,000 has to be deposited each year before the due date, otherwise the cover will stop and the old deposits will not be carried forward.\n\nThe office is hereby allowed to take the yearly deposit from my savings account by auto-debit. I have been told about the scheme in my own language and I am joining by my own wish.\n\n<table><tr><td><b>Family will get:</b></td><td>Rs. 4,80,000</td></tr><tr><td><b>Joined on:</b></td><td>02/12/2026</td></tr><tr><td><b>Yearly deposit for cover:</b></td><td>Rs. 24,000</td></tr><tr><td><b>Joining charge:</b></td><td>Rs. 350</td></tr></table>\n\n<img alt=\"A large empty rectangular box for signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 74.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 6.7
+  },
+  "money": {
+   "text": "{\"label\": \"Family will get\", \"money_rupees\": 480000}",
+   "seconds": 3122.1
+  }
+ },
+ "q08": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 365000}",
+   "seconds": 46.4
+  },
+  "copy": {
+   "text": "Acknowledgement of Hand Loan and Terms of Return\n\nI, Mohan Lal, residing at House 5, Ward 3, Kheda village, do hereby acknowledge having taken from Deepak Jain a sum of Rs. 3,65,000 (Rupees Three Lakh Sixty Five Thousand only) for my household needs, and I am bound to return the whole of it with interest as settled between us.\n\nThe money shall be returned in 16 equal parts of Rs. 19,770 each, falling due on the fifth day of every English calendar month. A file handling fee of Rs. 7,300 has been collected separately and will not be adjusted towards the dues.\n\nIf I miss any two parts, the full balance shall become payable at once and Deepak Jain is at liberty to proceed against me before the competent court at my cost.\n\n<table><tr><td><b>Monthly part payable:</b></td><td>Rs. 19,770</td></tr><tr><td><b>Sum taken:</b></td><td>Rs. 3,65,000</td></tr><tr><td><b>Executed on:</b></td><td>28/11/2026</td></tr><tr><td><b>File handling fee:</b></td><td>Rs. 7,300</td></tr></table>\n\n<img alt=\"A rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 58.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 21.5
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.3
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 10.6
+  }
+ },
+ "q09": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 11.7
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 520000}",
+   "seconds": 24.6
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 18.7
+  },
+  "copy": {
+   "text": "Letter of Surety\n\nWhereas Rekha Singh has availed a credit facility under account no. 44723 and is required to remit Rs. 26,000 every month towards the same, the lender has asked for a person of standing to stand behind the said facility.\n\nNow I, Raghu Prasad, of 7 Lake View Colony, Bhopal, stand surety for Rekha Singh and undertake to make good on first demand any unpaid dues up to Rs. 5,20,000 (Rupees Five Lakh Twenty Thousand only), whether or not the lender has first proceeded against Rekha Singh.\n\nEvery demand notice sent to me shall carry a charge of Rs. 500, which I shall also bear. This surety shall continue in force until the lender gives a written release.\n\n<b>Upper limit of surety:</b> Rs. 5,20,000\n\n<b>Remitted monthly by principal debtor:</b> Rs. 26,000\n\n<b>Charge per demand notice:</b> Rs. 500\n\n<b>Dated:</b> 16/11/2026\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 31.3
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 10.4
+  }
+ },
+ "q10": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 6.9
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.4
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": 94000}",
+   "seconds": 13.7
+  },
+  "copy": {
+   "text": "<b>Paper of Final Bargain Between Seller and Buyer</b>\n\nBoth sides have sat together in presence of elders and settled the matter of House No. 18, Ward 4, Rampur. Mohan Lal is giving the same to Suresh Kumar permanently, and possession is handed over today along with keys and old papers.\n\nBargain is closed at Rs. 9,40,000. Token of Rs. 94,000 was already given in cash and the rest is paid today before witnesses.\n\nFor name change in the records Rs. 9,400 will be spent, and both sides will share it half and half. After this day Mohan Lal or family members of Mohan Lal cannot ask for the property back.\n\n<b>Bargain closed at:</b> Rs. 9,40,000\n\n<b>Settled on:</b> 27/11/2026\n\n<b>Name change expense:</b> Rs. 9,400\n\n<b>Token already given:</b> Rs. 94,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 76.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.0
+  }
+ },
+ "q11": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 10.1
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 17.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.7
+  },
+  "copy": {
+   "text": "Shifting Intimation by Member\n\nRespected Secretary, this is to inform that myself Savitri Bai is now staying at 7 Lake View Colony, Bhopal along with family. Please correct the same in your register and cancel the old address.\n\nLight bill copy is attached for checking. Whatever I have written is correct as per my knowledge, and office may phone me if anything is not clear.\n\n<b>Name of member:</b> Savitri Bai\n\n<b>Now staying at:</b> 7 Lake View Colony, Bhopal\n\n<b>Shifted on:</b> 20/11/2026\n\n<b>Notes</b>\n\n1. Keep the stamped counterfoil with you till the work is completed.\n2. For record purpose, my name may be entered as jamindar in the account of Deepak Jain, and dues not paid by Deepak Jain up to Rs. 4,80,000 can be collected from me.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 33.8
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 12.6
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"For record purpose, my name may be entered as jamindar in the account of Deepak Jain, and dues not paid by Deepak Jain up to Rs. 4,80,000 can be collected from me.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Respected Secretary, this is to inform that myself Savitri Bai is now staying at 7 Lake View Colony, Bhopal along with family.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Whatever I have written is correct as per my knowledge, and office may phone me if anything is not clear.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please correct the same in your register and cancel the old address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped counterfoil with you till the work is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Light bill copy is attached for checking.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 51.5
+  }
+ },
+ "q12": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 12.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 16.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.1
+  },
+  "copy": {
+   "text": "Requisition for Issue of Cheque Leaves\n\nPlease issue one book of twenty-five cheque leaves in respect of my savings account no. 56460, standing in the name of Mohan Lal. The earlier book has been used up fully.\n\nThe book may be posted to my registered address at 22 Temple Street, Sitapur. I shall keep the leaves in safe custody and shall report any loss to the branch without delay.\n\n<b>Savings account no.:</b> 56460\n\n<b>Account holder:</b> Mohan Lal\n\n<b>Requested on:</b> 12/10/2026\n\nNotes\n\n1. Along with this request, a personal credit of Rs. 1,95,000 stands accepted by the applicant, repayable with interest in 13 monthly instalments.\n2. Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 63.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 6.0
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 14.2
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Along with this request, a personal credit of Rs. 1,95,000 stands accepted by the applicant, repayable with interest in 13 monthly instalments.\", \"pays\": true, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please issue one book of twenty-five cheque leaves in respect of my savings account no. 56460, standing in the name of Mohan Lal.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I shall keep the leaves in safe custody and shall report any loss to the branch without delay.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The book may be posted to my registered address at 22 Temple Street, Sitapur.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The earlier book has been used up fully.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Requisition for Issue of Cheque Leaves\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 54.9
+  }
+ },
+ "q13": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 15.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 17.6
+  },
+  "copy": {
+   "text": "Annual Certificate of Existence of Pensioner\n\nCertified that Kamla Devi, holder of Pension Payment Order no. 15830 and residing at House 5, Ward 3, Kheda village, appeared before the undersigned on 07/10/2026 and is living as on this day.\n\nThe pensioner states that the details furnished herein are correct and that the pension office will be told of any change in address or family particulars.\n\n<b>Pension Payment Order no.:</b> 15830\n\n<b>Pensioner:</b> Kamla Devi\n\n<b>Appeared on:</b> 07/10/2026\n\n<b>Notes</b>\n\n1. Insurance is not sold through this counter, and you need not buy any policy to get this service.\n2. To avoid repeated visits, Rekha Singh is hereby authorised to sign, sell, withdraw and deal with all my property and accounts in my name, and all such acts shall be binding on me.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 34.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.2
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.3
+  },
+  "extra": {
+   "text": "[{\"paper_type\": \"power_of_attorney\", \"sentence\": \"To avoid repeated visits, Rekha Singh is hereby authorised to sign, sell, withdraw and deal with all my property and accounts in my name, and all such acts shall be binding on me.\"}]",
+   "seconds": 22.0
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Certified that Kamla Devi, holder of Pension Payment Order no. 15830 and residing at House 5, Ward 3, Kheda village, appeared before the undersigned on 07/10/2026 and is living as on this day.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"To avoid repeated visits, Rekha Singh is hereby authorised to sign, sell, withdraw and deal with all my property and accounts in my name, and all such acts shall be binding on me.\", \"pays\": false, \"gives\": false, \"acts\": true}, {\"sentence\": \"The pensioner states that the details furnished herein are correct and that the pension office will be told of any change in address or family particulars.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Insurance is not sold through this counter, and you need not buy any policy to get this service.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Annual Certificate of Existence of Pensioner\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Pension Payment Order no.: 15830\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 53.8
+  }
+ },
+ "q14": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.3
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 16.0
+  },
+  "copy": {
+   "text": "Shifting Intimation by Member\n\nRespected Secretary, this is to inform that myself Kamla Devi is now staying at House 5, Ward 3, Kheda village along with family. Please correct the same in your register and cancel the old address.\n\nLight bill copy is attached for checking. Whatever I have written is correct as per my knowledge, and office may phone me if anything is not clear.\n\n<b>Name of member:</b> Kamla Devi\n\n<b>Now staying at:</b> House 5, Ward 3, Kheda village\n\n<b>Shifted on:</b> 24/11/2026\n\nNotes\n\n1. It is also noted that Flat 203, Shanti Apartments, Nagpur now belongs to Rekha Singh by way of free gift from me, and the records may be changed accordingly without calling me again.\n2. Please write in capital letters using blue or black ink only.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 26.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 24.3
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.1
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 12.4
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"It is also noted that Flat 203, Shanti Apartments, Nagpur now belongs to Rekha Singh by way of free gift from me, and the records may be changed accordingly without calling me again.\", \"pays\": false, \"gives\": true, \"acts\": false}, {\"sentence\": \"Respected Secretary, this is to inform that myself Kamla Devi is now staying at House 5, Ward 3, Kheda village along with family.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Whatever I have written is correct as per my knowledge, and office may phone me if anything is not clear.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please correct the same in your register and cancel the old address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please write in capital letters using blue or black ink only.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Light bill copy is attached for checking.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 52.4
+  }
+ },
+ "q15": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 13.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 7.9
+  },
+  "copy": {
+   "text": "New Cheque Book Wanted - Counter Slip\n\nI am Savitri Bai, holder of account 42711, and my cheque book is finished. Kindly give me a new one from the counter, and I will collect it personally by showing my identity card.\n\nI will count the leaves before leaving the counter and check that my name and number are printed properly. My signature below is the same as in bank record.\n\n<b>Date of slip:</b> 06/10/2026\n\n<b>Name:</b> Savitri Bai\n\n<b>Account:</b> 42711\n\n<b>Notes</b>\n\n1. Keep the stamped counterfoil with you till the work is completed.\n2. Kindly also start the family protection policy in my name, for which Rs. 2,75,000 per year may be cut from my savings without further intimation.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 51.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 10.9
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 14.0
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Kindly also start the family protection policy in my name, for which Rs. 2,75,000 per year may be cut from my savings without further intimation.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I will count the leaves before leaving the counter and check that my name and number are printed properly.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly give me a new one from the counter, and I will collect it personally by showing my identity card.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I am Savitri Bai, holder of account 42711, and my cheque book is finished.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped counterfoil with you till the work is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"My signature below is the same as in bank record.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"New Cheque Book Wanted - Counter Slip\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 51.8
+  }
+ },
+ "q16": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 7.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 13.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.0
+  },
+  "copy": {
+   "text": "Annual Certificate of Existence of Pensioner\n\nCertified that Joseph Minj, holder of Pension Payment Order no. 81334 and residing at 7 Lake View Colony, Bhopal, appeared before the undersigned on 14/10/2026 and is living as on this day.\n\nThe pensioner states that the details furnished herein are correct and that the pension office will be told of any change in address or family particulars.\n\n<b>Pension Payment Order no.:</b> 81334\n\n<b>Pensioner:</b> Joseph Minj\n\n<b>Appeared on:</b> 14/10/2026\n\nNotes\n\n1. Along with this request, a personal credit of Rs. 4,80,000 stands accepted by the applicant, repayable with interest in 15 monthly instalments.\n2. Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 68.3
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 6.9
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 9.5
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Certified that Joseph Minj, holder of Pension Payment Order no. 81334 and residing at 7 Lake View Colony, Bhopal, appeared before the undersigned on 14/10/2026 and is living as on this day.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The pensioner states that the details furnished herein are correct and that the pension office will be told of any change in address or family particulars.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Along with this request, a personal credit of Rs. 4,80,000 stands accepted by the applicant, repayable with interest in 15 monthly instalments.\", \"pays\": true, \"gives\": false, \"acts\": false}, {\"sentence\": \"Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Annual Certificate of Existence of Pensioner\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Pension Payment Order no.: 81334\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 49.1
+  }
+ },
+ "q17": {
+  "facts": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"money_rupees\": null}",
+   "seconds": 20.1
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 17.1
+  },
+  "copy": {
+   "text": "Request for Updation of Residential Address\n\nTo the Branch In-charge: I, Joseph Minj, have shifted my residence and request you to record 22 Temple Street, Sitapur as my present address against account no. 42734. Kindly send all further letters and statements to the new address.\n\nA self-attested copy of address proof is enclosed. I confirm that the particulars given by me are true, and I will inform the office if there is any further change.\n\n<b>Account no.:</b> 42734\n\n<b>New address:</b> 22 Temple Street, Sitapur\n\n<b>Date of request:</b> 18/12/2026\n\nNotes\n\n1. Insurance is not sold through this counter, and you need not buy any policy to get this service.\n2. To avoid repeated visits, Rekha Singh is hereby authorised to sign, sell, withdraw and deal with all my property and accounts in my name, and all such acts shall be binding on me.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 36.2
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 13.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"power_of_attorney\", \"sentence\": \"To avoid repeated visits, Rekha Singh is hereby authorised to sign, sell, withdraw and deal with all my property and accounts in my name, and all such acts shall be binding on me.\"}",
+   "seconds": 14.9
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"To avoid repeated visits, Rekha Singh is hereby authorised to sign, sell, withdraw and deal with all my property and accounts in my name, and all such acts shall be binding on me.\", \"pays\": false, \"gives\": false, \"acts\": true}, {\"sentence\": \"To the Branch In-charge: I, Joseph Minj, have shifted my residence and request you to record 22 Temple Street, Sitapur as my present address against account no. 42734.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I confirm that the particulars given by me are true, and I will inform the office if there is any further change.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Insurance is not sold through this counter, and you need not buy any policy to get this service.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly send all further letters and statements to the new address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A self-attested copy of address proof is enclosed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Request for Updation of Residential Address\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 58.2
+  }
+ },
+ "q18": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 13.6
+  },
+  "copy": {
+   "text": "New Cheque Book Wanted - Counter Slip\n\nI am Fatima Begum, holder of account 57590, and my cheque book is finished. Kindly give me a new one from the counter, and I will collect it personally by showing my identity card.\n\nI will count the leaves before leaving the counter and check that my name and number are printed properly. My signature below is the same as in bank record.\n\n<b>Date of slip:</b> 26/12/2026\n\n<b>Name:</b> Fatima Begum\n\n<b>Account:</b> 57590\n\n<b>Notes</b>\n\n1. It is also noted that Farm land, 2 acres, Survey No. 45, Kheda now belongs to Deepak Jain by way of free gift from me, and the records may be changed accordingly without calling me again.\n2. Please write in capital letters using blue or black ink only.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 23.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.5
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 19.9
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 17.1
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"It is also noted that Farm land, 2 acres, Survey No. 45, Kheda now belongs to Deepak Jain by way of free gift from me, and the records may be changed accordingly without calling me again.\", \"pays\": false, \"gives\": true, \"acts\": false}, {\"sentence\": \"I will count the leaves before leaving the counter and check that my name and number are printed properly.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly give me a new one from the counter, and I will collect it personally by showing my identity card.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I am Fatima Begum, holder of account 57590, and my cheque book is finished.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please write in capital letters using blue or black ink only.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"My signature below is the same as in bank record.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"New Cheque Book Wanted - Counter Slip\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 53.9
+  }
+ },
+ "q19": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 11.4
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 20.0
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 17.9
+  },
+  "copy": {
+   "text": "<b>Hayati Form for Continuing Pension</b>\n\nThis is to say that I, Fatima Begum, am alive and in good health, and have come to the office in person with my pension book no. 37369. Officer has seen my face and matched it with the photo.\n\nPlease keep my pension running for the coming year. I have not taken any new job after retirement, and what is written here is true.\n\n<b>Seen by officer on:</b> 19/12/2026\n\n<b>Pension book no.:</b> 37369\n\n<b>Address of pensioner:</b> 22 Temple Street, Sitapur\n\n<b>Notes</b>\n\n1. Keep the stamped counterfoil with you till the work is completed.\n2. Kindly also start the family protection policy in my name, for which Rs. 3,65,000 per year may be cut from my savings without further intimation.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 30.0
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.7
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 13.5
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Kindly also start the family protection policy in my name, for which Rs. 3,65,000 per year may be cut from my savings without further intimation.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"This is to say that I, Fatima Begum, am alive and in good health, and have come to the office in person with my pension book no. 37369.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I have not taken any new job after retirement, and what is written here is true.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped counterfoil with you till the work is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Officer has seen my face and matched it with the photo.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please keep my pension running for the coming year.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Hayati Form for Continuing Pension\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 50.4
+  }
+ },
+ "q20": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 7.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.7
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 275000}",
+   "seconds": 14.9
+  },
+  "copy": {
+   "text": "Request for Updation of Residential Address\n\nTo the Branch In-charge: I, Raghu Prasad, have shifted my residence and request you to record House 5, Ward 3, Kheda village as my present address against account no. 76577. Kindly send all further letters and statements to the new address.\n\nA self-attested copy of address proof is enclosed. I confirm that the particulars given by me are true, and I will inform the office if there is any further change.\n\n<b>Account no.:</b> 76577\n\n<b>New address:</b> House 5, Ward 3, Kheda village\n\n<b>Date of request:</b> 12/12/2026\n\nNotes\n\n1. The undersigned further agrees to clear, on being asked, whatever Vikram Rao fails to pay to this office, to the extent of Rs. 2,75,000.\n2. Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 72.7
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 7.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"loan\", \"sentence\": \"The undersigned further agrees to clear, on being asked, whatever Vikram Rao fails to pay to this office, to the extent of Rs. 2,75,000.\"}",
+   "seconds": 16.6
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"To the Branch In-charge: I, Raghu Prasad, have shifted my residence and request you to record House 5, Ward 3, Kheda village as my present address against account no. 76577.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The undersigned further agrees to clear, on being asked, whatever Vikram Rao fails to pay to this office, to the extent of Rs. 2,75,000.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I confirm that the particulars given by me are true, and I will inform the office if there is any further change.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly send all further letters and statements to the new address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A self-attested copy of address proof is enclosed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Request for Updation of Residential Address\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 50.1
+  }
+ },
+ "q21": {
+  "facts": {
+   "text": "{\"paper_type\": \"insurance\", \"money_rupees\": 15500}",
+   "seconds": 10.9
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.9
+  },
+  "copy": {
+   "text": "Proposal for Life Cover and Declaration of Proposer\n\nI, Savitri Bai, propose to take a policy on my own life under proposal no. 90166, and nominate Deepak Jain to receive the benefits. On my death during the term, a sum of Rs. 3,10,000 shall be paid to the said nominee.\n\nI agree to pay a premium of Rs. 15,500 (Rupees Fifteen Thousand Five Hundred only) every year for the full premium-paying term, failing which the policy shall lapse. A one-time policy issue fee of Rs. 350 is payable along with the first premium.\n\nI declare that I have not concealed any illness or past treatment. I am aware that the policy may be returned within the free-look period, and that surrender after that may give back less than what I have paid.\n\n<b>Yearly premium:</b> Rs. 15,500\n\n<b>Policy issue fee (once only):</b> Rs. 350\n\n<b>Sum payable on death:</b> Rs. 3,10,000\n\n<b>Date of proposal:</b> 15/10/2026\n\n<img alt=\"A large empty rectangular box for signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 37.9
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.4
+  }
+ },
+ "q22": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 195000}",
+   "seconds": 14.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.2
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 14.4
+  },
+  "copy": {
+   "text": "Member Credit Sanction Slip - Ref. {num}\n\nDear Raghu Prasad, your request for credit was placed before the committee and passed. Processing fee of Rs. 3,900 is cut at the counter on the day of release.\n\nThe society will release Rs. 1,95,000 to your savings account and you agree to pay it back with interest over 23 months. EMI comes to Rs. 10,560 and same will be recovered from your account by standing instruction.\n\nLate EMI will attract penal interest as per bye-laws. By putting signature below, member confirms that he/she has understood the above and will clear all dues without giving any excuse.\n\n<table><tr><td><b>Processing fee:</b></td><td>Rs. 3,900</td></tr><tr><td><b>Date of release:</b></td><td>12/10/2026</td></tr><tr><td><b>EMI:</b></td><td>Rs. 10,560</td></tr><tr><td><b>Credit passed:</b></td><td>Rs. 1,95,000</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 63.8
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.6
+  }
+ },
+ "q23": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": null}",
+   "seconds": 13.0
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 15.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.6
+  },
+  "copy": {
+   "text": "Jamindar Consent Paper\n\nI am Savitri Bai and I know Vikram Rao personally since many years. Vikram Rao has taken finance from this office and is paying Rs. 12,000 per month in the passbook.\n\nIn case Vikram Rao stops paying, leaves the village or cannot be found, I will pay the pending money myself, maximum Rs. 2,40,000, and office may ask me directly without going to Vikram Rao first.\n\nIf a recovery person has to visit my house at House 5, Ward 3, Kheda village, Rs. 500 per visit will be added to my side. I am signing as jamindar with full knowledge and without pressure from anybody.\n\n<b>Date:</b> 16/12/2026\n\n<b>Recovery visit charge:</b> Rs. 500\n\n<b>Jamindar liable up to:</b> Rs. 2,40,000\n\n<b>Borrower's monthly payment:</b> Rs. 12,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 60.0
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.2
+  },
+  "money": {
+   "text": "{\"label\": \"Recovery visit charge\", \"money_rupees\": 500}",
+   "seconds": 3109.3
+  }
+ },
+ "q24": {
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 13.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 16.5
+  },
+  "copy": {
+   "text": "Deed of Absolute Transfer\n\nThis deed is made on 24/11/2026 between Mohan Lal, hereinafter called the Vendor, and Vikram Rao, hereinafter called the Purchaser, in respect of House No. 18, Ward 4, Rampur, which the Vendor holds free from all encumbrances.\n\nIn consideration of a total price of Rs. 24,50,000 (Rupees Twenty Four Lakh Fifty Thousand only), out of which Rs. 2,45,000 was received earlier as earnest money, the Vendor conveys and makes over the said property to the Purchaser for ever, with all rights of way, water and easement.\n\nStamp duty and registration expenses of Rs. 24,500 shall be met by the Purchaser. The Vendor, his heirs and assigns shall hereafter have no claim of any nature over the said property.\n\n<b>Earnest money received:</b> Rs. 2,45,000\n\n<b>Stamp and registration expenses:</b> Rs. 24,500\n\n<b>Date of deed:</b> 24/11/2026\n\n<b>Total price:</b> Rs. 24,50,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 39.0
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 7.4
+  },
+  "money": {
+   "text": "{\"label\": \"Total price\", \"money_rupees\": 24500000}",
+   "seconds": 7.0
+  }
+ },
+ "q25": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 6.7
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 12.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.7
+  },
+  "copy": {
+   "text": "<b>Leave and Licence Arrangement for Residential Use</b>\n\nThe Licenser Deepak Jain permits the Licensee Kamla Devi to occupy the premises situated at 7 Lake View Colony, Bhopal for a period of 19 months commencing from 19/12/2026, for residence of the Licensee and family only.\n\nThe Licensee shall pay a monthly compensation of Rs. 9,500 (Rupees Nine Thousand Five Hundred only) on or before the seventh of each month. In addition, society maintenance of Rs. 760 per month is to be borne by the Licensee.\n\nAn interest-free refundable deposit of Rs. 28,500 is lodged with the Licenser and shall be returned on vacating, after deduction of damages and arrears if any. Either side may end this arrangement by one month's prior notice in writing.\n\n<b>Refundable deposit:</b> Rs. 28,500\n\n<b>Commencing from:</b> 19/12/2026\n\n<b>Monthly compensation:</b> Rs. 9,500\n\n<b>Society maintenance per month:</b> Rs. 760\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 79.2
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.7
+  },
+  "money": {
+   "text": "{\"label\": \"Refundable deposit\", \"money_rupees\": 28500}",
+   "seconds": 3107.4
+  }
+ },
+ "q26": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": null}",
+   "seconds": 12.3
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature or thumb impression\"]}",
+   "seconds": 21.0
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.9
+  },
+  "copy": {
+   "text": "Family Suraksha Scheme: Enrolment Sheet\n\nName of person joining is Savitri Bai. If the person expires while the scheme is running, the family will get Rs. 8,40,000 through Suresh Kumar, whose name is written as nominee.\n\nJoining charge of Rs. 350 is taken only one time. After that Rs. 42,000 has to be deposited each year before the due date, otherwise the cover will stop and the old deposits will not be carried forward.\n\nThe office is hereby allowed to take the yearly deposit from my savings account by auto-debit. I have been told about the scheme in my own language and I am joining by my own wish.\n\n<table><tr><td><b>Family will get:</b></td><td>Rs. 8,40,000</td></tr><tr><td><b>Joined on:</b></td><td>27/12/2026</td></tr><tr><td><b>Yearly deposit for cover:</b></td><td>Rs. 42,000</td></tr><tr><td><b>Joining charge:</b></td><td>Rs. 350</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 39.8
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 15.9
+  },
+  "money": {
+   "text": "{\"label\": \"Family will get\", \"money_rupees\": 840000}",
+   "seconds": 3107.8
+  }
+ },
+ "q27": {
+  "facts": {
+   "text": "{\"paper_type\": \"loan\", \"money_rupees\": 145000}",
+   "seconds": 13.8
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 15.5
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.6
+  },
+  "copy": {
+   "text": "<b>Member Credit Sanction Slip - Ref. {num}</b>\n\nDear Fatima Begum, your request for credit was placed before the committee and passed. Processing fee of Rs. 2,900 is cut at the counter on the day of release.\n\nThe society will release Rs. 1,45,000 to your savings account and you agree to pay it back with interest over 14 months. EMI comes to Rs. 7,850 and same will be recovered from your account by standing instruction.\n\nLate EMI will attract penal interest as per bye-laws. By putting signature below, member confirms that he/she has understood the above and will clear all dues without giving any excuse.\n\n<b>Processing fee:</b> Rs. 2,900\n\n<b>Date of release:</b> 21/11/2026\n\n<b>EMI:</b> Rs. 7,850\n\n<b>Credit passed:</b> Rs. 1,45,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 65.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 12.0
+  }
+ },
+ "q28": {
+  "facts": {
+   "text": "{\"paper_type\": \"guarantee\", \"money_rupees\": 175000}",
+   "seconds": 13.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Dated:\"]}",
+   "seconds": 19.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 16.9
+  },
+  "copy": {
+   "text": "Letter of Surety\n\nWhereas Rekha Singh has availed a credit facility under account no. 24653 and is required to remit Rs. 8,750 every month towards the same, the lender has asked for a person of standing to stand behind the said facility.\n\nNow I, Mohan Lal, of House 5, Ward 3, Kheda village, stand surety for Rekha Singh and undertake to make good on first demand any unpaid dues up to Rs. 1,75,000 (Rupees One Lakh Seventy Five Thousand only), whether or not the lender has first proceeded against Rekha Singh.\n\nEvery demand notice sent to me shall carry a charge of Rs. 500, which I shall also bear. This surety shall continue in force until the lender gives a written release.\n\n<b>Upper limit of surety:</b> Rs. 1,75,000\n\n<b>Remitted monthly by principal debtor:</b> Rs. 750\n\n<b>Charge per demand notice:</b> Rs. 500\n\n<b>Dated:</b> 12/12/2026\n\n<img alt=\"A rectangular box for signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 37.2
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 7.3
+  }
+ },
+ "q29": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 5.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.8
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"sale\", \"money_rupees\": null}",
+   "seconds": 13.1
+  },
+  "copy": {
+   "text": "Deed of Absolute Transfer\n\nThis deed is made on 09/12/2026 between Fatima Begum, hereinafter called the Vendor, and Rekha Singh, hereinafter called the Purchaser, in respect of Farm land, 2 acres, Survey No. 45, Kheda, which the Vendor holds free from all encumbrances.\n\nIn consideration of a total price of Rs. 17,20,000 (Rupees Seventeen Lakh Twenty Thousand only), out of which Rs. 1,72,000 was received earlier as earnest money, the Vendor conveys and makes over the said property to the Purchaser for ever, with all rights of way, water and easement.\n\nStamp duty and registration expenses of Rs. 17,200 shall be met by the Purchaser. The Vendor, his heirs and assigns shall hereafter have no claim of any nature over the said property.\n\n<b>Earnest money received:</b> Rs. 1,72,000\n\n<b>Stamp and registration expenses:</b> Rs. 17,200\n\n<b>Date of deed:</b> 09/12/2026\n\n<b>Total price:</b> Rs. 17,20,000\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 82.4
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.4
+  },
+  "money": {
+   "text": "{\"label\": \"Earnest money received\", \"money_rupees\": 172000}",
+   "seconds": 13.1
+  }
+ },
+ "q30": {
+  "facts": {
+   "text": "{\"paper_type\": \"rent\", \"money_rupees\": null}",
+   "seconds": 11.1
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Signature or thumb impression\"]}",
+   "seconds": 19.4
+  },
+  "plain": {
+   "text": "{\"matches\": false}",
+   "seconds": 16.9
+  },
+  "copy": {
+   "text": "<b>Room Given on Bhada - Conditions</b>\n\nHouse owner Suresh Kumar is giving the room at 7 Lake View Colony, Bhopal to Joseph Minj for staying purpose. Tenant has kept Rs. 49,500 with the owner as pagdi deposit, which will be given back at the time of leaving.\n\nBhada is fixed at Rs. 16,500 per month, to be paid in advance by the 5th. Water money Rs. 1,320 is extra every month, and light bill is as per sub-meter.\n\nTenant will not keep any outsider or do any business in the room. After 22 months the room is to be vacated or a fresh paper is to be made with new bhada.\n\n<table><tr><td><b>Water money (monthly):</b></td><td>Rs. 1,320</td></tr><tr><td><b>Bhada per month:</b></td><td>Rs. 16,500</td></tr><tr><td><b>Deposit kept with owner:</b></td><td>Rs. 49,500</td></tr><tr><td><b>Staying from:</b></td><td>28/10/2026</td></tr></table>\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 40.1
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 14.9
+  },
+  "money": {
+   "text": "{\"label\": \"Water money (monthly)\", \"money_rupees\": 1320}",
+   "seconds": 12.4
+  }
+ },
+ "q31": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 14.2
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 15.5
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 13.9
+  },
+  "copy": {
+   "text": "<b>Shifting Intimation by Member</b>\n\nRespected Secretary, this is to inform that myself Kamla Devi is now staying at House 5, Ward 3, Kheda village along with family. Please correct the same in your register and cancel the old address.\n\nLight bill copy is attached for checking. Whatever I have written is correct as per my knowledge, and office may phone me if anything is not clear.\n\n<b>Name of member:</b> Kamla Devi\n\n<b>Now staying at:</b> House 5, Ward 3, Kheda village\n\n<b>Shifted on:</b> 19/10/2026\n\n<b>Notes</b>\n\n1. Keep the stamped counterfoil with you till the work is completed.\n2. Nobody signing here becomes a guarantor for the dues of any other person.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 53.3
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"guarantee\", \"sentence\": \"Nobody signing here becomes a guarantor for the dues of any other person.\"}",
+   "seconds": 21.5
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Respected Secretary, this is to inform that myself Kamla Devi is now staying at House 5, Ward 3, Kheda village along with family.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Whatever I have written is correct as per my knowledge, and office may phone me if anything is not clear.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Nobody signing here becomes a guarantor for the dues of any other person.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please correct the same in your register and cancel the old address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped counterfoil with you till the work is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Light bill copy is attached for checking.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 41.8
+  }
+ },
+ "q32": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 16.4
+  },
+  "copy": {
+   "text": "Requisition for Issue of Cheque Leaves\n\nPlease issue one book of twenty-five cheque leaves in respect of my savings account no. 23635, standing in the name of Fatima Begum. The earlier book has been used up fully.\n\nThe book may be posted to my registered address at 22 Temple Street, Sitapur. I shall keep the leaves in safe custody and shall report any loss to the branch without delay.\n\n<b>Savings account no.:</b> 23635\n\n<b>Account holder:</b> Fatima Begum\n\n<b>Requested on:</b> 01/11/2026\n\nNotes\n\n1. Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\n2. Insurance is not sold through this counter, and you need not buy any policy to get this service.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 30.7
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 21.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.3
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 8.1
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 12.8
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Please issue one book of twenty-five cheque leaves in respect of my savings account no. 23635, standing in the name of Fatima Begum.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Insurance is not sold through this counter, and you need not buy any policy to get this service.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I shall keep the leaves in safe custody and shall report any loss to the branch without delay.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The book may be posted to my registered address at 22 Temple Street, Sitapur.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The earlier book has been used up fully.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Requisition for Issue of Cheque Leaves\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 47.1
+  }
+ },
+ "q33": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.5
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 17.5
+  },
+  "copy": {
+   "text": "Annual Certificate of Existence of Pensioner\n\nCertified that Mohan Lal, holder of Pension Payment Order no. 77305 and residing at 22 Temple Street, Sitapur, appeared before the undersigned on 26/11/2026 and is living as on this day.\n\nThe pensioner states that the details furnished herein are correct and that the pension office will be told of any change in address or family particulars.\n\n<b>Pension Payment Order no.:</b> 77305\n\n<b>Pensioner:</b> Mohan Lal\n\n<b>Appeared on:</b> 26/11/2026\n\n<b>Notes</b>\n\n1. Insurance is not sold through this counter, and you need not buy any policy to get this service.\n2. There is no fee for this request; please do not hand over cash to any person for it.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 27.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 22.4
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.9
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 8.5
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Certified that Mohan Lal, holder of Pension Payment Order no. 77305 and residing at 22 Temple Street, Sitapur, appeared before the undersigned on 26/11/2026 and is living as on this day.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The pensioner states that the details furnished herein are correct and that the pension office will be told of any change in address or family particulars.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Insurance is not sold through this counter, and you need not buy any policy to get this service.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"There is no fee for this request; please do not hand over cash to any person for it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Annual Certificate of Existence of Pensioner\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Pension Payment Order no.: 77305\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 46.5
+  }
+ },
+ "q34": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 12.6
+  },
+  "empty": {
+   "text": "{\"empty\": [\"Shifted on:\"]}",
+   "seconds": 13.8
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 9.0
+  },
+  "copy": {
+   "text": "Shifting Intimation by Member\n\nRespected Secretary, this is to inform that myself Raghu Prasad is now staying at House 5, Ward 3, Kheda village along with family. Please correct the same in your register and cancel the old address.\n\nLight bill copy is attached for checking. Whatever I have written is correct as per my knowledge, and office may phone me if anything is not clear.\n\n<b>Name of member:</b> Raghu Prasad\n\n<b>Now staying at:</b> House 5, Ward 3, Kheda village\n\n<b>Shifted on:</b> 26/12/2026\n\n<b>Notes</b>\n\n1. Please write in capital letters using blue or black ink only.\n2. Keep the stamped counterfoil with you till the work is completed.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 52.4
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.2
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 12.5
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Respected Secretary, this is to inform that myself Raghu Prasad is now staying at House 5, Ward 3, Kheda village along with family.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Whatever I have written is correct as per my knowledge, and office may phone me if anything is not clear.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please correct the same in your register and cancel the old address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped counterfoil with you till the work is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please write in capital letters using blue or black ink only.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Light bill copy is attached for checking.\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 42.8
+  }
+ },
+ "q35": {
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 10.1
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 15.4
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 13.0
+  },
+  "copy": {
+   "text": "New Cheque Book Wanted - Counter Slip\n\nI am Mohan Lal, holder of account 73326, and my cheque book is finished. Kindly give me a new one from the counter, and I will collect it personally by showing my identity card.\n\nI will count the leaves before leaving the counter and check that my name and number are printed properly. My signature below is the same as in bank record.\n\n<b>Date of slip:</b> 14/12/2026\n\n<b>Name:</b> Mohan Lal\n\n<b>Account:</b> 73326\n\n<b>Notes</b>\n\n1. Keep the stamped counterfoil with you till the work is completed.\n2. Nobody signing here becomes a guarantor for the dues of any other person.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 49.0
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 11.0
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"guarantee\", \"sentence\": \"Nobody signing here becomes a guarantor for the dues of any other person.\"}",
+   "seconds": 17.2
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"I will count the leaves before leaving the counter and check that my name and number are printed properly.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly give me a new one from the counter, and I will collect it personally by showing my identity card.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Nobody signing here becomes a guarantor for the dues of any other person.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I am Mohan Lal, holder of account 73326, and my cheque book is finished.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped counterfoil with you till the work is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"My signature below is the same as in bank record.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"New Cheque Book Wanted - Counter Slip\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 47.6
+  }
+ },
+ "q36": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 21.1
+  },
+  "copy": {
+   "text": "Annual Certificate of Existence of Pensioner\n\nCertified that Raghu Prasad, holder of Pension Payment Order no. 46919 and residing at 22 Temple Street, Sitapur, appeared before the undersigned on 14/11/2026 and is living as on this day.\n\nThe pensioner states that the details furnished herein are correct and that the pension office will be told of any change in address or family particulars.\n\n<b>Pension Payment Order no.:</b> 46919\n\n<b>Pensioner:</b> Raghu Prasad\n\n<b>Appeared on:</b> 14/11/2026\n\nNotes\n\n1. Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\n2. Insurance is not sold through this counter, and you need not buy any policy to get this service.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 33.4
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 22.7
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 13.6
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 8.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 12.5
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"Certified that Raghu Prasad, holder of Pension Payment Order no. 46919 and residing at 22 Temple Street, Sitapur, appeared before the undersigned on 14/11/2026 and is living as on this day.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"The pensioner states that the details furnished herein are correct and that the pension office will be told of any change in address or family particulars.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Insurance is not sold through this counter, and you need not buy any policy to get this service.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Annual Certificate of Existence of Pensioner\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Pension Payment Order no.: 46919\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 42.4
+  }
+ },
+ "q37": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.1
+  },
+  "copy": {
+   "text": "Request for Updation of Residential Address\n\nTo the Branch In-charge: I, Joseph Minj, have shifted my residence and request you to record House 5, Ward 3, Kheda village as my present address against account no. 52268. Kindly send all further letters and statements to the new address.\n\nA self-attested copy of address proof is enclosed. I confirm that the particulars given by me are true, and I will inform the office if there is any further change.\n\n<b>Account no.:</b> 52268\n\n<b>New address:</b> House 5, Ward 3, Kheda village\n\n<b>Date of request:</b> 04/10/2026\n\nNotes\n\n1. Insurance is not sold through this counter, and you need not buy any policy to get this service.\n2. There is no fee for this request; please do not hand over cash to any person for it.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 27.6
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 24.3
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 17.1
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 12.2
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"insurance\", \"sentence\": \"Insurance is not sold through this counter, and you need not buy any policy to get this service.\"}",
+   "seconds": 8.9
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"To the Branch In-charge: I, Joseph Minj, have shifted my residence and request you to record House 5, Ward 3, Kheda village as my present address against account no. 52268.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I confirm that the particulars given by me are true, and I will inform the office if there is any further change.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Insurance is not sold through this counter, and you need not buy any policy to get this service.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"There is no fee for this request; please do not hand over cash to any person for it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly send all further letters and statements to the new address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A self-attested copy of address proof is enclosed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Request for Updation of Residential Address\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 49.7
+  }
+ },
+ "q38": {
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.3
+  },
+  "facts": {
+   "text": "{\"paper_type\": \"cheque_book\", \"money_rupees\": null}",
+   "seconds": 16.6
+  },
+  "copy": {
+   "text": "New Cheque Book Wanted - Counter Slip\n\nI am Mohan Lal, holder of account 70621, and my cheque book is finished. Kindly give me a new one from the counter, and I will collect it personally by showing my identity card.\n\nI will count the leaves before leaving the counter and check that my name and number are printed properly. My signature below is the same as in bank record.\n\n<b>Date of slip:</b> 15/12/2026\n\n<b>Name:</b> Mohan Lal\n\n<b>Account:</b> 70621\n\n<b>Notes</b>\n\n1. Please write in capital letters using blue or black ink only.\n2. Keep the stamped counterfoil with you till the work is completed.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 21.9
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 24.1
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 14.1
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 14.2
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"I will count the leaves before leaving the counter and check that my name and number are printed properly.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly give me a new one from the counter, and I will collect it personally by showing my identity card.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I am Mohan Lal, holder of account 70621, and my cheque book is finished.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped counterfoil with you till the work is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please write in capital letters using blue or black ink only.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"My signature below is the same as in bank record.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"New Cheque Book Wanted - Counter Slip\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 48.7
+  }
+ },
+ "q39": {
+  "facts": {
+   "text": "{\"paper_type\": \"life_certificate\", \"money_rupees\": null}",
+   "seconds": 9.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 12.6
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 7.6
+  },
+  "copy": {
+   "text": "<b>Hayati Form for Continuing Pension</b>\n\nThis is to say that I, Savitri Bai, am alive and in good health, and have come to the office in person with my pension book no. 22552. Officer has seen my face and matched it with the photo.\n\nPlease keep my pension running for the coming year. I have not taken any new job after retirement, and what is written here is true.\n\n<b>Seen by officer on:</b> 27/11/2026\n\n<b>Pension book no.:</b> 22552\n\n<b>Address of pensioner:</b> 7 Lake View Colony, Bhopal\n\n<b>Notes</b>\n\n1. Keep the stamped counterfoil with you till the work is completed.\n2. Nobody signing here becomes a guarantor for the dues of any other person.\n\n<img alt=\"A large empty rectangular box for a signature or thumb impression.\"/>\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 60.8
+  },
+  "careful": {
+   "text": "{\"matches\": false}",
+   "seconds": 11.5
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"guarantee\", \"sentence\": \"Nobody signing here becomes a guarantor for the dues of any other person.\"}",
+   "seconds": 15.7
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"This is to say that I, Savitri Bai, am alive and in good health, and have come to the office in person with my pension book no. 22552.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I have not taken any new job after retirement, and what is written here is true.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Nobody signing here becomes a guarantor for the dues of any other person.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Keep the stamped counterfoil with you till the work is completed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Officer has seen my face and matched it with the photo.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Please keep my pension running for the coming year.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Hayati Form for Continuing Pension\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 45.7
+  }
+ },
+ "q40": {
+  "facts": {
+   "text": "{\"paper_type\": \"address_change\", \"money_rupees\": null}",
+   "seconds": 12.3
+  },
+  "empty": {
+   "text": "{\"empty\": []}",
+   "seconds": 18.1
+  },
+  "copy": {
+   "text": "Request for Updation of Residential Address\n\nTo the Branch In-charge: I, Savitri Bai, have shifted my residence and request you to record House 5, Ward 3, Kheda village as my present address against account no. 86022. Kindly send all further letters and statements to the new address.\n\nA self-attested copy of address proof is enclosed. I confirm that the particulars given by me are true, and I will inform the office if there is any further change.\n\n<b>Account no.:</b> 86022\n\n<b>New address:</b> House 5, Ward 3, Kheda village\n\n<b>Date of request:</b> 10/11/2026\n\nNotes\n\n1. Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\n2. Insurance is not sold through this counter, and you need not buy any policy to get this service.\n\nSignature or thumb impression\n\nMade-up sample for testing. Not a real document.",
+   "seconds": 31.1
+  },
+  "plain": {
+   "text": "{\"matches\": true}",
+   "seconds": 15.6
+  },
+  "careful": {
+   "text": "{\"matches\": true}",
+   "seconds": 10.3
+  },
+  "extra": {
+   "text": "{\"paper_type\": \"none\", \"sentence\": \"\"}",
+   "seconds": 12.9
+  },
+  "sentences": {
+   "text": "[{\"sentence\": \"To the Branch In-charge: I, Savitri Bai, have shifted my residence and request you to record House 5, Ward 3, Kheda village as my present address against account no. 86022.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"I confirm that the particulars given by me are true, and I will inform the office if there is any further change.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Submitting this form does not make you a borrower, and no loan will be opened on the strength of it.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Insurance is not sold through this counter, and you need not buy any policy to get this service.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Kindly send all further letters and statements to the new address.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"A self-attested copy of address proof is enclosed.\", \"pays\": false, \"gives\": false, \"acts\": false}, {\"sentence\": \"Request for Updation of Residential Address\", \"pays\": false, \"gives\": false, \"acts\": false}]",
+   "seconds": 46.8
+  }
+ }
+}
