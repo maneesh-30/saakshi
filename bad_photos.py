@@ -20,11 +20,12 @@ def blurry(im): return im.filter(ImageFilter.GaussianBlur(im.size[0] / 520))
 def cut(im): return im.crop((0, 0, im.size[0], int(im.size[1] * 0.33)))
 WAYS = {"tilted": tilted, "dim": dim, "blurry": blurry, "bottom cut off": cut}
 def file(way): return OUT / f"bad_{way.replace(' ', '_')}_answers.json"
-def rows(way):
-    import json
-    return score(CASES, json.loads(file(way).read_text(encoding="utf-8")), first_check)[1] if file(way).exists() else []
-def line(way):
-    r = rows(way); lies = [x for x in r if x["truth"]["expect"] == "MISMATCH"]; true = [x for x in r if x["truth"]["expect"] != "MISMATCH"]; n = lambda a, v: sum(x["got"]["verdict"] == v for x in a)
+def rows(way, check=first_check):
+    """Nothing is returned until every paper has all its main answers, so a half-finished test is never shown as a result."""
+    import json; a = json.loads(file(way).read_text(encoding="utf-8")) if file(way).exists() else {}
+    return score(CASES, a, check)[1] if all(q in a.get(c[0], {}) for c in CASES for q in ("copy", "facts", "empty", "plain", "careful")) else []
+def line(way, check=first_check):
+    r = rows(way, check); lies = [x for x in r if x["truth"]["expect"] == "MISMATCH"]; true = [x for x in r if x["truth"]["expect"] != "MISMATCH"]; n = lambda a, v: sum(x["got"]["verdict"] == v for x in a)
     return r and f"{way:15} lies: caught {n(lies, 'MISMATCH')} of {len(lies)}, not sure {n(lies, 'CANNOT TELL')}, missed {n(lies, 'NO MISMATCH')} | true papers: passed {n(true, 'NO MISMATCH')} of {len(true)}, not sure {n(true, 'CANNOT TELL')}, false alarms {n(true, 'MISMATCH')} | plain Patram missed {sum(x['plain'] is True for x in lies)}, false alarms {sum(x['plain'] is False for x in true)}"
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

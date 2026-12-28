@@ -90,6 +90,7 @@ if __name__ == "__main__":
     papers("2. HARDER TEST, read once (rules as they were then)", HARD_TEST, "results/hard_final_answers.json", rules_first.check)
     papers("3. FRESH TEST, read once after fixing what test 2 found (rules as they are now)", FRESH, "results/fresh_answers.json")
     print("\n4. BAD PHOTOS of 14 papers from test 2"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way))]
+    print("   the same answers with the rules as they are now. We had seen these papers, but not these photos, when we changed the rules"); [print(" ", line) for way in bad_photos.WAYS if (line := bad_photos.line(way, rules.check))]
     print("\n5. PUBLIC BENCHMARK"); contracts()
     speed()
     papers("PRACTICE for test 2 (used to build the rules, so not proof)", HARD_DEV, "results/hard_practice_answers.json")
