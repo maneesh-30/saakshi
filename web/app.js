@@ -63,18 +63,20 @@ async function hear(first = "") {
 }
 async function told(words) {
   const here = next(); state("wait");
-  try { for (const text of words) { const t = await post("/api/told", { text }); if (!here()) return; if (t.kind) { S.told = t; return kindOf(t).money && !t.amount ? talk("How much money did they say? If they did not tell you, say no amount.", howMuch) : check(); } } } catch (e) { return trouble("I could not connect", why(e), hear); }
-  talk(`I heard: ${words[0]}. I don't know that kind of paper. Say it another way, like, a loan of 50 thousand rupees, or, a form to change my address.`, told);
+  try {
+    const all = []; for (const text of words) { const t = await post("/api/told", { text }); if (!here()) return; all.push(t); if (t.kind) { S.told = t; return kindOf(t).money && !t.amount ? talk("How much money did they say? If they did not tell you, say no amount.", howMuch) : check(); } }
+    S.told = { ...all[0], kind: "other" }; check();   // any other paper: keep the person's own words
+  } catch (e) { trouble("I could not connect", why(e), hear); }
 }
 async function howMuch(words) {
   const here = next(); state("wait"); try { for (const text of words) { const t = await post("/api/told", { text }); if (!here()) return; if (t.amount) { S.told.amount = t.amount; break; } } } catch (e) { return trouble("I could not connect", why(e), hear); } check();
 }
 
 // 2. Read it back
-const kindOf = t => info.kinds.find(k => k.id === t.kind), sentence = t => `This is ${kindOf(t).words}${t.amount ? `, for ${rs(t.amount)}` : ""}.`;
+const kindOf = t => info.kinds.find(k => k.id === t.kind) || {}, sentence = t => t.kind === "other" ? `“${t.words}”.` : `This is ${kindOf(t).words}${t.amount ? `, for ${rs(t.amount)}` : ""}.`;
 const NO = /\b(no|nope|nahi|wrong|not|incorrect)\b/i, YES = /\b(yes|yeah|yep|ya|haan?|correct|right|okay|ok|sure)\b/i;
 function check() {
-  const t = S.told; if (!t) return hear(); if (!kindOf(t).money) t.amount = null; const none = kindOf(t).money && !t.amount; go("check"); $("told").textContent = tidy(sentence(t)); $("noamount").hidden = !none;
+  const t = S.told; if (!t) return hear(); if (t.kind !== "other" && !kindOf(t).money) t.amount = null; const none = kindOf(t).money && !t.amount; go("check"); $("told").textContent = tidy(sentence(t)); $("noamount").hidden = !none;
   talk(`They told you: ${sentence(t)} ${none ? "They did not tell you an amount." : ""} Is that right? Say yes or no.`, yesNo);
 }
 function yesNo(words) { const w = words[0]; if (NO.test(w)) return hear("Okay."); if (YES.test(w)) return camera(); talk(`I heard: ${w}. Please say yes or no.`, yesNo, { keep: true }); }
@@ -98,7 +100,7 @@ const TITLE = { MISMATCH: "Stop", CANNOT: "I am not sure", NO: "No mismatch foun
 function result(r) {
   S.paper = r; go("result"); const v = r.verdict.split(" ")[0], box = $("verdict"); box.className = "card " + v; box.querySelector("use").setAttribute("href", "#i-" + v); box.querySelector("h1 span").textContent = TITLE[v];
   box.querySelector("p").textContent = tidy(r.why) + (v === "CANNOT" ? " Ask someone you trust to read it to you before you sign." : v === "NO" ? " I cannot tell you whether it is a good idea to sign." : "");
-  $("r-told").textContent = tidy(r.told); $("r-says").hidden = !r.paper || v === "CANNOT"; $("r-paper").textContent = tidy(r.paper); $("r-empty").hidden = !r.empty.length; $("r-answer").hidden = $("r-whole").hidden = true;
+  $("r-told").textContent = tidy(r.told); $("r-says").hidden = !r.paper || (v === "CANNOT" && r.kind !== "other"); $("r-paper").textContent = tidy(r.paper); $("r-empty").hidden = !r.empty.length; $("r-answer").hidden = $("r-whole").hidden = true;
   $("r-empty").querySelector("ul").replaceChildren(...r.empty.map(x => Object.assign(document.createElement("li"), { textContent: x }))); $("whole").textContent = r.text;
   if (v === "MISMATCH") { beep(300, 260); beep(300, 260, 0.35); buzz([300, 120, 300]); } else buzz(120);
   talk((v === "NO" ? "No mismatch found. " : "") + r.say, question, { tail: (v === "CANNOT" ? "Say new photo to try again. " : "") + MENU, tries: 1 });

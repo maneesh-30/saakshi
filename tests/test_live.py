@@ -32,6 +32,10 @@ def test_photo_is_read_and_judged():
 def test_questions():
     q = lambda text: ask("POST", "/api/ask", dict(image=PHOTO, question=text, text=SAID["copy"]))[1]
     assert wait(q("how much is the loan")["job"])[1]["answer"] == "The loan amount is Rs. 3,00,000." and wait(q("what is the fine")["job"])[1]["answer"] == NOT_FOUND and q("is it safe to sign")["answer"] == NO_ADVICE
+def test_any_other_paper():
+    s, r = ask("POST", "/api/check", dict(image=PHOTO, told=dict(kind="other", words="it is an mou between 2 companies"))); s, r = wait(r["job"])
+    assert s == 200 and r["verdict"] == "MISMATCH" and "loan" in r["say"] and "mou" in r["told"] and r["text"], r
+    assert ask("POST", "/api/told", dict(text="it is an mou between 2 companies"))[1] == dict(kind=None, amount=None, words="an mou between 2 companies") and ask("POST", "/api/check", dict(image=PHOTO, told=dict(kind="other", words=" ")))[0] == 400
 def test_patram_failing_is_said():
     real, app.DESK.jobs = app.DESK.jobs, dict(app.DESK.jobs); s, r = ask("POST", "/api/check", dict(image=base64.b64encode(b"\xff\xd8\xff").decode(), told=dict(kind="loan"))); assert wait(r["job"])[0] == 502
 def test_answers_are_checked():
